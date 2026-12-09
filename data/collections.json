@@ -1,0 +1,14 @@
+[
+  {
+    "id": "pagi-petang",
+    "title": {
+      "ind": "Dzikir Pagi dan Petang"
+    },
+    "file": "collections/pagi-petang.json",
+    "source": "https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html",
+    "items": 25,
+    "languages": [
+      "ind"
+    ]
+  }
+]

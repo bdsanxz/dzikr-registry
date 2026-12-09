@@ -1,0 +1,38 @@
+{
+  "name": "dzikr-registry",
+  "tag": "v0.1.0",
+  "repository": "https://github.com/bdsanxz/dzikr-registry",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Dzikr data: dzikr-registry (https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection.",
+  "total_collections": 1,
+  "total_items": 25,
+  "all": {
+    "asset": "dzikr-all.zip",
+    "size": 17103,
+    "sha256": "bd7c3cca6d277a40415c99102cf7f119cff67ba4cdf4f954f9215dd898887556",
+    "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.1.0/dzikr-all.zip",
+    "contents": [
+      "collections.json",
+      "collections/*.json"
+    ]
+  },
+  "collections": [
+    {
+      "id": "pagi-petang",
+      "title": {
+        "ind": "Dzikir Pagi dan Petang"
+      },
+      "source": "https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html",
+      "items": 25,
+      "languages": [
+        "ind"
+      ],
+      "file": "collections/pagi-petang.json",
+      "asset": "dzikr-pagi-petang.zip",
+      "size": 17103,
+      "sha256": "bd7c3cca6d277a40415c99102cf7f119cff67ba4cdf4f954f9215dd898887556",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.1.0/dzikr-pagi-petang.zip"
+    }
+  ]
+}
