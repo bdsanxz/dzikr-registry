@@ -1,0 +1,15 @@
+[
+  { "code": "ind", "language": "Indonesian", "native": "Bahasa Indonesia", "direction": "ltr", "translator": "Yazid bin 'Abdul Qadir Jawas", "method": "source", "reviewed": true, "quran_edition": null },
+  { "code": "eng", "language": "English", "native": "English", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "eng-ummmuhammad" },
+  { "code": "msa", "language": "Malay", "native": "Bahasa Melayu", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "msa-abdullahmuhamma" },
+  { "code": "urd", "language": "Urdu", "native": "اردو", "direction": "rtl", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "urd-muhammadjunagar" },
+  { "code": "tur", "language": "Turkish", "native": "Türkçe", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "tur-diyanetisleri" },
+  { "code": "ben", "language": "Bengali", "native": "বাংলা", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "ben-abubakrzakaria" },
+  { "code": "fra", "language": "French", "native": "Français", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "fra-muhammadhamidul" },
+  { "code": "rus", "language": "Russian", "native": "Русский", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "rus-elmirkuliev" },
+  { "code": "zho", "language": "Chinese (Simplified)", "native": "简体中文", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "zho-majian" },
+  { "code": "spa", "language": "Spanish", "native": "Español", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "spa-muhammadisagarc" },
+  { "code": "deu", "language": "German", "native": "Deutsch", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "deu-asfbubenheimand" },
+  { "code": "hin", "language": "Hindi", "native": "हिन्दी", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "hin-suhelfarooqkhan" },
+  { "code": "fas", "language": "Persian", "native": "فارسی", "direction": "rtl", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "fas-hussainansarian" }
+]

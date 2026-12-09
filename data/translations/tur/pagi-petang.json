@@ -1,0 +1,156 @@
+{
+  "collection": "pagi-petang",
+  "language": "tur",
+  "title": "Sabah ve Akşam Zikirleri",
+  "times": {
+    "morning": "Sabah namazından güneş doğuncaya kadar",
+    "evening": "İkindi namazından güneş batıncaya kadar",
+    "daily": "Her gün, istediğiniz zaman"
+  },
+  "introduction": "Enes bin Malik رضي الله عنه'den rivayet edildiğine göre o şöyle demiştir: “Rasulullah صلي الله عليه وسلم şöyle buyurdu: ‘Sabah namazından güneş doğuncaya kadar Allah'ı zikredenlerle birlikte oturmam, İsmail oğullarından dört köle azat etmekten bana daha sevimlidir. Ve ikindi namazından güneş batıncaya kadar Allah'ı zikredenlerle birlikte oturmam, dört köle azat etmekten bana daha sevimlidir.’” [HR. Abu Dawud no. 3667, bkz. Shahiih Abi Dawud 11/698 no. 3114 – Misykaatul Mashaabiih no. 970, hasan]\n\nİmam İbnu'l-Kayyim رحمه الله şöyle demiştir:\n\n“Vakti, sabah namazından güneşin doğmasına kadar ve ikindi namazından güneşin batmasına kadardır.”\n\nSabah ve akşam zikrine dair Kur'an'dan delil.\n\nيَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْراً كَثِيراً. وَسَبِّحُوهُ بُكْرَةً وَأَصِيلاً\n\n“Ey iman edenler, Allah'ı çokça zikredin. Ve O'nu sabah ve akşam tesbih edin.” [Al-Ahzab/33: 41-42].\n\nAl-Cevherî (Arap dilinin bir uzmanı) şöyle demiştir: (أَصِيلاً) kelimesinin anlamı, ikindi ile akşam arasındaki vakittir.\n\nفَاصْبِرْ إِنَّ وَعْدَ اللَّهِ حَقٌّ وَاسْتَغْفِرْ لِذَنبِكَ وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْإِبْكَارِ\n\n“Sabret, çünkü Allah'ın vaadi haktır. Günahın için bağışlanma dile ve akşam ile sabah Rabbini hamd ederek tesbih et.” [Al-Mu’min/40: 55]\n\n(الْإِبْكَار) yani gündüzün başlangıcı, (الْعَشِيُّ) ise gündüzün sonudur.\n\nAllah سبحانه و تعالي şöyle buyurur:\n\nفَاصْبِرْ عَلَى مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ الْغُرُوبِ\n\n“Onların söylediklerine karşı sabret ve Rabbini hamd ederek güneş doğmadan ve batmadan önce tesbih et.” [Qaaf/50: 39].\n\nBu, Rasulullah صلي الله عليه وسلم'in bazı hadislerinde geçen, “kim sabah ve akşam şunu şöyle söylerse…” sözlerinin açıklamasıdır. Yani güneş doğmadan ve batmadan önce kastedilmektedir; bu da sabah namazından sonra başlamak demektir.\n\n(Bkz. İmam İbnu'l-Kayyim'in açıklaması, Shahiih al-Waabilish Shayyib hal. 165-166)",
+  "items": {
+    "taawudz": {
+      "title": "Ta'awwudz",
+      "translation": "Kovulmuş şeytanın vesvesesinden Allah'a sığınırım.",
+      "count_note": "Kaynakta sayı belirtilmemiştir; Âyetü'l-Kürsî'den önce okunur."
+    },
+    "ayat-kursi": {
+      "title": "Âyetü'l-Kürsî",
+      "translation": "Allah, O'ndan başka tanrı olmayan, kendisini uyuklama ve uyku tutmayan, diri, her an yaratıklarını gözetip durandır. Göklerde olan ve yerde olan ancak O'nundur. O'nun izni olmadan katında şefaat edecek kimdir? Onların işlediklerini ve işleyeceklerini bilir, dilediğinden başka ilminden hiçbir şeyi kavrayamazlar. Hükümranlığı gökleri ve yeri kaplamıştır, onların gözetilmesi O'na ağır gelmez. O yücedir, büyüktür",
+      "virtue": "Kim bu âyeti sabah vaktinde okursa, akşama kadar cinlerin (gailesinden) korunmuş olur. Kim de akşam vaktinde okursa, sabaha kadar cinlerin (gailesinden) korunmuş olur.",
+      "reference": "Mustadrak Al-Hakim 1/562, Shahiih at-Targhiib wat Tarhiib 1/418 no. 662, shahih"
+    },
+    "al-ikhlas": {
+      "title": "İhlâs Sûresi",
+      "translation": "De ki: O Allah bir tektir (1) Allah her şeyden müstağni ve her şey O'na muhtaçtır (2) O doğurmamış ve doğmamıştır (3) Hiçbir şey O'na denk değildir (4)",
+      "reference": "HR. Abu Dawud no. 5082, an-Nasa-i VIII/250 ve at-Tirmidzi no. 3575, Ahmad V/312, Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "al-falaq": {
+      "title": "Felak Sûresi",
+      "translation": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım (1) De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım (2) De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım (3) De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım (4) De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım (5)",
+      "reference": "HR. Abu Dawud no. 5082, an-Nasa-i VIII/250 ve at-Tirmidzi no. 3575, Ahmad V/312, Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "an-nas": {
+      "title": "Nâs Sûresi",
+      "translation": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım (1) De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım (2) De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım (3) De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım (4) De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım (5) De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım (6)",
+      "virtue": "Kim bu üç sureyi sabah ve akşam vakitlerinde okursa, bu üç sure onun için her şeye yeter",
+      "notes": "Yani onu her türlü kötülükten korur.",
+      "reference": "HR. Abu Dawud no. 5082, Shahiih Abu Dawud no. 4241, Annasa-i VIII 250 ve At-Tirmizi no. 3575 , At-Tarmidzi şöyle dedi: “Bu hadis hasan shahihtir” Ahmad V/312, Abdullah bin Khubaib radhiyallahu ‘anhu'dan. Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "ashbahna-wa-ashbahal-mulku": {
+      "title": "Ashbahnaa wa ashbahal mulku lillaah",
+      "intro": "Sabah olduğunda Rasulullah صلي الله عليه وسلم şunu okurdu:",
+      "translation": "Sabaha erdik ve mülk Allah'ındır, hamd de Allah'a aittir. Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd de O'nundur. O, her şeye kadirdir. Rabbim, bu günün hayrını ve bundan sonrakinin hayrını Senden dilerim. Bu günün şerrinden ve bundan sonrakinin şerrinden Sana sığınırım. Rabbim, tembellikten ve yaşlılıkta kötü duruma düşmekten Sana sığınırım. Rabbim, Cehennem azabından ve kabir azabından Sana sığınırım.",
+      "reference": "HR. Muslim no. 2723 (75), Abu Dawud no. 5071, ve at-Tirmidzi 3390, shahih, Abdullah Ibnu Mas’ud'dan."
+    },
+    "amsaina-wa-amsal-mulku": {
+      "title": "Amsainaa wa amsal mulku lillaah",
+      "intro": "Akşam olunca Rasulullah صلي الله عليه وسلم şunu okurdu:",
+      "translation": "Akşama erdik ve mülk Allah'ındır, hamd de Allah'a aittir. Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd de O'nundur. O, her şeye kadirdir. Rabbim, bu gecenin hayrını ve bundan sonrakinin hayrını Senden dilerim. Bu gecenin şerrinden ve bundan sonrakinin şerrinden Sana sığınırım. Rabbim, tembellikten ve yaşlılıkta kötü duruma düşmekten Sana sığınırım. Rabbim, Cehennem azabından ve kabir azabından Sana sığınırım.",
+      "reference": "HR. Muslim no. 2723 (75), Abu Dawud no. 5071, ve at-Tirmidzi 3390, shahih, Abdullah Ibnu Mas’ud'dan."
+    },
+    "allahumma-bika-ashbahna": {
+      "title": "Allaahumma bika ashbahnaa",
+      "intro": "Sabah olduğunda Rasulullah صلي الله عليه وسلم şunu okurdu:",
+      "translation": "Allah'ım, Senin rahmetin ve yardımınla sabaha erdik, Senin rahmetin ve yardımınla akşama erdik. Senin rahmetin ve dilemenle yaşarız, Senin rahmetin ve dilemenle ölürüz. Diriliş (bütün yaratıklar için) Sanadır.",
+      "reference": "HR. Al-Bukhari dalam al-Adabul Mufrad no. 1199, bu lafız al-Bukhari'nin lafzıdır, at-Tirmidzi no. 3391, Abu Dawud no. 5068, Ahmad 11/354, Ibnu Majah no. 3868, Abu Hurairah Radhiyallahu ‘anhu'dan. Shahiih al-Adabil Mufrad no. 911, shahih. Bkz. ayrıca Silsilah al-Ahaadiits ash-Shahiihah no. 262."
+    },
+    "allahumma-bika-amsaina": {
+      "title": "Allaahumma bika amsainaa",
+      "intro": "Akşam olunca Rasulullah صلي الله عليه وسلم şunu okurdu:",
+      "translation": "Allah'ım, Senin rahmetin ve yardımınla akşama erdik, Senin rahmetin ve yardımınla sabaha erdik. Senin rahmetin ve dilemenle yaşarız, Senin rahmetin ve dilemenle ölürüz. Dönüş (bütün yaratıklar için) Sanadır.",
+      "reference": "HR. Al-Bukhari dalam al-Adabul Mufrad no. 1199, bu lafız al-Bukhari'nin lafzıdır, at-Tirmidzi no. 3391, Abu Dawud no. 5068, Ahmad 11/354, Ibnu Majah no. 3868, Abu Hurairah Radhiyallahu ‘anhu'dan. Shahiih al-Adabil Mufrad no. 911, shahih. Bkz. ayrıca Silsilah al-Ahaadiits ash-Shahiihah no. 262."
+    },
+    "sayyidul-istighfar": {
+      "title": "Sayyidul Istighfar",
+      "translation": "Allah'ım, Sen benim Rabbimsin; Sen'den başka hakkıyla ibadet edilecek ilah yoktur. Beni Sen yarattın, ben de Senin kulunum. Gücüm yettiğince Sana verdiğim ahde ve vaadime sadığım. Yaptığım kötülüklerin şerrinden Sana sığınırım. Bana verdiğin nimetleri itiraf ederim ve günahımı da itiraf ederim. Beni bağışla; çünkü günahları Senden başka bağışlayacak yoktur.",
+      "virtue": "Kim sabah vakti yakînle bunu okuyup akşam girmeden ölürse, cennet ehlinden olur. Kim de akşam vakti yakînle okuyup sabah girmeden ölürse, cennet ehlinden olur.",
+      "reference": "HR. Al-Bukhari no. 6306, 6323, Ahmad IV/122-125, an-Nasa-i VIII/279-280, Syaddad bin Aus Radhiyallahu ‘anhu'dan"
+    },
+    "allahumma-afini-fi-badani": {
+      "title": "Allaahumma 'aafinii fii badanii",
+      "translation": "Allah'ım, bedenimi (hastalıktan ve istemediğim şeylerden) selamete çıkar. Allah'ım, işitme duyumu (hastalıktan ve günahtan veya istemediğim şeylerden) selamete çıkar. Allah'ım, görme duyumu selamete çıkar. Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah yoktur. Allah'ım, şüphesiz ben küfürden ve fakirlikten Sana sığınırım. Kabir azabından Sana sığınırım. Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah yoktur.",
+      "reference": "HR. Al-Bukhari dalam Shahiib al-Adabil Mufrad no. 701, Abu Dawud no. 5090, Ahmad V/42, hasan. Bkz. Shahiih Al-Adabil Mufrad no.539"
+    },
+    "asalukal-afwa-wal-afiyah": {
+      "title": "Allaahumma innii as-alukal 'afwa wal 'aafiyah",
+      "translation": "Allah'ım, şüphesiz ben dünyada ve ahirette affı ve selameti Senden dilerim. Allah'ım, şüphesiz ben dinimde, dünyamda, ailemde ve malımda affı ve selameti Senden dilerim. Allah'ım, avret yerlerimi (ayıp ve görülmesi uygun olmayan şeyleri) ört ve korkularımı güvenliğe çevir. Allah'ım, önümden, arkamdan, sağımdan, solumdan ve üstümden beni koru. Büyüklüğüne sığınırım ki altımdan ansızın yakalanmayayım (yere batırılmaktan korunmak için).",
+      "reference": "HR. Al-Bukhari dalam al-Adabul Mufrad no. 1200, Abu Dawud no. 5074, An-Nasa-i VIII / 282, Ibnu Majah no. 3871, al-Hakim 1/517-518, ve diğerleri, Ibnu Umar radhiyallahu ‘anhumaa'dan. Bkz. Shahiih al-Adabul Mufrad no. 912, shahih"
+    },
+    "alimal-ghaibi-wasy-syahadah": {
+      "title": "Allaahumma 'aalimal ghaibi wasy syahaadah",
+      "translation": "Ey Allah'ım, gaybı ve görüneni bilen, ey göklerin ve yerin Yaratıcısı, her şeyin Rabbi ve Hükümranı! Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah olmadığına şahitlik ederim. Nefsimin şerrinden, şeytanın ve onun şirkine çağırmasının şerrinden Sana sığınırım; nefsime bir kötülük yapmaktan veya onu bir Müslümana yöneltmekten (Sana sığınırım).",
+      "notes": "Nebi صلي الله عليه وسلم, Ebû Bekir es-Sıddîk رضي الله عنه'ye şöyle buyurdu: “Sabah ve akşam ile yatacağın zaman bunu söyle.”",
+      "reference": "HR. Al-Bukhari dalam Al-Adabul Mufrad 1202, at-Tirmidzi no.3392 ve Abu Daud no. 5067, Bkz. Shahih At- Tirmidzi no. 2798, Shahiih al-Adabil Mufrad no. 914, shahih. Bkz. Silsilah al-Ahaadiits ash-Shahiihah no. 2753"
+    },
+    "bismillahilladzi-la-yadhurru": {
+      "title": "Bismillaahilladzii laa yadhurru",
+      "translation": "Allah'ın adıyla (başlarım); O'nun adıyla yerde ve gökte hiçbir şey zarar veremez. O, işitendir, bilendir.",
+      "virtue": "Kim bunu sabah ve akşam üç kez okursa, hiçbir şey ona zarar veremez.",
+      "reference": "HR. At-Tirmidzi no. 3388, Abu Dawud no. 5088, Ibnu Majah no. 3869, al-Hakim 1/514, ve Ahmad no. 446 ve 474, Tahqiq Ahmad Syakir. ‘Utsman bin ‘Affan radhiyallahu ‘anhu'dan. Bkz. Shahiih Ibni Majah no. 3120, al-Hakim 1/513, Shahiih al-Adabil Mufrad no. 513, Shahiih at-Targhiib wat Tarhiib 1/413 no. 655, sanad-nya shahih."
+    },
+    "radhitu-billahi-rabba": {
+      "title": "Radhiitu billaahi rabbaa",
+      "translation": "Allah'ı Rabb olarak (benim ve başkalarının Rabbi olarak), İslâm'ı din olarak ve Muhammed صلي الله عليه وسلم'i (Allah'ın gönderdiği) Nebi olarak kabul edip razı oldum.",
+      "virtue": "Kim bunu sabah ve akşam üç kez okursa, Allah ona kıyamet günü rızasını verir.",
+      "reference": "HR. Ahmad IV/337, Abu Dawud no. 5072, at-Tirmidzi no. 3389, Ibnu Majah no. 3870, an-Nasa-i dalam ‘Amalul Yaum wal Lailah no. 4 ve Ibnus Sunni no. 68, Imam al-Hakim al-Mustadrak 1/518'de shahih saymış ve Imam adz-Dzahabi onaylamıştır, hasan. Bkz. Shahiih At Targhiib wat Tarhiib I/415 no. 657, Shahiih At Targhiib wat Tarhiib al-Waabilish Shayyib hal. 170, Zaadul Ma’aad II/372, Silsilah al-Ahaadiits ash-Shahiihah no. 2686."
+    },
+    "ya-hayyu-ya-qayyum": {
+      "title": "Yaa Hayyu yaa Qayyuum",
+      "translation": "Ey Hayy (Diri) olan Rabbim! Ey Kayyum (kendi kendine var olan ve her şeyi ayakta tutan) Rabbim! Senin rahmetinle yardım dilerim. İşlerimi tamamen düzelt ve bir göz açıp kapayacak kadar bile olsa beni kendi nefsime bırakma.",
+      "reference": "HR. An-Nasa-i dalam ‘Amalul Yaum wal Lailah no. 575, ve al-Hakim 1/545, bkz. Shahiih at-Targhiib wat Tarhiib 1/417 no. 661, Ash-shahiihah no. 227, hasan, Anas radhiyallahu ‘anhu'dan"
+    },
+    "ashbahna-ala-fitratil-islam": {
+      "title": "Ashbahnaa 'alaa fithratil Islaam",
+      "translation": "Sabah vaktinde İslâm fıtratı üzerindeyiz; ihlâs kelimesi üzerinde, Nebimiz Muhammed صلي الله عليه وسلم'in dini üzerinde ve babamız İbrahim'in milleti üzerinde; doğru yolda duran, Müslim ve müşriklerden olmayan (hanif) olarak bulunuyoruz.",
+      "reference": "HR. Ahmad III/406, 407, ad-Darimi II/292 ve Ibnus Sunni dalam Amalul Yaum wol Lailah no. 34, Misykaatul Mashaabiih no. 2415, Shahiihal-Jaami’ish Shaghiir no. 4674, shahih"
+    },
+    "amsaina-ala-fitratil-islam": {
+      "title": "Amsainaa 'alaa fithratil Islaam",
+      "intro": "Akşam olunca Rasulullah صلي الله عليه وسلم şunu okurdu:",
+      "translation": "Akşam vaktinde İslâm fıtratı üzerindeyiz; ihlâs kelimesi üzerinde, Nebimiz Muhammed صلي الله عليه وسلم'in dini üzerinde ve babamız İbrahim'in milleti üzerinde; doğru yolda duran, Müslim ve müşriklerden olmayan (hanif) olarak bulunuyoruz.",
+      "reference": "HR. Ahmad III/406, 407, ad-Darimi II/292 ve Ibnus Sunni dalam Amalul Yaum wol Lailah no. 34, Misykaatul Mashaabiih no. 2415, Shahiihal-Jaami’ish Shaghiir no. 4674, shahih"
+    },
+    "tahlil-10": {
+      "title": "Laa ilaaha illallaah wahdahu laa syariika lah",
+      "translation": "Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd de O'nundur. Ve O, her şeye kadirdir.",
+      "count_note": "Sabah ve akşam 1'er kez veya her gün 10 kez okunur.",
+      "reference": "10x: HR. Muslim no. 2693, Ahmad V/420, Silsilah al-Ahaadiits ash-Shahiihah no. 113 ve 114, Shahiih at-Targhiib wat Tarhiib 1/416 no. 660, shaahih\n\n1x sabah ve akşam: HR. Abu Dawud no. 5077, Ibnu Majah no. 3867, Ab ‘Ayyasy Azzurraqy radhiyallahu ‘anhu'dan, Shahiih Jaami’ish Shaghiir no. 6418, Misykaatul Mashaabiih no. 2395, Shahiih at-Targhiib 1/414 no. 656, shahih."
+    },
+    "tahlil-100": {
+      "title": "Laa ilaaha illallaah wahdahu laa syariika lah (100x)",
+      "translation": "Allah'tan başka hakkıyla ibadet edilecek hiçbir ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd de O'nundur. Ve O, her şeye kadirdir.",
+      "count_note": "Her gün 100 kez okunur; en-Nasa-i'nin rivayetine göre sabah 100, akşam 100 kez.",
+      "virtue": "Kim bunu bir günde 100 kez okursa, ona on köle azat etmek gibi sevap yazılır, ona yüz iyilik yazılır, ondan yüz kötülük silinir ve o gün akşama kadar şeytandan korunmuş olur. Kişi, getirdiğinden daha iyisini ancak bundan fazlasını yaparak getirebilir.",
+      "notes": "Nasa-i'nin rivayetinde (‘Amalul Yaum wal Lailah no. 580) ve Ibnus Sunni no. 75'te ‘Amr bin Syu’aib'den, o da babasından, o da dedesinden, şu lafızla: “Kim sabah vaktinde 100 kez ve akşam vaktinde 100 kez okursa…” Yani bu zikir sabah 100, akşam 100 kez okunur. Bkz. Silsilah al-Ahaadiits ash-Shahiihah no. 2762",
+      "reference": "HR. Al-Bukhari no. 3293 ve 6403, Muslim IV/2071 no. 2691 (28), at-Tirmidzi no. 3468, Ibnu Majah no. 3798, Sahabi Abu Hurairah رضي الله عنه'den."
+    },
+    "subhanallahi-wa-bihamdihi-adada-khalqih": {
+      "title": "Subhaanallaahi wa bihamdihi 'adada khalqih",
+      "translation": "Allah'ı noksan sıfatlardan tenzih ederim ve O'na yaratıklarının sayısınca hamd ederim. Allah'ı, O'nun rızası kadar tenzih ederim. Allah'ı, arşının ağırlığınca tenzih ederim. Allah'ı, kelimelerinin mürekkebi kadar tenzih ederim.",
+      "reference": "HR. Muslim no. 2726. Syarah Muslim XVII/44. Juwairiyah binti al-Harits radhiyallahu ‘anhuma'dan"
+    },
+    "ilman-nafian": {
+      "title": "Allaahumma innii as-aluka 'ilman naafi'aa",
+      "translation": "Allah'ım, şüphesiz ben Senden faydalı ilim, helal rızık ve kabul edilen amel dilerim.",
+      "reference": "HR. Ibnu Majah no. 925, Shahiih Ibni Majah 1/152 no. 753, Ibnus Sunni dalam ‘Amalul Yaum wal Lailah no. 54, 110, ve Ahmad VI / 294, 305, 318, 322. Ummu Salamah'dan, shahih"
+    },
+    "subhanallahi-wa-bihamdih": {
+      "title": "Subhaanallaahi wa bihamdih",
+      "translation": "Allah'ı tenzih ederim ve O'na hamd ederim.",
+      "notes": "Nebi صلي الله عليه وسلم'in zikirlerinin en çoğu sabahleyin yüz, akşamleyin yüz (kez)dir. Bin kereye kadar çıktığını bildiren rivayet ise munkardır, çünkü haditsinin dha’if olmasıdır. (Silsilah al-Ahaadiits adh-Dha-’iifah no. 5296).",
+      "reference": "HR. Muslim no. 2691 ve no. 2692, Abu Hurairah radhiyallahu ‘anhu'dan. Syarah Muslim XVII / 17-18, Shahiih at-Targhiib wat Tarhiib 1/413 no. 653."
+    },
+    "astaghfirullah-wa-atubu-ilaih": {
+      "title": "Astaghfirullaaha wa atuubu ilaih",
+      "translation": "Allah'tan bağışlanma diler ve O'na tövbe ederim.",
+      "notes": "عَنِ ابْنِ عُمَرَ قَالَ:قَالَ رَسُو لُ اللهِ صلي الله عليه وسلم : يَااَيُّهَا النَّسُ، تُوبُواإِلَيْ اللهِ. فَإِنِّيْ اَتُوبُ فِيْ الْيَومِ إِلَيْهِ مِانَةً مَرَّةٍ\n\nİbn Ömer'den rivayet edildiğine göre şöyle demiştir: “Rasulullah صلي الله عليه وسلم şöyle buyurdu: ‘Ey insanlar, Allah'a tövbe edin; çünkü ben O'na günde yüz kere tövbe ederim.’” [HR. Muslim no. 2702 (42)].\n\nBaşka bir rivayette Agharr al-Muzani'den, Rasulullah صلي الله عليه وسلم şöyle buyurmuştur:\n\n[إِنَّهُ لَيُغَانُ عَلَى قَلْبِيْ وَإِنِّيْ لأَسْتَغْفِرُ اللهَ فِي الْيَوْمِ مِائَةَ مَرَّةٍ]\n\n“Şüphesiz kalbim bazen (gaflete) bürünür ve ben Allah'tan günde yüz kere istiğfar ederim.” [HR. Muslim no. 2702 (41)]\n\nNebi صلي الله عليه وسلم şöyle buyurdu: “Kim şunu söylerse:\n\nأَسْتَغْفِرُ اللهَ الْعَظِيْمَ الَّذِيْ لاَ إِلَـهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّوْمُ وَأَتُوْبُ إِلَيْهِ\n\n‘Ondan başka hakkıyla ibadet edilecek ilah olmayan, Yüce, Diri ve Kayyum olan Allah'tan bağışlanma dilerim ve O'na tövbe ederim.’\n\nO kimsenin, savaştan kaçmış olsa bile, günahları bağışlanır.” HR. Abu Dawud no. 1517, at-Tirmidzi no. 3577 ve al-Hakim I/511. Bkz. Shahiih at-Tirmidzi III/282 no. 2381.\n\nİstiğfar ve tövbeyi teşvik eden âyetlerden bazıları: (QS. Huud: 3), (QS. An-Nuur: 31), (QS. At-Tahriim: 8) ve diğerleri.",
+      "reference": "HR. Al-Bukhari/ Fat-hul Baari XI/101 ve Muslim no.2702"
+    },
+    "audzu-bikalimatillah": {
+      "title": "A'uudzu bikalimaatillaahit taammaati",
+      "translation": "Allah'ın tam kelimelerine sığınırım; yarattığı her şeyin şerrinden.",
+      "reference": "HR. Ahmad 11/290, an-Nasa-i dalam ‘Amalul Yaum wal Lailah no. 596, Shahiih at-Targhiib wat Tarhiib 1/412 no. 652, Shahiih al-Jaami ‘ish Shaghiir no. 6427"
+    }
+  }
+}

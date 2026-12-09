@@ -1,38 +1,302 @@
 {
   "name": "dzikr-registry",
-  "tag": "v0.1.0",
+  "tag": "v0.2.0",
   "repository": "https://github.com/bdsanxz/dzikr-registry",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "attribution": "Dzikr data: dzikr-registry (https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection.",
+  "attribution": "Dzikr data: dzikr-registry (https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection and language.",
   "total_collections": 1,
   "total_items": 25,
-  "all": {
-    "asset": "dzikr-all.zip",
-    "size": 17103,
-    "sha256": "bd7c3cca6d277a40415c99102cf7f119cff67ba4cdf4f954f9215dd898887556",
-    "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.1.0/dzikr-all.zip",
-    "contents": [
-      "collections.json",
-      "collections/*.json"
-    ]
-  },
+  "total_languages": 13,
   "collections": [
     {
       "id": "pagi-petang",
       "title": {
-        "ind": "Dzikir Pagi dan Petang"
+        "ind": "Dzikir Pagi dan Petang",
+        "eng": "Morning and Evening Remembrances",
+        "msa": "Zikir Pagi dan Petang",
+        "urd": "صبح و شام کے اذکار",
+        "tur": "Sabah ve Akşam Zikirleri",
+        "ben": "সকাল ও সন্ধ্যার যিকির",
+        "fra": "Dhikr du matin et du soir",
+        "rus": "Зикры утра и вечера",
+        "zho": "晨昏赞念",
+        "spa": "Dhikr de la mañana y de la tarde",
+        "deu": "Dhikr am Morgen und am Abend",
+        "hin": "सुबह और शाम के ज़िक्र",
+        "fas": "اذکار صبح و شام"
       },
+      "file": "collections/pagi-petang.json",
       "source": "https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html",
       "items": 25,
       "languages": [
-        "ind"
-      ],
-      "file": "collections/pagi-petang.json",
-      "asset": "dzikr-pagi-petang.zip",
-      "size": 17103,
-      "sha256": "bd7c3cca6d277a40415c99102cf7f119cff67ba4cdf4f954f9215dd898887556",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.1.0/dzikr-pagi-petang.zip"
+        "ind",
+        "eng",
+        "msa",
+        "urd",
+        "tur",
+        "ben",
+        "fra",
+        "rus",
+        "zho",
+        "spa",
+        "deu",
+        "hin",
+        "fas"
+      ]
     }
-  ]
+  ],
+  "base": {
+    "asset": "dzikr-base.zip",
+    "size": 12089,
+    "sha256": "e75d21f45f66ca637269c34ca4313a745708257e91abdc6c662bf3fd843651d4",
+    "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-base.zip",
+    "contents": [
+      "collections.json",
+      "languages.json",
+      "collections/*.json"
+    ]
+  },
+  "languages": [
+    {
+      "code": "ind",
+      "language": "Indonesian",
+      "native": "Bahasa Indonesia",
+      "direction": "ltr",
+      "translator": "Yazid bin 'Abdul Qadir Jawas",
+      "method": "source",
+      "reviewed": true,
+      "quran_edition": null,
+      "slug": "indonesian",
+      "asset": "dzikr-indonesian.zip",
+      "size": 14386,
+      "sha256": "0cfdfb69332fef7580c3f4817660d773490796f310f2b96d71eda99d04ffe4d9",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-indonesian.zip",
+      "files": [
+        "translations/ind/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "eng",
+      "language": "English",
+      "native": "English",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "eng-ummmuhammad",
+      "slug": "english",
+      "asset": "dzikr-english.zip",
+      "size": 14221,
+      "sha256": "c22800b04c758adf3a0f02f2124af044c26f292fd2712592e215c0651541acd1",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-english.zip",
+      "files": [
+        "translations/eng/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "msa",
+      "language": "Malay",
+      "native": "Bahasa Melayu",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "msa-abdullahmuhamma",
+      "slug": "malay",
+      "asset": "dzikr-malay.zip",
+      "size": 14443,
+      "sha256": "b081bdda1e8072a47daa81d1dc19e784cee4e842f512fddbf4ac6c74a0957fdd",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-malay.zip",
+      "files": [
+        "translations/msa/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "urd",
+      "language": "Urdu",
+      "native": "اردو",
+      "direction": "rtl",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "urd-muhammadjunagar",
+      "slug": "urdu",
+      "asset": "dzikr-urdu.zip",
+      "size": 14895,
+      "sha256": "c54d0232afe801fe2b2869c30ccb590bbfd2a447ad7a6345339f13702a317eb2",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-urdu.zip",
+      "files": [
+        "translations/urd/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "tur",
+      "language": "Turkish",
+      "native": "Türkçe",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "tur-diyanetisleri",
+      "slug": "turkish",
+      "asset": "dzikr-turkish.zip",
+      "size": 14393,
+      "sha256": "2210032852e66348290913638e155d68c117581397a96dbb9a0db1c5b647c4cf",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-turkish.zip",
+      "files": [
+        "translations/tur/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "ben",
+      "language": "Bengali",
+      "native": "বাংলা",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "ben-abubakrzakaria",
+      "slug": "bengali",
+      "asset": "dzikr-bengali.zip",
+      "size": 15704,
+      "sha256": "5ab26e50993d2edd119f67d2c06e3aec81619b2090a5bf68b97c88ca0788487a",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-bengali.zip",
+      "files": [
+        "translations/ben/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "fra",
+      "language": "French",
+      "native": "Français",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "fra-muhammadhamidul",
+      "slug": "french",
+      "asset": "dzikr-french.zip",
+      "size": 14475,
+      "sha256": "92316941b6c4bc2e9f5b9afbcc3aceadffa11fd0577331bba6bfdacaa32a1765",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-french.zip",
+      "files": [
+        "translations/fra/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "rus",
+      "language": "Russian",
+      "native": "Русский",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "rus-elmirkuliev",
+      "slug": "russian",
+      "asset": "dzikr-russian.zip",
+      "size": 15333,
+      "sha256": "696af779111ef96549dcc2f0ea834b782a052bcaa119f4b89ecac9657ace0832",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-russian.zip",
+      "files": [
+        "translations/rus/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "zho",
+      "language": "Chinese (Simplified)",
+      "native": "简体中文",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "zho-majian",
+      "slug": "chinese-simplified",
+      "asset": "dzikr-chinese-simplified.zip",
+      "size": 14612,
+      "sha256": "727635a80358232b7bf81eb89a32531552ed5a6ff21d17d5580de3a82079235e",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-chinese-simplified.zip",
+      "files": [
+        "translations/zho/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "spa",
+      "language": "Spanish",
+      "native": "Español",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "spa-muhammadisagarc",
+      "slug": "spanish",
+      "asset": "dzikr-spanish.zip",
+      "size": 14457,
+      "sha256": "1a9bc2cde710097ede4763a884cce1ba492c2adfe93eaa19b39701aa54a01894",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-spanish.zip",
+      "files": [
+        "translations/spa/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "deu",
+      "language": "German",
+      "native": "Deutsch",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "deu-asfbubenheimand",
+      "slug": "german",
+      "asset": "dzikr-german.zip",
+      "size": 14600,
+      "sha256": "11dc9a10bb091f095040cb185adb6274b485766bc5eee0c2a652ee56444933be",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-german.zip",
+      "files": [
+        "translations/deu/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "hin",
+      "language": "Hindi",
+      "native": "हिन्दी",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "hin-suhelfarooqkhan",
+      "slug": "hindi",
+      "asset": "dzikr-hindi.zip",
+      "size": 15717,
+      "sha256": "e3c11557f52ea441bd1c5d5150ea02467a403cd399f24d9c60b644f04c478747",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-hindi.zip",
+      "files": [
+        "translations/hin/pagi-petang.json"
+      ]
+    },
+    {
+      "code": "fas",
+      "language": "Persian",
+      "native": "فارسی",
+      "direction": "rtl",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "fas-hussainansarian",
+      "slug": "persian",
+      "asset": "dzikr-persian.zip",
+      "size": 14904,
+      "sha256": "b9483afec227715d1d1e9d04c5bac04f8a4947f7cdef3eb9d30eb025f6d3d2fd",
+      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-persian.zip",
+      "files": [
+        "translations/fas/pagi-petang.json"
+      ]
+    }
+  ],
+  "all": {
+    "asset": "dzikr-all.zip",
+    "size": 105949,
+    "sha256": "3a201a018f633023f737efc7764e70c5aaf6da8424b040f78ec6607433075976",
+    "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-all.zip"
+  }
 }

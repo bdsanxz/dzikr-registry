@@ -1,0 +1,156 @@
+{
+  "collection": "pagi-petang",
+  "language": "zho",
+  "title": "晨昏赞念",
+  "times": {
+    "morning": "从晨礼至日出之间",
+    "evening": "从晡礼至日落之间",
+    "daily": "每天，随时"
+  },
+  "introduction": "阿奈斯·本·马立克 رضي الله عنه 传述说：“安拉的使者 صلي الله عليه وسلم 说：‘我与那些从晨礼直到日出都在赞念安拉的人同坐，比释放四名易卜拉欣之子（伊斯玛仪）后裔的奴隶更使我喜爱。我与那些从晡礼直到日落都在赞念安拉的人同坐，比释放四名奴隶更使我钟爱。’” [辑录于 Abu Dawud no. 3667，参见 Shahiih Abi Dawud 11/698 no. 3114 – Misykaatul Mashaabiih no. 970，hasan]\n\n伊玛目伊本·盖伊姆 رحمه الله 说：\n\n“其时间是从晨礼直到日出，以及从晡礼直到日落。”\n\n《古兰经》中关于晨昏赞念的依据。\n\nيَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْراً كَثِيراً. وَسَبِّحُوهُ بُكْرَةً وَأَصِيلاً\n\n“信道的人们啊！你们应当多多地记念安拉。应当在早晚赞颂祂。”[Al-Ahzab/33: 41-42]\n\n语言学家 al-Jauhari 说：(أَصِيلاً) 的意思是从晡礼到日落（Maghrib）之间的时间。”\n\nفَاصْبِرْ إِنَّ وَعْدَ اللَّهِ حَقٌّ وَاسْتَغْفِرْ لِذَنبِكَ وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْإِبْكَارِ\n\n“所以你应当忍耐，安拉的应许是真实的；你应当为你的罪过求饶，并在傍晚和清晨赞颂并称颂你的主。”[Al-Mu’min/40: 55]\n\n(الْإِبْكَار) 的意思是白天的开始，(الْعَشِيُّ) 的意思是白天的末尾。\n\n安拉 سبحانه و تعالي 说：\n\nفَاصْبِرْ عَلَى مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ الْغُرُوبِ\n\n“所以你应当对他们所说的话忍耐，应当在日出之前和日落之前赞颂你的主并称颂祂。”[Qaaf/50: 39]\n\n这也是对若干圣训的诠释：所谓“谁在早晚这样那样地说……”，其意是指在日出之前和日落之前，即从晨礼之后开始，以及之后的时间。\n\n（参见伊本·盖伊姆伊玛目在 Shahiih al-Waabilish Shayyib 第165-166页的解释）",
+  "items": {
+    "taawudz": {
+      "title": "求护词",
+      "translation": "我求安拉庇护，以防被诅咒的撒旦的诱惑。",
+      "count_note": "经文未注明次数；在念诵宝座经文之前念诵。"
+    },
+    "ayat-kursi": {
+      "title": "宝座经文",
+      "translation": "真主，除他外绝无应受崇拜的；他是永生不灭的，是维护万物的；瞌睡不能侵犯他，睡眠不能克服他；天地万物都是他的；不经他的许可，谁能在他那里替人说情呢？他知道他们面前的事，和他们身後的事；除他所启示的外，他们绝不能窥测他的玄妙；他的知觉，包罗天地。天地的维持，不能使他疲倦。他确是至尊的，确是至大的。",
+      "virtue": "谁在早晨念诵此节经文，就会受到保护，免受精灵（jin）的侵害，直到傍晚；谁在傍晚念诵，就会受到保护，免受精灵的侵害，直到清晨。",
+      "reference": "Mustadrak Al-Hakim 1/562, Shahiih at-Targhiib wat Tarhiib 1/418 no. 662, shahih"
+    },
+    "al-ikhlas": {
+      "title": "忠诚章",
+      "translation": "你说：他是真主，是独一的主； (1) 真主是万物所仰赖的； (2) 他没有生产，也没有被生产； (3) 没有任何物可以做他的匹敌。 (4)",
+      "reference": "辑录于 Abu Dawud no. 5082, an-Nasa-i VIII/250 与 at-Tirmidzi no. 3575, Ahmad V/312, Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "al-falaq": {
+      "title": "曙光章",
+      "translation": "你说: 我求庇于曙光的主 (1) 免遭他所创造者的毒害 (2) 免遭黑夜笼罩时的毒害 (3) 免遭吹破坚决的主意者的毒害 (4) 免遭嫉妒时的毒害。 (5)",
+      "reference": "辑录于 Abu Dawud no. 5082, an-Nasa-i VIII/250 与 at-Tirmidzi no. 3575, Ahmad V/312, Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "an-nas": {
+      "title": "世人章",
+      "translation": "你说: 我求庇于世人的主宰 (1) 世人的君王 (2) 世人的神明 (3) 免遭潜伏的教唆者的毒害 (4) 他在世人的胸中教唆 (5) 他是属于精灵和人类的。 (6)",
+      "virtue": "谁每天早晚诵读这三章，这三章便足以保护他免于一切（伤害）。",
+      "notes": "即保护他免受各种邪恶。",
+      "reference": "辑录于 Abu Dawud no. 5082, Shahiih Abu Dawud no. 4241, Annasa-i VIII 250 与 At-Tirmizi no. 3575 ，At-Tarmidzi 说：“这段圣训为 hasan shahih”，Ahmad V/312，来自 Abdullah bin Khubaib radhiyallahu ‘anhu。Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "ashbahna-wa-ashbahal-mulku": {
+      "title": "我们迎来清晨，王权归安拉",
+      "intro": "清晨时，安拉的使者 صلي الله عليه وسلم 诵读：",
+      "translation": "我们已进入清晨，王权唯属安拉，赞颂唯属安拉。除安拉外，绝无真正应受崇拜的神，祂是独一的，没有伙伴。王权属于祂，赞颂也属于祂，祂对万物都有全能。主啊，我求祢赐予今日的善事及其后的善事，我求祢庇护，使我免受今日的恶事及其后的恶事之害。主啊，我求祢庇护，使我免于懒惰与衰老的恶劣；主啊，我求祢庇护，使我免受火狱的刑罚和坟墓的刑罚。",
+      "reference": "辑录于 Muslim no. 2723 (75)，Abu Dawud no. 5071，以及 at-Tirmidzi 3390，shahih 来自 Abdullah Ibnu Mas’ud。"
+    },
+    "amsaina-wa-amsal-mulku": {
+      "title": "我们迎来傍晚，王权归安拉",
+      "intro": "傍晚时，安拉的使者 صلي الله عليه وسلم 诵读：",
+      "translation": "我们已进入傍晚，王权唯属安拉，赞颂唯属安拉。除安拉外，绝无真正应受崇拜的神，祂是独一的，没有伙伴。王权属于祂，赞颂也属于祂，祂对万物都有全能。主啊，我求祢赐予今夜的善事及其后的善事，我求祢庇护，使我免受今夜的恶事及其后的恶事之害。主啊，我求祢庇护，使我免于懒惰与衰老的恶劣；主啊，我求祢庇护，使我免受火狱的刑罚和坟墓的刑罚。",
+      "reference": "辑录于 Muslim no. 2723 (75)，Abu Dawud no. 5071，以及 at-Tirmidzi 3390，shahih 来自 Abdullah Ibnu Mas’ud。"
+    },
+    "allahumma-bika-ashbahna": {
+      "title": "主啊，因祢我们迎来清晨",
+      "intro": "清晨时，安拉的使者 صلي الله عليه وسلم 诵读：",
+      "translation": "主啊，因祢的恩典与助佑，我们迎来清晨；因祢的恩典与助佑，我们迎来傍晚。因祢的恩典与旨意，我们得以生存；因祢的恩典与旨意，我们得以死亡。复活（对于所有受造物而言）终归于祢。",
+      "reference": "辑录于 Al-Bukhari 见于 al-Adabul Mufrad no. 1199，此词句为 al-Bukhari 的词句，at-Tirmidzi no. 3391，Abu Dawud no. 5068，Ahmad 11/354，Ibnu Majah no. 3868，来自 Abu Hurairah Radhiyallahu ‘anhu。Shahiih al-Adabil Mufrad no. 911, shahih。另参见 Silsilah al-Ahaadiits ash-Shahiihah no. 262。"
+    },
+    "allahumma-bika-amsaina": {
+      "title": "主啊，因祢我们迎来傍晚",
+      "intro": "傍晚时，安拉的使者 صلي الله عليه وسلم 诵读：",
+      "translation": "主啊，因祢的恩典与助佑，我们迎来傍晚；因祢的恩典与助佑，我们迎来清晨。因祢的恩典与旨意，我们得以生存；因祢的恩典与旨意，我们得以死亡。归宿终归于祢（对于所有受造物而言）。",
+      "reference": "辑录于 Al-Bukhari 见于 al-Adabul Mufrad no. 1199，此词句为 al-Bukhari 的词句，at-Tirmidzi no. 3391，Abu Dawud no. 5068，Ahmad 11/354，Ibnu Majah no. 3868，来自 Abu Hurairah Radhiyallahu ‘anhu。Shahiih al-Adabil Mufrad no. 911, shahih。另参见 Silsilah al-Ahaadiits ash-Shahiihah no. 262。"
+    },
+    "sayyidul-istighfar": {
+      "title": "求饶恕之首",
+      "translation": "主啊，祢是我的主，除祢外绝无真正应受崇拜的神。是祢创造了我，我是祢的仆人。我尽力遵守我与祢的约定和承诺。我求祢庇护，使我免受我所作恶事的伤害。我承认祢赐予我的恩典，也承认我的罪过，故求祢饶恕我，因为除祢之外，没有谁能赦免罪过。",
+      "virtue": "谁怀着确信在清晨念诵此经，而在傍晚到来之前去世，他就是乐园的居民。谁怀着确信在傍晚念诵此经，而在清晨到来之前去世，他也是乐园的居民。",
+      "reference": "辑录于 Al-Bukhari no. 6306, 6323, Ahmad IV/122-125, an-Nasa-i VIII/279-280，来自 Syaddad bin Aus Radhiyallahu ‘anhu"
+    },
+    "allahumma-afini-fi-badani": {
+      "title": "主啊，求祢赐我身体康健",
+      "translation": "主啊，求祢保佑我的身体健康（使我免于疾病，以及我所不愿遇到的事情）。主啊，求祢保佑我的听力健康（使我免于疾病与罪恶，或我所不愿遇到的事情）。主啊，求祢保佑我的视力健康，除祢外绝无真正应受崇拜的神。主啊，我实在求祢庇护，使我免于不信与贫穷。我求祢庇护，使我免受坟墓的刑罚，除祢外绝无真正应受崇拜的神。",
+      "reference": "辑录于 Al-Bukhari 见于 Shahiib al-Adabil Mufrad no. 701，Abu Dawud no. 5090，Ahmad V/42，hasan。参见 Shahiih Al-Adabil Mufrad no.539"
+    },
+    "asalukal-afwa-wal-afiyah": {
+      "title": "主啊，我求祢赦免与平安",
+      "translation": "主啊，我实在求祢赐予今世与后世的赦免与平安。主啊，我实在求祢赐予我的宗教、今世、家人和财产方面的赦免与平安。主啊，求祢遮掩我的隐私（过失，以及不宜被人看见的事情），并使我安定，免于恐惧。主啊，求祢从我的前方、后方、右方、左方以及上方护佑我。我以祢的伟大求庇护，使我不致从脚下被吞没（我求庇护，免于被陷入地下）。",
+      "reference": "辑录于 Al-Bukhari 见于 al-Adabul Mufrad no. 1200，Abu Dawud no. 5074，An-Nasa-i VIII / 282，Ibnu Majah no. 3871，al-Hakim 1/517-518，等，来自 Ibnu Umar radhiyallahu ‘anhumaa。参见 Shahiih al-Adabul Mufrad no. 912, shahih"
+    },
+    "alimal-ghaibi-wasy-syahadah": {
+      "title": "主啊，知幽明者",
+      "translation": "啊知幽玄与显现的主，天地的创造者，万物的主宰与君王。我作证，除祢外绝无真正应受崇拜的神。我求祢庇护，使我免受自身之恶、撒旦及其引人以物配主的伤害，并使我免于对自己作恶，或促使某位穆斯林陷入此类恶事。",
+      "notes": "先知 صلي الله عليه وسلم 对艾布·伯克尔·绥迪格 رضي الله عنه 说：“你早晚以及打算入睡时，都应念诵此经。”",
+      "reference": "辑录于 Al-Bukhari 见于 Al-Adabul Mufrad 1202，at-Tirmidzi no.3392 与 Abu Daud no. 5067，参见 Shahih At- Tirmidzi no. 2798，Shahiih al-Adabil Mufrad no. 914, shahih。参见 Silsilah al-Ahaadiits ash-Shahiihah no. 2753"
+    },
+    "bismillahilladzi-la-yadhurru": {
+      "title": "奉安拉之名",
+      "translation": "奉安拉之名，凭祂的名，天地间没有任何事物能造成伤害。祂是全聆的，全知的。",
+      "virtue": "谁早晚各念诵三遍，就不会有任何事物伤害到他。",
+      "reference": "辑录于 At-Tirmidzi no. 3388, Abu Dawud no. 5088, Ibnu Majah no. 3869, al-Hakim 1/514, 与 Ahmad no. 446 dan 474, Tahqiq Ahmad Syakir。来自 ‘Utsman bin ‘Affan radhiyallahu ‘anhu，参见 Shahiih Ibni Majah no. 3120, al-Hakim 1/513, Shahiih al-Adabil Mufrad no. 513, Shahiih at-Targhiib wat Tarhiib 1/413 no. 655, sanad-nya shahih。"
+    },
+    "radhitu-billahi-rabba": {
+      "title": "我喜悦安拉为主",
+      "translation": "我喜悦安拉为我的主（为我自己，也为他人），以伊斯兰为我的宗教，以穆罕默德 صلي الله عليه وسلم 为我的先知（即安拉所派遣的使者）。",
+      "virtue": "谁早晚各念诵三遍，安拉将在复活日赐予他祂的喜悦。",
+      "reference": "辑录于 Ahmad IV/337, Abu Dawud no. 5072, at-Tirmidzi no. 3389, Ibnu Majah no. 3870, an-Nasa-i 见于 ‘Amalul Yaum wal Lailah no. 4 与 Ibnus Sunni no. 68，经 Imam al-Hakim 在 al-Mustadrak 1/518 中认证，并获 Imam adz-Dzahabi 认同，hasan。参见 Shahiih At Targhiib wat Tarhiib I/415 no. 657, Shahiih At Targhiib wat Tarhiib al-Waabilish Shayyib hal. 170, Zaadul Ma’aad II/372, Silsilah al-Ahaadiits ash-Shahiihah no. 2686。"
+    },
+    "ya-hayyu-ya-qayyum": {
+      "title": "啊永生者，啊自存者",
+      "translation": "啊永生的主，啊自存自立（不需要任何事物）的主，我凭祢的慈悯而求助。求祢为我整顿一切事务，不要把我的事务交由我自己，哪怕只是一眨眼的时间（没有得到祢的助佑）。",
+      "reference": "辑录于 An-Nasa-i 见于 ‘Amalul Yaum wal Lailah no. 575，以及 al-Hakim 1/545，参见 Shahiih at-Targhiib wat Tarhiib 1/417 no. 661，Ash-shahiihah no. 227，hasan，来自 Anas radhiyallahu ‘anhu"
+    },
+    "ashbahna-ala-fitratil-islam": {
+      "title": "我们在伊斯兰的正道上迎来清晨",
+      "translation": "清晨时，我们处于伊斯兰的天性（fitrah）之上，处于纯正的言辞（清净言）之上，处于我们的先知穆罕默德 صلي الله عليه وسلم 的宗教之上，处于我们的先祖易卜拉欣的宗教之上。他秉持正道，是顺服的穆斯林，并非以物配主者。",
+      "reference": "辑录于 Ahmad III/406, 407, ad-Darimi II/292 与 Ibnus Sunni 见于 Amalul Yaum wol Lailah no. 34, Misykaatul Mashaabiih no. 2415, Shahiihal-Jaami’ish Shaghiir no. 4674, shahih"
+    },
+    "amsaina-ala-fitratil-islam": {
+      "title": "我们在伊斯兰的正道上迎来傍晚",
+      "intro": "傍晚时，安拉的使者 صلي الله عليه وسلم 诵读：",
+      "translation": "傍晚时，我们处于伊斯兰的天性（fitrah）之上，处于纯正的言辞（清净言）之上，处于我们的先知穆罕默德 صلي الله عليه وسلم 的宗教之上，处于我们的先祖易卜拉欣的宗教之上。他秉持正道，是顺服的穆斯林，并非以物配主者。",
+      "reference": "辑录于 Ahmad III/406, 407, ad-Darimi II/292 与 Ibnus Sunni 见于 Amalul Yaum wol Lailah no. 34, Misykaatul Mashaabiih no. 2415, Shahiihal-Jaami’ish Shaghiir no. 4674, shahih"
+    },
+    "tahlil-10": {
+      "title": "认主词",
+      "translation": "除安拉外，绝无真正应受崇拜的神，祂是独一的，没有伙伴。王权属于祂，赞颂也属于祂，祂对万物都有全能。",
+      "count_note": "早晚各念1次，或每天念10次。",
+      "reference": "10次：辑录于 Muslim no. 2693, Ahmad V/420, Silsilah al-Ahaadiits ash-Shahiihah no. 113 与 114, Shahiih at-Targhiib wat Tarhiib 1/416 no. 660, shaahih\n\n早晚各1次：辑录于 Abu Dawud no. 5077, Ibnu Majah no. 3867，来自 Ab ‘Ayyasy Azzurraqy radhiyallahu ‘anhu，Shahiih Jaami’ish Shaghiir no. 6418, Misykaatul Mashaabiih no. 2395, Shahiih at-Targhiib 1/414 no. 656, shahih。"
+    },
+    "tahlil-100": {
+      "title": "认主词（100次）",
+      "translation": "除安拉外，绝无真正应受崇拜的神，祂是独一的，没有伙伴。王权属于祂，赞颂也属于祂，祂对万物都有全能。",
+      "count_note": "每天念100次；据 an-Nasa-i 的传述，为早上100次、傍晚100次。",
+      "virtue": "谁一天之中念诵100次，他将获得如同释放十个奴隶的回报，记录一百项善行，抹去一百项恶行，并在当天直到傍晚都受到撒旦的庇护。没有人能带来比他所携带的更好的东西，除非他比这更多地去做（此功修）。",
+      "notes": "据 an-Nasa-i（‘Amalul Yaum wal Lailah no. 580）及 Ibnus Sunni no. 75 的传述，来自 ‘Amr bin Syu’aib，来自其父，来自其祖父，其词为：“谁在早晨念诵100次，在傍晚念诵100次。”……因此，此dhikr 应在早晨念100次，傍晚念100次。参见 Silsilah al-Ahaadiits ash-Shahiihah no. 2762",
+      "reference": "辑录于 Al-Bukhari no. 3293 与 6403, Muslim IV/2071 no. 2691 (28), at-Tirmidzi no. 3468, Ibnu Majah no. 3798，来自圣门弟子 Abu Hurairah رضي الله عنه。"
+    },
+    "subhanallahi-wa-bihamdihi-adada-khalqih": {
+      "title": "安拉超绝完美，我赞颂祂，以所造万物之数",
+      "translation": "安拉超绝完美，我以赞颂祂来称颂，其数量如同祂所创造万物的数量；安拉超绝完美，合乎祂所喜悦的程度；安拉超绝完美，其重量如同祂宝座的重量；安拉超绝完美，其数量如同书写祂言辞所用的墨水。",
+      "reference": "辑录于 Muslim no. 2726。Syarah Muslim XVII/44。来自 Juwairiyah binti al- Harits radhiyallahu ‘anhuma"
+    },
+    "ilman-nafian": {
+      "title": "主啊，我求祢赐予有益的知识",
+      "translation": "主啊，我求祢赐予有益的知识、合法的给养，以及被接受的善功。",
+      "reference": "辑录于 Ibnu Majah no. 925, Shahiih Ibni Majah 1/152 no. 753, Ibnus Sunni 见于 ‘Amalul Yaum wal Lailah no. 54,110，以及 Ahmad VI / 294, 305, 318, 322。来自 Ummu Salamah，shahih"
+    },
+    "subhanallahi-wa-bihamdih": {
+      "title": "赞颂安拉，并赞美祂",
+      "translation": "安拉超绝完美，我赞颂祂。",
+      "notes": "先知 صلي الله عليه وسلم 最多的念诵数量是早晨一百次、傍晚一百次。至于有传述说达到一千次，则属于 munkar（不可靠），因为其圣训为 dha’if。（参见 Silsilah al-Ahaadiits adh-Dha-’iifah no. 5296）。",
+      "reference": "辑录于 Muslim no. 2691 与 no. 2692，来自 Abu Hurairah radhiyallahu ‘anhu；Syarah Muslim XVII / 17-18，Shahiih at-Targhiib wat Tarhiib 1/413 no. 653。"
+    },
+    "astaghfirullah-wa-atubu-ilaih": {
+      "title": "我向安拉求饶并忏悔",
+      "translation": "我向安拉求饶恕，并向祂忏悔。",
+      "notes": "عَنِ ابْنِ عُمَرَ قَالَ:قَالَ رَسُو لُ اللهِ صلي الله عليه وسلم : يَااَيُّهَا النَّسُ، تُوبُواإِلَيْ اللهِ. فَإِنِّيْ اَتُوبُ فِيْ الْيَومِ إِلَيْهِ مِانَةً مَرَّةٍ\n\n来自 Ibnu ‘Umar，他说：“安拉的使者 صلي الله عليه وسلم 说：‘人们啊，你们应当向安拉忏悔，我每天向祂忏悔一百次。’” [辑录于 Muslim no. 2702 (42)]。\n\n另一则传述来自 Agharr al-Muzani，安拉的使者 صلي الله عليه وسلم 说：\n\n[إِنَّهُ لَيُغَانُ عَلَى قَلْبِيْ وَإِنِّيْ لأَسْتَغْفِرُ اللهَ فِي الْيَوْمِ مِائَةَ مَرَّةٍ]\n\n“我的心有时会忘失，我每天向安拉求饶一百次。” [辑录于 Muslim no. 2702 (41)]\n\n先知 صلي الله عليه وسلم 说：“谁念诵：\n\nأَسْتَغْفِرُ اللهَ الْعَظِيْمَ الَّذِيْ لاَ إِلَـهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّوْمُ وَأَتُوْبُ إِلَيْهِ\n\n‘我向伟大的安拉求饶，除祂外绝无真正应受崇拜的神，祂是永生的，自存的，我并向祂忏悔。’\n\n则安拉将赦免他的罪过，即使他曾在战场上逃遁。” 辑录于 Abu Dawud no. 1517, at-Tirmidzi no. 3577 与 al-Hakim I/511。参见 Shahiih at-Tirmidzi III/282 no. 2381。\n\n经文中鼓励求饶与忏悔的，包括：（QS. Huud: 3），（QS. An-Nuur: 31），（QS. At-Tahriim: 8）等。",
+      "reference": "辑录于 Al-Bukhari/ Fat-hul Baari XI/101 与 Muslim no.2702"
+    },
+    "audzu-bikalimatillah": {
+      "title": "我以安拉的完美言辞求庇护",
+      "translation": "我以安拉完美的言辞求庇护，免受祂所创造之物的恶害。",
+      "reference": "辑录于 Ahmad 11/290, an-Nasa-i 见于 ‘Amalul Yaum wal Lailah no. 596, Shahiih at-Targhiib wat Tarhiib 1/412 no. 652, Shahiih al-Jaami ‘ish Shaghiir no. 6427"
+    }
+  }
+}

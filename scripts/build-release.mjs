@@ -1,9 +1,10 @@
-// Package data/ into release assets in dist/:
-//   dzikr-all.zip            collections.json + every collection
-//   dzikr-<collection>.zip   collections.json + one collection
-//   registry.json            machine-readable list of assets, collections, sizes, sha256
+// Package data/ into release assets in dist/, per language like quran-registry:
+//   dzikr-base.zip           collections.json + languages.json + collections/*.json (Arabic text, times, counts)
+//   dzikr-<language>.zip     translations/<code>/*.json for one language
+//   dzikr-all.zip            everything above in one file
+//   registry.json            machine-readable list of assets, languages, sizes, sha256
 // Every zip also carries LICENSE (CC BY 4.0) and ATTRIBUTION.md so the source stays traceable.
-// Every zip extracts into the same layout, so any of them can be unzipped into one folder.
+// Every zip extracts into the same layout, so base + any languages can be unzipped into one folder.
 //
 // Usage: node scripts/build-release.mjs [tag]
 
@@ -11,17 +12,17 @@ import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { fileURLToPath } from "node:url";
+import { DATA, ROOT, readJson } from "./lib/check.mjs";
 
-const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const DATA = path.join(ROOT, "data");
 const DIST = path.join(ROOT, "dist");
 const STAGE = path.join(DIST, ".stage");
 const tag = process.argv[2] ?? "v0.0.0-dev";
 const REPO = "bdsanxz/dzikr-registry";
 
 execFileSync(process.execPath, [path.join(ROOT, "scripts", "validate.mjs"), "--write"], { stdio: "inherit" });
-const collections = JSON.parse(fs.readFileSync(path.join(DATA, "collections.json"), "utf8"));
+const collections = readJson(path.join(DATA, "collections.json"));
+const languages = readJson(path.join(DATA, "languages.json"));
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 const sha256 = (f) => crypto.createHash("sha256").update(fs.readFileSync(f)).digest("hex");
 
 fs.rmSync(DIST, { recursive: true, force: true });
@@ -31,8 +32,7 @@ const LEGAL = [
   { src: path.join(ROOT, "LICENSE"), dest: "LICENSE" },
   { src: path.join(ROOT, "ATTRIBUTION.md"), dest: "ATTRIBUTION.md" },
 ];
-const INDEX = { src: path.join(DATA, "collections.json"), dest: "collections.json" };
-const collectionFile = (c) => ({ src: path.join(DATA, c.file), dest: c.file });
+const dataFile = (rel) => ({ src: path.join(DATA, rel), dest: rel });
 
 function makeZip(assetName, contentFiles /* [{src, dest}] */) {
   const files = [...LEGAL, ...contentFiles];
@@ -50,16 +50,19 @@ function makeZip(assetName, contentFiles /* [{src, dest}] */) {
     url: `https://github.com/${REPO}/releases/download/${tag}/${assetName}` };
 }
 
-const all = { ...makeZip("dzikr-all.zip", [INDEX, ...collections.map(collectionFile)]), contents: ["collections.json", "collections/*.json"] };
-const assets = collections.map((c) => ({
-  id: c.id,
-  title: c.title,
-  source: c.source,
-  items: c.items,
-  languages: c.languages,
-  file: c.file,
-  ...makeZip(`dzikr-${c.id}.zip`, [INDEX, collectionFile(c)]),
-}));
+const baseFiles = [dataFile("collections.json"), dataFile("languages.json"), ...collections.map((c) => dataFile(c.file))];
+const base = { ...makeZip("dzikr-base.zip", baseFiles), contents: ["collections.json", "languages.json", "collections/*.json"] };
+
+const langAssets = [];
+const langFiles = [];
+for (const l of languages) {
+  const files = collections.filter((c) => c.languages.includes(l.code)).map((c) => dataFile(`translations/${l.code}/${c.id}.json`));
+  if (!files.length) continue;
+  langFiles.push(...files);
+  const s = slug(l.language);
+  langAssets.push({ ...l, slug: s, ...makeZip(`dzikr-${s}.zip`, files), files: files.map((f) => f.dest) });
+}
+const all = makeZip("dzikr-all.zip", [...baseFiles, ...langFiles]);
 
 const registry = {
   name: "dzikr-registry",
@@ -67,15 +70,19 @@ const registry = {
   repository: `https://github.com/${REPO}`,
   license: "CC-BY-4.0",
   license_url: "https://creativecommons.org/licenses/by/4.0/",
-  attribution: `Dzikr data: dzikr-registry (https://github.com/${REPO}) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection.`,
+  attribution: `Dzikr data: dzikr-registry (https://github.com/${REPO}) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection and language.`,
   total_collections: collections.length,
   total_items: collections.reduce((n, c) => n + c.items, 0),
+  total_languages: langAssets.length,
+  collections: collections.map(({ id, title, file, source, items, languages }) => ({ id, title, file, source, items, languages })),
+  base,
+  languages: langAssets,
   all,
-  collections: assets,
 };
 fs.writeFileSync(path.join(DIST, "registry.json"), JSON.stringify(registry, null, 2) + "\n");
 fs.copyFileSync(path.join(DIST, "registry.json"), path.join(ROOT, "registry.json"));
 fs.rmSync(STAGE, { recursive: true, force: true });
 
-const total = [all, ...assets].reduce((n, a) => n + a.size, 0);
-console.log(`ok: ${1 + assets.length} zips (all + ${assets.length} collection(s)), ${(total / 1e3).toFixed(1)} KB in ${DIST}`);
+const assets = [base, ...langAssets, all];
+const total = assets.reduce((n, a) => n + a.size, 0);
+console.log(`ok: ${assets.length} zips (base + ${langAssets.length} languages + all), ${(total / 1e3).toFixed(1)} KB in ${DIST}`);

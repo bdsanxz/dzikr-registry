@@ -2,13 +2,37 @@
   {
     "id": "pagi-petang",
     "title": {
-      "ind": "Dzikir Pagi dan Petang"
+      "ind": "Dzikir Pagi dan Petang",
+      "eng": "Morning and Evening Remembrances",
+      "msa": "Zikir Pagi dan Petang",
+      "urd": "صبح و شام کے اذکار",
+      "tur": "Sabah ve Akşam Zikirleri",
+      "ben": "সকাল ও সন্ধ্যার যিকির",
+      "fra": "Dhikr du matin et du soir",
+      "rus": "Зикры утра и вечера",
+      "zho": "晨昏赞念",
+      "spa": "Dhikr de la mañana y de la tarde",
+      "deu": "Dhikr am Morgen und am Abend",
+      "hin": "सुबह और शाम के ज़िक्र",
+      "fas": "اذکار صبح و شام"
     },
     "file": "collections/pagi-petang.json",
     "source": "https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html",
     "items": 25,
     "languages": [
-      "ind"
+      "ind",
+      "eng",
+      "msa",
+      "urd",
+      "tur",
+      "ben",
+      "fra",
+      "rus",
+      "zho",
+      "spa",
+      "deu",
+      "hin",
+      "fas"
     ]
   }
 ]

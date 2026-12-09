@@ -1,18 +1,25 @@
 {
   "name": "dzikr-registry",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Dzikir and du'a collections as local JSON assets, starting with Dzikir Pagi dan Petang",
+  "description": "Dzikir and du'a collections as local JSON assets in 13 languages, released per language",
   "license": "CC-BY-4.0",
   "repository": "github:bdsanxz/dzikr-registry",
   "type": "module",
-  "files": ["data/", "LICENSE", "ATTRIBUTION.md"],
+  "files": [
+    "data/",
+    "LICENSE",
+    "ATTRIBUTION.md"
+  ],
   "exports": {
     "./collections.json": "./data/collections.json",
-    "./collections/*.json": "./data/collections/*.json"
+    "./languages.json": "./data/languages.json",
+    "./collections/*.json": "./data/collections/*.json",
+    "./translations/*.json": "./data/translations/*.json"
   },
   "scripts": {
     "validate": "node scripts/validate.mjs --write",
+    "fill-quran": "node scripts/fill-quran.mjs",
     "release:build": "node scripts/build-release.mjs"
   }
 }

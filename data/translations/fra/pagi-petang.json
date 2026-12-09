@@ -1,0 +1,156 @@
+{
+  "collection": "pagi-petang",
+  "language": "fra",
+  "title": "Dhikr du matin et du soir",
+  "times": {
+    "morning": "Entre Subh et le lever du soleil",
+    "evening": "Entre 'Asr et le coucher du soleil",
+    "daily": "Chaque jour, à tout moment"
+  },
+  "introduction": "D'après Anas bin Malik رضي الله عنه, il a dit : “Le Messager d'Allah صلي الله عليه وسلم a dit : ‘Rester assis avec ceux qui invoquent Allah depuis la prière de Subh jusqu'au lever du soleil m'est plus cher que d'affranchir quatre esclaves parmi les descendants d'Isma'il. Et rester assis avec ceux qui invoquent Allah depuis la prière de 'Asr jusqu'au coucher du soleil m'est plus cher que d'affranchir quatre esclaves.’” [Rapporté par Abu Dawud no. 3667, voir Shahiih Abi Dawud 11/698 no. 3114 – Misykaatul Mashaabiih no. 970, hasan]\n\nL'imam Ibnu Qayyim رحمه الله a dit :\n\n“Le temps est entre Subh et le lever du soleil, et entre 'Asr et le coucher du soleil.”\n\nPreuve tirée du Coran concernant le dhikr du matin et du soir.\n\nيَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْراً كَثِيراً. وَسَبِّحُوهُ بُكْرَةً وَأَصِيلاً\n\n“Ô vous qui croyez, invoquez Allah d'une invocation abondante. Et glorifiez-Le matin et soir.” [Al-Ahzab/33 : 41-42].\n\nAl-Jauhari (un linguiste arabe) a dit : (أَصِيلاً) signifie le temps entre 'Asr et Maghrib.”\n\nفَاصْبِرْ إِنَّ وَعْدَ اللَّهِ حَقٌّ وَاسْتَغْفِرْ لِذَنبِكَ وَسَبِّحْ بِحَمْدِ رَبِّكَ بِالْعَشِيِّ وَالْإِبْكَارِ\n\n“Sois donc patient, car la promesse d'Allah est vraie ; demande pardon pour ton péché et glorifie ton Seigneur en Le louant au soir et au matin.” [Al-Mu'min/40 : 55]\n\n(الْإِبْكَار) signifie le début du jour, tandis que (الْعَشِيُّ) signifie la fin du jour.\n\nAllah سبحانه و تعالي dit :\n\nفَاصْبِرْ عَلَى مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ الْغُرُوبِ\n\n“Sois patient face à ce qu'ils disent, et glorifie ton Seigneur en Le louant avant le lever du soleil et avant son coucher.” [Qaaf/50 : 39].\n\nC'est l'explication de ce qui est mentionné dans plusieurs hadiths du Messager d'Allah صلي الله عليه وسلم : que celui qui dit telle ou telle chose le matin et le soir…, c'est-à-dire avant le lever du soleil et avant son coucher, en commençant après la prière de Subh et après elle.\n\n(Voir l'explication de l'imam Ibnul Qayyim dans Shahiih al-Waabilish Shayyib p. 165-166)",
+  "items": {
+    "taawudz": {
+      "title": "Ta'awwudz",
+      "translation": "Je cherche refuge auprès d'Allah contre le diable maudit.",
+      "count_note": "La source ne mentionne pas de nombre ; à réciter avant l'Âyat al-Kursî."
+    },
+    "ayat-kursi": {
+      "title": "Âyat al-Kursî",
+      "translation": "Allah! Point de divinité à part Lui, le Vivant, Celui qui subsiste par lui-même «Al-Qayyûm». Ni somnolence ni sommeil ne Le saisissent. A Lui appartient tout ce qui est dans les cieux et sur la terre. Qui peut intercéder auprès de Lui sans Sa permission? Il connaît leur passé et leur futur. Et, de Sa science, ils n'embrassent que ce qu'Il veut. Son Trône «Kursiy», déborde les cieux et la terre, dont la garde ne Lui coûte aucune peine. Et Il est le Très Haut, le Très Grand",
+      "virtue": "Celui qui récite ce verset le matin sera protégé (des nuisances des djinns) jusqu'au soir. Et celui qui le récite le soir sera protégé (des nuisances des djinns) jusqu'au matin.",
+      "reference": "Mustadrak Al-Hakim 1/562, Shahiih at-Targhiib wat Tarhiib 1/418 no. 662, shahih"
+    },
+    "al-ikhlas": {
+      "title": "Sourate Al-Ikhlas",
+      "translation": "Dis: «Il est Allah, Unique (1) Allah, Le Seul à être imploré pour ce que nous désirons (2) Il n'a jamais engendré, n'a pas été engendré non plus (3) Et nul n'est égal à Lui» (4)",
+      "reference": "Rapporté par Abu Dawud no. 5082, an-Nasa-i VIII/250 et at-Tirmidzi no. 3575, Ahmad V/312, Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "al-falaq": {
+      "title": "Sourate Al-Falaq",
+      "translation": "Dis: «Je cherche protection auprès du Seigneur de l'aube naissante (1) contre le mal des êtres qu'Il a créés (2) contre le mal de l'obscurité quand elle s'approfondit (3) contre le mal de celles qui soufflent [les sorcières] sur les nœuds (4) et contre le mal de l'envieux quand il envie» (5)",
+      "reference": "Rapporté par Abu Dawud no. 5082, an-Nasa-i VIII/250 et at-Tirmidzi no. 3575, Ahmad V/312, Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "an-nas": {
+      "title": "Sourate An-Nas",
+      "translation": "Dis: «Je cherche protection auprès du Seigneur des hommes (1) Le Souverain des hommes (2) Dieu des hommes (3) contre le mal du mauvais conseiller, furtif (4) qui souffle le mal dans les poitrines des hommes (5) qu'il (le conseiller) soit un djinn, ou un être humain» (6)",
+      "virtue": "Celui qui récite ces trois sourates matin et soir, cela lui suffit contre toute chose",
+      "notes": "C'est-à-dire pour le protéger de diverses nuisances.",
+      "reference": "Rapporté par Abu Dawud no. 5082, Shahiih Abu Dawud no. 4241, an-Nasa-i VIII 250 et At-Tirmizi no. 3575 ; At-Tirmidzi dit « Ce hadith est hasan shahih » ; Ahmad V/312, d'après Abdullah bin Khubaib radhiyallahu ‘anhu. Shahiih at-Tirmidzi no. 2829, Tuhfatul Ahwadzi no. 3646, Shahiih at-Targhiib wat Tarhiib 1/411 no. 649, hasan shahih"
+    },
+    "ashbahna-wa-ashbahal-mulku": {
+      "title": "Ashbahnaa wa ashbahal mulku lillaah",
+      "intro": "Le matin, le Messager d'Allah صلي الله عليه وسلم récitait :",
+      "translation": "Nous sommes entrés dans le matin, et la royauté appartient à Allah, et la louange appartient à Allah. Il n'y a de divinité digne d'adoration en vérité excepté Allah, Unique, sans associé. À Lui la royauté et à Lui la louange, et Il est Capable de toute chose. Seigneur, je Te demande le bien de ce jour et le bien qui le suit. Je cherche refuge auprès de Toi contre le mal de ce jour et le mal qui le suit. Seigneur, je cherche refuge auprès de Toi contre la paresse et la misère de la vieillesse. Seigneur, je cherche refuge auprès de Toi contre le châtiment du Feu et le châtiment de la tombe.",
+      "reference": "Rapporté par Muslim no. 2723 (75), Abu Dawud no. 5071 et at-Tirmidzi 3390, shahih d'après Abdullah Ibnu Mas’ud."
+    },
+    "amsaina-wa-amsal-mulku": {
+      "title": "Amsainaa wa amsal mulku lillaah",
+      "intro": "Et le soir, le Messager d'Allah صلي الله عليه وسلم récitait :",
+      "translation": "Nous sommes entrés dans le soir, et la royauté appartient à Allah, et la louange appartient à Allah. Il n'y a de divinité digne d'adoration en vérité excepté Allah, Unique, sans associé. À Lui la royauté et à Lui la louange, et Il est Capable de toute chose. Seigneur, je Te demande le bien de cette nuit et le bien qui la suit. Je cherche refuge auprès de Toi contre le mal de cette nuit et le mal qui la suit. Seigneur, je cherche refuge auprès de Toi contre la paresse et la misère de la vieillesse. Seigneur, je cherche refuge auprès de Toi contre le châtiment du Feu et le châtiment de la tombe.",
+      "reference": "Rapporté par Muslim no. 2723 (75), Abu Dawud no. 5071 et at-Tirmidzi 3390, shahih d'après Abdullah Ibnu Mas’ud."
+    },
+    "allahumma-bika-ashbahna": {
+      "title": "Allaahumma bika ashbahnaa",
+      "intro": "Le matin, le Messager d'Allah صلي الله عليه وسلم récitait :",
+      "translation": "Ô Allah, par Ta miséricorde et Ton secours, nous sommes entrés dans le matin, et par Ta miséricorde et Ton secours nous entrons dans le soir. Par Ta miséricorde et Ta volonté nous vivons, et par Ta miséricorde et Ta volonté nous mourons. Et vers Toi est la résurrection (de toute créature).",
+      "reference": "Rapporté par Al-Bukhari dans al-Adabul Mufrad no. 1199, cette formulation est celle d'al-Bukhari ; at-Tirmidzi no. 3391, Abu Dawud no. 5068, Ahmad 11/354, Ibnu Majah no. 3868, d'après Abu Hurairah Radhiyallahu ‘anhu. Shahiih al-Adabil Mufrad no. 911, shahih. Voir aussi Silsilah al-Ahaadiits ash-Shahiihah no. 262."
+    },
+    "allahumma-bika-amsaina": {
+      "title": "Allaahumma bika amsainaa",
+      "intro": "Et le soir, le Messager d'Allah صلي الله عليه وسلم récitait :",
+      "translation": "Ô Allah, par Ta miséricorde et Ton secours, nous sommes entrés dans le soir, et par Ta miséricorde et Ton secours nous entrons dans le matin. Par Ta miséricorde et Ta volonté nous vivons, et par Ta miséricorde et Ta volonté nous mourons. Et vers Toi est le retour (de toute créature).",
+      "reference": "Rapporté par Al-Bukhari dans al-Adabul Mufrad no. 1199, cette formulation est celle d'al-Bukhari ; at-Tirmidzi no. 3391, Abu Dawud no. 5068, Ahmad 11/354, Ibnu Majah no. 3868, d'après Abu Hurairah Radhiyallahu ‘anhu. Shahiih al-Adabil Mufrad no. 911, shahih. Voir aussi Silsilah al-Ahaadiits ash-Shahiihah no. 262."
+    },
+    "sayyidul-istighfar": {
+      "title": "Sayyidul Istighfar",
+      "translation": "Ô Allah, Tu es mon Seigneur, il n'y a de divinité digne d'adoration en vérité excepté Toi ; c'est Toi qui m'as créé, et je suis Ton serviteur. Je tiens mon engagement envers Toi autant que je le peux. Je cherche refuge auprès de Toi contre le mal de ce que j'ai commis. Je reconnais Ton bienfait envers moi et je reconnais mon péché ; pardonne-moi donc, car nul ne pardonne les péchés excepté Toi.",
+      "virtue": "Celui qui le récite avec certitude le matin et meurt avant le soir fait partie des gens du Paradis. Et celui qui le récite avec certitude le soir et meurt avant le matin fait partie des gens du Paradis.",
+      "reference": "Rapporté par Al-Bukhari no. 6306, 6323, Ahmad IV/122-125, an-Nasa-i VIII/279-280, d'après Syaddad bin Aus Radhiyallahu ‘anhu"
+    },
+    "allahumma-afini-fi-badani": {
+      "title": "Allaahumma 'aafinii fii badanii",
+      "translation": "Ô Allah, préserve mon corps (des maladies et de ce que je n'aime pas). Ô Allah, préserve mon ouïe (des maladies, de la désobéissance, ou de ce que je n'aime pas). Ô Allah, préserve ma vue ; il n'y a de divinité digne d'adoration en vérité excepté Toi. Ô Allah, je cherche refuge auprès de Toi contre la mécréance et la pauvreté. Je cherche refuge auprès de Toi contre le châtiment de la tombe ; il n'y a de divinité digne d'adoration en vérité excepté Toi.",
+      "reference": "Rapporté par Al-Bukhari dans Shahiib al-Adabil Mufrad no. 701, Abu Dawud no. 5090, Ahmad V/42, hasan. Voir Shahiih Al-Adabil Mufrad no. 539"
+    },
+    "asalukal-afwa-wal-afiyah": {
+      "title": "Allaahumma innii as-alukal 'afwa wal 'aafiyah",
+      "translation": "Ô Allah, je Te demande la bonne grâce et la sécurité dans ce monde et dans l'au-delà. Ô Allah, je Te demande la bonne grâce et la sécurité dans ma religion, mon monde, ma famille et mes biens. Ô Allah, couvre mes défauts (mes fautes et ce qui ne doit pas être vu) et rassure-moi contre la peur. Ô Allah, protège-moi par devant, par derrière, à ma droite, à ma gauche et au-dessus de moi. Je cherche refuge dans Ta grandeur contre le fait d'être emporté par en dessous (je cherche refuge contre l'engloutissement dans la terre).",
+      "reference": "Rapporté par Al-Bukhari dans al-Adabul Mufrad no. 1200, Abu Dawud no. 5074, An-Nasa-i VIII / 282, Ibnu Majah no. 3871, al-Hakim 1/517-518, et d'autres, d'après Ibnu Umar radhiyallahu ‘anhumaa. Voir Shahiih al-Adabul Mufrad no. 912, shahih"
+    },
+    "alimal-ghaibi-wasy-syahadah": {
+      "title": "Allaahumma 'aalimal ghaibi wasy syahaadah",
+      "translation": "Ô Allah, Connaisseur de l'invisible et du visible, Seigneur et Créateur des cieux et de la terre, Maître de toute chose, je témoigne qu'il n'y a de divinité digne d'adoration en vérité excepté Toi. Je cherche refuge auprès de Toi contre le mal de mon âme, contre le diable et son incitation à associer à Allah (je cherche refuge auprès de Toi) contre le fait de commettre un mal envers moi-même ou de pousser un musulman vers cela.",
+      "notes": "Le Prophète صلي الله عليه وسلم a dit à Abu Bakr ash-Shiddiq رضي الله عنه : “Récite-le le matin et le soir, et lorsque tu veux dormir.”",
+      "reference": "Rapporté par Al-Bukhari dans Al-Adabul Mufrad 1202, at-Tirmidzi no.3392 et Abu Daud no. 5067, voir Shahih At- Tirmidzi no. 2798, Shahiih al-Adabil Mufrad no. 914, shahih. Voir Silsilah al-Ahaadiits ash-Shahiihah no. 2753"
+    },
+    "bismillahilladzi-la-yadhurru": {
+      "title": "Bismillaahilladzii laa yadhurru",
+      "translation": "Au nom d'Allah, dont le Nom fait que rien ne nuit, ni sur la terre ni dans le ciel. Il est l'Audient, l'Omniscient.",
+      "virtue": "Celui qui le récite trois fois le matin et le soir, rien ne lui nuira.",
+      "reference": "Rapporté par At-Tirmidzi no. 3388, Abu Dawud no. 5088, Ibnu Majah no. 3869, al-Hakim 1/514, et Ahmad no. 446 et 474, tahqiq Ahmad Syakir. D'après ‘Utsman bin ‘Affan radhiyallahu ‘anhu, voir Shahiih Ibni Majah no. 3120, al-Hakim 1/513, Shahiih al-Adabil Mufrad no. 513, Shahiih at-Targhiib wat Tarhiib 1/413 no. 655, son isnad est shahih."
+    },
+    "radhitu-billahi-rabba": {
+      "title": "Radhiitu billaahi rabbaa",
+      "translation": "Je suis satisfait d'Allah comme Seigneur (pour moi et pour les autres), de l'Islam comme religion, et de Muhammad صلي الله عليه وسلم comme Prophète (envoyé par Allah).",
+      "virtue": "Celui qui le récite trois fois le matin et le soir, Allah lui accordera Son agrément le jour de la Résurrection.",
+      "reference": "Rapporté par Ahmad IV/337, Abu Dawud no. 5072, at-Tirmidzi no. 3389, Ibnu Majah no. 3870, an-Nasa-i dans ‘Amalul Yaum wal Lailah no. 4 et Ibnus Sunni no. 68, authentifié par l'imam al-Hakim dans al-Mustadrak 1/518 et approuvé par l'imam adz-Dzahabi, hasan. Voir Shahiih At Targhiib wat Tarhiib I/415 no. 657, Shahiih At Targhiib wat Tarhiib al-Waabilish Shayyib p. 170, Zaadul Ma’aad II/372, Silsilah al-Ahaadiits ash-Shahiihah no. 2686."
+    },
+    "ya-hayyu-ya-qayyum": {
+      "title": "Yaa Hayyu yaa Qayyuum",
+      "translation": "Ô Seigneur Vivant, ô Seigneur Subsistant par Lui-même (qui n'a besoin de rien), c'est par Ta miséricorde que je demande secours. Rends bonne toute ma situation, et ne me laisse pas à moi-même, ne serait-ce qu'un clin d'œil (sans Ton secours).",
+      "reference": "Rapporté par An-Nasa-i dans ‘Amalul Yaum wal Lailah no. 575, et al-Hakim 1/545, voir Shahiih at-Targhiib wat Tarhiib 1/417 no. 661, Ash-shahiihah no. 227, hasan, d'après Anas radhiyallahu ‘anhu"
+    },
+    "ashbahna-ala-fitratil-islam": {
+      "title": "Ashbahnaa 'alaa fithratil Islaam",
+      "translation": "Au matin, nous sommes sur la nature originelle (fitrah) de la religion de l'Islam, la parole de sincérité, la religion de notre Prophète Muhammad صلي الله عليه وسلم et la religion de notre père Ibrahim, qui était droit, musulman, et qui n'était pas du nombre des associateurs.",
+      "reference": "Rapporté par Ahmad III/406, 407, ad-Darimi II/292 et Ibnus Sunni dans Amalul Yaum wol Lailah no. 34, Misykaatul Mashaabiih no. 2415, Shahiihal-Jaami’ish Shaghiir no. 4674, shahih"
+    },
+    "amsaina-ala-fitratil-islam": {
+      "title": "Amsainaa 'alaa fithratil Islaam",
+      "intro": "Et le soir, le Messager d'Allah صلي الله عليه وسلم récitait :",
+      "translation": "Le soir, nous sommes sur la nature originelle (fitrah) de la religion de l'Islam, la parole de sincérité, la religion de notre Prophète Muhammad صلي الله عليه وسلم et la religion de notre père Ibrahim, qui était droit, musulman, et qui n'était pas du nombre des associateurs.",
+      "reference": "Rapporté par Ahmad III/406, 407, ad-Darimi II/292 et Ibnus Sunni dans Amalul Yaum wol Lailah no. 34, Misykaatul Mashaabiih no. 2415, Shahiihal-Jaami’ish Shaghiir no. 4674, shahih"
+    },
+    "tahlil-10": {
+      "title": "Laa ilaaha illallaah wahdahu laa syariika lah",
+      "translation": "Il n'y a de divinité digne d'adoration en vérité excepté Allah, Unique, sans associé. À Lui la royauté et à Lui la louange. Et Il est Capable de toute chose.",
+      "count_note": "Récité 1 fois le matin et le soir, ou 10 fois chaque jour.",
+      "reference": "10x : Rapporté par Muslim no. 2693, Ahmad V/420, Silsilah al-Ahaadiits ash-Shahiihah no. 113 et 114, Shahiih at-Targhiib wat Tarhiib 1/416 no. 660, shaahih\n\n1x matin et soir : Rapporté par Abu Dawud no. 5077, Ibnu Majah no. 3867, d'après Ab ‘Ayyasy Azzurraqy radhiyallahu ‘anhu, Shahiih Jaami’ish Shaghiir no. 6418, Misykaatul Mashaabiih no. 2395, Shahiih at-Targhiib 1/414 no. 656, shahih."
+    },
+    "tahlil-100": {
+      "title": "Laa ilaaha illallaah wahdahu laa syariika lah (100x)",
+      "translation": "Il n'y a de divinité digne d'adoration en vérité excepté Allah, Unique, sans associé. À Lui la royauté et à Lui la louange. Et Il est Capable de toute chose.",
+      "count_note": "Récité 100 fois chaque jour ; selon la transmission de an-Nasa-i, 100 fois le matin et 100 fois le soir.",
+      "virtue": "Celui qui le récite 100 fois dans une journée, il lui sera accordé (la récompense de) l'affranchissement de dix esclaves, cent bonnes actions lui seront inscrites, cent mauvaises actions lui seront effacées, et il sera protégé du diable ce jour-là jusqu'au soir. Nul ne peut apporter mieux que ce qu'il a apporté, à moins d'en avoir fait davantage.",
+      "notes": "Dans la transmission de an-Nasa-i (‘Amalul Yaum wal Lailah no. 580) et d'Ibnus Sunni no. 75, d'après ‘Amr bin Syu’aib, de son père, de son grand-père, avec la formulation : “Celui qui le récite 100 fois le matin et 100 fois le soir.”… Ainsi, ce dhikr se récite 100 fois le matin et 100 fois le soir. Voir Silsilah al-Ahaadiits ash-Shahiihah no. 2762",
+      "reference": "Rapporté par Al-Bukhari no. 3293 et 6403, Muslim IV/2071 no. 2691 (28), at-Tirmidzi no. 3468, Ibnu Majah no. 3798, d'après le Compagnon Abu Hurairah رضي الله عنه."
+    },
+    "subhanallahi-wa-bihamdihi-adada-khalqih": {
+      "title": "Subhaanallaahi wa bihamdihi 'adada khalqih",
+      "translation": "Gloire à Allah, je Le loue autant que le nombre de Ses créatures ; gloire à Allah selon Son agrément, gloire à Allah à la mesure du poids de Son Trône, et gloire à Allah autant que l'encre (qui écrit) Ses paroles.",
+      "reference": "Rapporté par Muslim no. 2726. Syarah Muslim XVII/44. D'après Juwairiyah binti al-Harits radhiyallahu ‘anhuma"
+    },
+    "ilman-nafian": {
+      "title": "Allaahumma innii as-aluka 'ilman naafi'aa",
+      "translation": "Ô Allah, je Te demande une science utile, une subsistance licite et des œuvres agréées.",
+      "reference": "Rapporté par Ibnu Majah no. 925, Shahiih Ibni Majah 1/152 no. 753, Ibnus Sunni dans ‘Amalul Yaum wal Lailah no. 54, 110, et Ahmad VI / 294, 305, 318, 322. D'après Ummu Salamah, shahih"
+    },
+    "subhanallahi-wa-bihamdih": {
+      "title": "Subhaanallaahi wa bihamdih",
+      "translation": "Gloire à Allah, je Le loue.",
+      "notes": "Le plus grand nombre des invocations du Prophète était de cent le matin et de cent le soir. Quant aux récits mentionnant mille, ils sont munkar, car leur hadith est dha'if. (Silsilah al-Ahaadiits adh-Dha-’iifah no. 5296).",
+      "reference": "Rapporté par Muslim no. 2691 et no. 2692, d'après Abu Hurairah radhiyallahu ‘anhu ; Syarah Muslim XVII / 17-18, Shahiih at-Targhiib wat Tarhiib 1/413 no. 653."
+    },
+    "astaghfirullah-wa-atubu-ilaih": {
+      "title": "Astaghfirullaaha wa atuubu ilaih",
+      "translation": "Je demande pardon à Allah et je me repens auprès de Lui.",
+      "notes": "عَنِ ابْنِ عُمَرَ قَالَ:قَالَ رَسُو لُ اللهِ صلي الله عليه وسلم : يَااَيُّهَا النَّسُ، تُوبُواإِلَيْ اللهِ. فَإِنِّيْ اَتُوبُ فِيْ الْيَومِ إِلَيْهِ مِانَةً مَرَّةٍ\n\nD'après Ibnu ‘Umar, il a dit : “Le Messager d'Allah صلي الله عليه وسلم a dit : ‘Ô gens, repentez-vous auprès d'Allah, car je me repens à Lui cent fois par jour.’” [Rapporté par Muslim no. 2702 (42)].\n\nDans une autre transmission, d'après Agharr al-Muzani, le Messager d'Allah صلي الله عليه وسلم a dit :\n\n[إِنَّهُ لَيُغَانُ عَلَى قَلْبِيْ وَإِنِّيْ لأَسْتَغْفِرُ اللهَ فِي الْيَوْمِ مِائَةَ مَرَّةٍ]\n\n“Mon cœur est parfois voilé, et je demande pardon à Allah cent fois par jour.” [Rapporté par Muslim no. 2702 (41)]\n\nLe Prophète صلي الله عليه وسلم a dit : “Celui qui dit :\n\nأَسْتَغْفِرُ اللهَ الْعَظِيْمَ الَّذِيْ لاَ إِلَـهَ إِلاَّ هُوَ الْحَيُّ الْقَيُّوْمُ وَأَتُوْبُ إِلَيْهِ\n\n‘Je demande pardon à Allah le Très Grand, il n'y a de divinité digne d'adoration en vérité excepté Lui, le Vivant, le Subsistant par Lui-même, et je me repens à Lui.’\n\nAlors Allah lui pardonnera ses péchés, même s'il a fui du champ de bataille.” Rapporté par Abu Dawud no. 1517, at-Tirmidzi no. 3577 et al-Hakim I/511. Voir Shahiih at-Tirmidzi III/282 no. 2381.\n\nLes versets qui recommandent l'istighfar et le repentir sont notamment : (QS. Huud : 3), (QS. An-Nuur : 31), (QS. At-Tahriim : 8) et d'autres.",
+      "reference": "Rapporté par Al-Bukhari / Fat-hul Baari XI/101 et Muslim no.2702"
+    },
+    "audzu-bikalimatillah": {
+      "title": "A'uudzu bikalimaatillaahit taammaati",
+      "translation": "Je cherche refuge dans les paroles parfaites d'Allah, contre le mal de ce qu'Il a créé.",
+      "reference": "Rapporté par Ahmad 11/290, an-Nasa-i dans ‘Amalul Yaum wal Lailah no. 596, Shahiih at-Targhiib wat Tarhiib 1/412 no. 652, Shahiih al-Jaami ‘ish Shaghiir no. 6427"
+    }
+  }
+}

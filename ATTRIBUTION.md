@@ -7,7 +7,7 @@ Source: https://github.com/bdsanxz/dzikr-registry
 
 If you use this data in an app, website, book or dataset, include a credit like this one in your about page, credits screen, README or documentation:
 
-> Dzikr data: [dzikr-registry](https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <the `source` of the collection you use>.
+> Dzikr data: [dzikr-registry](https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <the `source` of the collection you use>. Translation: <the `translator` of the language you use>.
 
 CC BY 4.0 requires you to:
 
@@ -18,6 +18,11 @@ CC BY 4.0 requires you to:
 ## Upstream sources
 
 Each collection names its source in its `source` field. The Arabic texts are from the Qur'an and the hadith. The Indonesian translations, virtues (`virtue`), takhrij (`reference`) and notes come from the source author, and their rights stay with that author and publisher. This license covers the structure and packaging of this repository and does not override those rights.
+
+### Other languages
+
+- Every language except Indonesian is a machine translation (Claude Haiku) of the Arabic, with the Indonesian as a guide, made for this repository. These translations have not been reviewed; `method` and `reviewed` in `languages.json` record this per language.
+- Qur'an passages in those languages are not machine translated. They are copied from the edition named in `quran_edition` in `languages.json`, taken from [quran-registry](https://github.com/bdsanxz/quran-registry), which is based on [fawazahmed0/quran-api](https://github.com/fawazahmed0/quran-api). Please also credit that translator, as quran-registry asks.
 
 ### `pagi-petang`: Dzikir Pagi dan Petang
 
