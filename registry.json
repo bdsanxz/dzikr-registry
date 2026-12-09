@@ -49,7 +49,7 @@
   "base": {
     "asset": "dzikr-base.zip",
     "size": 12089,
-    "sha256": "e75d21f45f66ca637269c34ca4313a745708257e91abdc6c662bf3fd843651d4",
+    "sha256": "2f1f64cf0cc59bdb432ad5aa06843299629ea7a91535d5058792917887b7866a",
     "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-base.zip",
     "contents": [
       "collections.json",
@@ -70,7 +70,7 @@
       "slug": "indonesian",
       "asset": "dzikr-indonesian.zip",
       "size": 14386,
-      "sha256": "0cfdfb69332fef7580c3f4817660d773490796f310f2b96d71eda99d04ffe4d9",
+      "sha256": "ac55e9df2be00eccbc6fdc00bcdbd2325f6c4f33b1233e052d517363243e6fa3",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-indonesian.zip",
       "files": [
         "translations/ind/pagi-petang.json"
@@ -88,7 +88,7 @@
       "slug": "english",
       "asset": "dzikr-english.zip",
       "size": 14221,
-      "sha256": "c22800b04c758adf3a0f02f2124af044c26f292fd2712592e215c0651541acd1",
+      "sha256": "396d7818132b599edd6b0b63d9e448ff23902052ecf4b33041db7bb9f358d177",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-english.zip",
       "files": [
         "translations/eng/pagi-petang.json"
@@ -106,7 +106,7 @@
       "slug": "malay",
       "asset": "dzikr-malay.zip",
       "size": 14443,
-      "sha256": "b081bdda1e8072a47daa81d1dc19e784cee4e842f512fddbf4ac6c74a0957fdd",
+      "sha256": "c6a7dce4301716418522b9ae243aa1c4b934e07c228f99117984bd5995558305",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-malay.zip",
       "files": [
         "translations/msa/pagi-petang.json"
@@ -124,7 +124,7 @@
       "slug": "urdu",
       "asset": "dzikr-urdu.zip",
       "size": 14895,
-      "sha256": "c54d0232afe801fe2b2869c30ccb590bbfd2a447ad7a6345339f13702a317eb2",
+      "sha256": "37ed214d71b408f833579f8de25415f7eb622783bc7b8167457dda994d020ed6",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-urdu.zip",
       "files": [
         "translations/urd/pagi-petang.json"
@@ -142,7 +142,7 @@
       "slug": "turkish",
       "asset": "dzikr-turkish.zip",
       "size": 14393,
-      "sha256": "2210032852e66348290913638e155d68c117581397a96dbb9a0db1c5b647c4cf",
+      "sha256": "4bb4373ae9f45c39d5ecf98ab16f316654ed180f8518dae9b756f334ab81af54",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-turkish.zip",
       "files": [
         "translations/tur/pagi-petang.json"
@@ -160,7 +160,7 @@
       "slug": "bengali",
       "asset": "dzikr-bengali.zip",
       "size": 15704,
-      "sha256": "5ab26e50993d2edd119f67d2c06e3aec81619b2090a5bf68b97c88ca0788487a",
+      "sha256": "167a9439bebf2ef6f4313b4cdd5d3175f071f83abec33f034cf3f0902ea314b7",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-bengali.zip",
       "files": [
         "translations/ben/pagi-petang.json"
@@ -178,7 +178,7 @@
       "slug": "french",
       "asset": "dzikr-french.zip",
       "size": 14475,
-      "sha256": "92316941b6c4bc2e9f5b9afbcc3aceadffa11fd0577331bba6bfdacaa32a1765",
+      "sha256": "0e4b1a6e94bc00acadf1780cc7e45751b74f1f4b13137c385221a0333258de72",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-french.zip",
       "files": [
         "translations/fra/pagi-petang.json"
@@ -196,7 +196,7 @@
       "slug": "russian",
       "asset": "dzikr-russian.zip",
       "size": 15333,
-      "sha256": "696af779111ef96549dcc2f0ea834b782a052bcaa119f4b89ecac9657ace0832",
+      "sha256": "58535efec22c057eb6b5d5231ccf9155751d1c3a50527b78d8db25706f62faa1",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-russian.zip",
       "files": [
         "translations/rus/pagi-petang.json"
@@ -214,7 +214,7 @@
       "slug": "chinese-simplified",
       "asset": "dzikr-chinese-simplified.zip",
       "size": 14612,
-      "sha256": "727635a80358232b7bf81eb89a32531552ed5a6ff21d17d5580de3a82079235e",
+      "sha256": "96fc2924b8e33608441a544e983d7e301a26a2f0b1b9c9b95275e490459d4ba1",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-chinese-simplified.zip",
       "files": [
         "translations/zho/pagi-petang.json"
@@ -232,7 +232,7 @@
       "slug": "spanish",
       "asset": "dzikr-spanish.zip",
       "size": 14457,
-      "sha256": "1a9bc2cde710097ede4763a884cce1ba492c2adfe93eaa19b39701aa54a01894",
+      "sha256": "a7e5a9a3f960449af23b91a672831fd201a61c90207540de02260ef9f9aecedf",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-spanish.zip",
       "files": [
         "translations/spa/pagi-petang.json"
@@ -250,7 +250,7 @@
       "slug": "german",
       "asset": "dzikr-german.zip",
       "size": 14600,
-      "sha256": "11dc9a10bb091f095040cb185adb6274b485766bc5eee0c2a652ee56444933be",
+      "sha256": "246b7c9efd53beb60cb694cd5c3c8cea2984d85d08ccaf5cb2d7b1a4308c432d",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-german.zip",
       "files": [
         "translations/deu/pagi-petang.json"
@@ -268,7 +268,7 @@
       "slug": "hindi",
       "asset": "dzikr-hindi.zip",
       "size": 15717,
-      "sha256": "e3c11557f52ea441bd1c5d5150ea02467a403cd399f24d9c60b644f04c478747",
+      "sha256": "eb2f9b3b75cdfc65203eabbcc73d959729c292ee1cd7695dae8e6fe42972fc2b",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-hindi.zip",
       "files": [
         "translations/hin/pagi-petang.json"
@@ -286,7 +286,7 @@
       "slug": "persian",
       "asset": "dzikr-persian.zip",
       "size": 14904,
-      "sha256": "b9483afec227715d1d1e9d04c5bac04f8a4947f7cdef3eb9d30eb025f6d3d2fd",
+      "sha256": "5ff583981c8ab056a2381f9ee0a4a42b568c52eedff76acf227a772d619746d5",
       "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-persian.zip",
       "files": [
         "translations/fas/pagi-petang.json"
@@ -296,7 +296,7 @@
   "all": {
     "asset": "dzikr-all.zip",
     "size": 105949,
-    "sha256": "3a201a018f633023f737efc7764e70c5aaf6da8424b040f78ec6607433075976",
+    "sha256": "466cdda9bdc1c171c35c81bd9b49bbd62066442fa989a9971f0222e91c545d74",
     "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.2.0/dzikr-all.zip"
   }
 }
