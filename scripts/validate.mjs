@@ -48,6 +48,7 @@ for (const entry of index) {
     if (!Array.isArray(it.time) || !it.time.length || !it.time.every((t) => TIMES.has(t))) fail(w, `bad time ${JSON.stringify(it.time)}`);
     if (!Number.isInteger(it.count) || it.count < 1) fail(w, `bad count ${it.count}`);
     if (typeof it.arabic !== "string" || !ARABIC.test(it.arabic)) fail(w, "arabic missing");
+    if ("latin" in it && (typeof it.latin !== "string" || !/^[A-Za-z][A-Za-z' ,.;!?:-]*$/.test(it.latin))) fail(w, "latin must be plain Latin letters");
     if ("quran" in it) {
       const q = it.quran;
       if (!Number.isInteger(q.chapter) || q.chapter < 1 || q.chapter > 114 || !Array.isArray(q.verses) || q.verses.length !== 2 || q.verses[0] > q.verses[1]) fail(w, "bad quran ref");
@@ -61,6 +62,9 @@ for (const entry of index) {
     if (!cats.length && "category" in it) fail(`${where}#${it.number}`, "category given but the collection lists none");
   }
   for (const k of cats) if (!c.items.some((it) => it.category === k)) fail(where, `category ${k} has no items`);
+  // A collection that gives a Latin reading gives it for every item (scripts/transliterate.mjs).
+  if (c.items.some((it) => "latin" in it) && !c.items.every((it) => "latin" in it)) fail(where, "latin on some items only: run scripts/transliterate.mjs");
+  if (c.id === "doa-harian" && !c.items.every((it) => "latin" in it)) fail(where, "latin missing: run scripts/transliterate.mjs");
 
   // Every group must pair a morning-only item with an evening-only item.
   const groups = Map.groupBy(c.items.filter((it) => it.group), (it) => it.group);

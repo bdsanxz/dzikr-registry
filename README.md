@@ -99,6 +99,7 @@ Language asset names are the language in lowercase with spaces and symbols repla
 | `basmalah` | `true` when the passage is a surah read with the basmalah before it (not included in `arabic`) |
 | `category` | In collections that list `categories` (e.g. `doa-harian`): the situation the item belongs to. `categories` in the collection gives their order, the translation file their names |
 | `source` | In `doa-harian`: the article the item was taken from |
+| `latin` | In `doa-harian`: a Latin reading of `arabic` in Indonesian spelling (e.g. *Bismika rabbii wadho'tu janbii*). It is made by rule from the Arabic by `scripts/transliterate.mjs` and has not been checked by a person, so show it as an automatic transliteration |
 
 **`translations/<code>/<id>.json`**: one language, with items keyed by item `id`:
 
