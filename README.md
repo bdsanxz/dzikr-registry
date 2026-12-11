@@ -1,8 +1,10 @@
-# dzikr-registry
+# islamic-library-registry
+
+_Formerly **dzikr-registry**. The repository was renamed in v0.4.0 when it grew into a library; old links redirect here._
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Dzikir and du'a collections as plain JSON, ready to use as **local assets**, in 13 languages. No API calls at runtime. This is the sister project of [quran-registry](https://github.com/bdsanxz/quran-registry) and is released per language the same way.
+Dzikir and du'a collections as plain JSON, ready to use as **local assets**, in 14 languages. No API calls at runtime. This is the sister project of [quran-registry](https://github.com/bdsanxz/quran-registry) and is released per language the same way.
 
 ## Collections
 
@@ -28,12 +30,13 @@ Dzikir and du'a collections as plain JSON, ready to use as **local assets**, in 
 | `deu` | German | Machine, not yet reviewed | `deu-asfbubenheimand` (Bubenheim & Elyas) |
 | `hin` | Hindi | Machine, not yet reviewed | `hin-suhelfarooqkhan` (Suhel Farooq Khan) |
 | `fas` | Persian | Machine, not yet reviewed | `fas-hussainansarian` (Ansarian) |
+| `tha` | Thai | Machine, not yet reviewed | `tha-groupfromthesoc` |
 
 Translations other than Indonesian were made by machine (Claude Haiku) from the Arabic, with the Indonesian as a guide, and have **not been reviewed** by a scholar or native speaker. `method` and `reviewed` in `languages.json` say so per language. Qur'an passages (Ayat Kursi, Al-Ikhlas, Al-Falaq, An-Nas, and Az-Zukhruf 43:13-14 in `doa-harian`) are not machine translated: they come from the published translation in quran-registry named above. Please have a translation checked before relying on it, and send corrections.
 
 ## Download
 
-Each [release](https://github.com/bdsanxz/dzikr-registry/releases/latest) has:
+Each [release](https://github.com/bdsanxz/islamic-library-registry/releases/latest) has:
 
 | Asset | Contents |
 |---|---|
@@ -46,7 +49,7 @@ Get the base plus the languages you want, and unzip them all into the same folde
 
 ```bash
 TAG=v0.3.0
-BASE=https://github.com/bdsanxz/dzikr-registry/releases/download/$TAG
+BASE=https://github.com/bdsanxz/islamic-library-registry/releases/download/$TAG
 mkdir -p assets/dzikr && cd assets/dzikr
 for a in base indonesian english; do curl -sSLO "$BASE/dzikr-$a.zip" && unzip -oq "dzikr-$a.zip" && rm "dzikr-$a.zip"; done
 ```
@@ -177,6 +180,6 @@ gh release create v0.3.0 dist/*
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may use, share and modify this data, including commercially, **as long as you credit it**:
 
-> Dzikr data: [dzikr-registry](https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <the `source` of the collection you use>. Translation: <the `translator` of the language you use>.
+> Islamic library data: [islamic-library-registry](https://github.com/bdsanxz/islamic-library-registry) by bdsanxz, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <the `source` of the collection you use>. Translation: <the `translator` of the language you use>.
 
 Every release zip contains `LICENSE` and [`ATTRIBUTION.md`](ATTRIBUTION.md). The Indonesian translation, virtues and takhrij come from each collection's source author, whose rights this license does not override; see [`ATTRIBUTION.md`](ATTRIBUTION.md).

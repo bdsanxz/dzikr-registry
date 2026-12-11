@@ -1,13 +1,13 @@
 {
-  "name": "dzikr-registry",
-  "tag": "v0.3.0",
-  "repository": "https://github.com/bdsanxz/dzikr-registry",
+  "name": "islamic-library-registry",
+  "tag": "v0.4.0",
+  "repository": "https://github.com/bdsanxz/islamic-library-registry",
   "license": "CC-BY-4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
-  "attribution": "Dzikr data: dzikr-registry (https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection and language.",
+  "attribution": "Islamic library data: islamic-library-registry (https://github.com/bdsanxz/islamic-library-registry) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection and language.",
   "total_collections": 2,
   "total_items": 88,
-  "total_languages": 13,
+  "total_languages": 14,
   "collections": [
     {
       "id": "pagi-petang",
@@ -24,7 +24,8 @@
         "spa": "Dhikr de la mañana y de la tarde",
         "deu": "Dhikr am Morgen und am Abend",
         "hin": "सुबह और शाम के ज़िक्र",
-        "fas": "اذکار صبح و شام"
+        "fas": "اذکار صبح و شام",
+        "tha": "ซิกรฺยามเช้าและยามเย็น"
       },
       "file": "collections/pagi-petang.json",
       "source": "https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html",
@@ -42,7 +43,8 @@
         "spa",
         "deu",
         "hin",
-        "fas"
+        "fas",
+        "tha"
       ]
     },
     {
@@ -60,7 +62,8 @@
         "spa": "Súplicas diarias",
         "deu": "Tägliche Bittgebete und Dhikr",
         "hin": "दुआएँ रोज़मर्रा की",
-        "fas": "دعاهای روزمره"
+        "fas": "دعاهای روزمره",
+        "tha": "ดุอาอ์ประจำวัน"
       },
       "file": "collections/doa-harian.json",
       "source": "https://almanhaj.or.id/84301-dzikir-dalam-keadaan-biasa.html",
@@ -78,15 +81,16 @@
         "spa",
         "deu",
         "hin",
-        "fas"
+        "fas",
+        "tha"
       ]
     }
   ],
   "base": {
     "asset": "dzikr-base.zip",
-    "size": 19243,
-    "sha256": "24e0ee9e6462e950ee0d7b175681c4d6224e52fb587818fcebb328d5b6254fc5",
-    "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-base.zip",
+    "size": 19375,
+    "sha256": "598c1f3710e8bbd95607f0a4f742b0ba38801175287faed5848bf70927f4e296",
+    "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-base.zip",
     "contents": [
       "collections.json",
       "languages.json",
@@ -105,9 +109,9 @@
       "quran_edition": null,
       "slug": "indonesian",
       "asset": "dzikr-indonesian.zip",
-      "size": 21843,
-      "sha256": "a4f88073ec5d67bb06a8abede71aa94130750e61c79d5db244a87643d86430e7",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-indonesian.zip",
+      "size": 21853,
+      "sha256": "83ae74d03613e1571ceef8de336ea8abe69a9f51a83af5f3a8c0c89d92b204f9",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-indonesian.zip",
       "files": [
         "translations/ind/pagi-petang.json",
         "translations/ind/doa-harian.json"
@@ -124,9 +128,9 @@
       "quran_edition": "eng-ummmuhammad",
       "slug": "english",
       "asset": "dzikr-english.zip",
-      "size": 21766,
-      "sha256": "54e26f26b55adbb585abfee3492e60da57d6721df53564d3b50f78186c75f5df",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-english.zip",
+      "size": 21776,
+      "sha256": "9c5aecdb2de5d8a541a75b7de72f10583e9bd763573908b296bef6ba43e09b6d",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-english.zip",
       "files": [
         "translations/eng/pagi-petang.json",
         "translations/eng/doa-harian.json"
@@ -143,9 +147,9 @@
       "quran_edition": "msa-abdullahmuhamma",
       "slug": "malay",
       "asset": "dzikr-malay.zip",
-      "size": 21940,
-      "sha256": "f3b16744374d123380b8d46552f6fd909ac289e6936e17d74ebc9c87d1d5b193",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-malay.zip",
+      "size": 21950,
+      "sha256": "e7336fba1ebd65ab780f9d626967e9f8ca0e2db9c17aaf8176a966180e139cff",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-malay.zip",
       "files": [
         "translations/msa/pagi-petang.json",
         "translations/msa/doa-harian.json"
@@ -162,9 +166,9 @@
       "quran_edition": "urd-muhammadjunagar",
       "slug": "urdu",
       "asset": "dzikr-urdu.zip",
-      "size": 23251,
-      "sha256": "fe3e2e9def870e8ff5d6f4a31d6e489c434e1e74a332dafe52f41e305df4ab02",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-urdu.zip",
+      "size": 23261,
+      "sha256": "f1bb89cbe9b5fe4922a5b8e681815c0b46b686a5adbb55234120d555a89a3998",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-urdu.zip",
       "files": [
         "translations/urd/pagi-petang.json",
         "translations/urd/doa-harian.json"
@@ -181,9 +185,9 @@
       "quran_edition": "tur-diyanetisleri",
       "slug": "turkish",
       "asset": "dzikr-turkish.zip",
-      "size": 22263,
-      "sha256": "8b1bf728e9a23d747996c2be4294918149f6d8ab23733f0aa409a6dab1dfcf0d",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-turkish.zip",
+      "size": 22273,
+      "sha256": "88483c11b447a9991e89fcd2299263d8d2b1d19878ab0d5d98886fccf07f5126",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-turkish.zip",
       "files": [
         "translations/tur/pagi-petang.json",
         "translations/tur/doa-harian.json"
@@ -200,9 +204,9 @@
       "quran_edition": "ben-abubakrzakaria",
       "slug": "bengali",
       "asset": "dzikr-bengali.zip",
-      "size": 24587,
-      "sha256": "fbe5df8ed5f468a6fdfeb4bfa66cddb32987bf31e20a06e40c01000798975f9d",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-bengali.zip",
+      "size": 24597,
+      "sha256": "494c5d6201fa0fac4fcb9f7681f0a8713c797483dbe0f5237cdcb8870d19ddc8",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-bengali.zip",
       "files": [
         "translations/ben/pagi-petang.json",
         "translations/ben/doa-harian.json"
@@ -219,9 +223,9 @@
       "quran_edition": "fra-muhammadhamidul",
       "slug": "french",
       "asset": "dzikr-french.zip",
-      "size": 22443,
-      "sha256": "77215c1663932f2b8235b9970956ce2c1cf33353a2dcf76b47ca141344e1edb0",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-french.zip",
+      "size": 22453,
+      "sha256": "1e54ccdddbe0f85982c9b2c07c88500f5180fa28dffaf27596258bbc6cf27de2",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-french.zip",
       "files": [
         "translations/fra/pagi-petang.json",
         "translations/fra/doa-harian.json"
@@ -238,9 +242,9 @@
       "quran_edition": "rus-elmirkuliev",
       "slug": "russian",
       "asset": "dzikr-russian.zip",
-      "size": 24111,
-      "sha256": "9453809241d043c9da1b6a73225ae7787fad498c9b633b2d5deae7d2d81d69b4",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-russian.zip",
+      "size": 24121,
+      "sha256": "735da4ff75407dc34465d32369c2400da749fe655b55e2043b749424130d06bc",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-russian.zip",
       "files": [
         "translations/rus/pagi-petang.json",
         "translations/rus/doa-harian.json"
@@ -257,9 +261,9 @@
       "quran_edition": "zho-majian",
       "slug": "chinese-simplified",
       "asset": "dzikr-chinese-simplified.zip",
-      "size": 22515,
-      "sha256": "aa9c73cd9980057c55892b46baa5dcb7d2759a81095184306afc346f09d90934",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-chinese-simplified.zip",
+      "size": 22525,
+      "sha256": "affb2abaeb93dac27416b1061dd502db3035364710374492faf2545a5176ca9c",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-chinese-simplified.zip",
       "files": [
         "translations/zho/pagi-petang.json",
         "translations/zho/doa-harian.json"
@@ -276,9 +280,9 @@
       "quran_edition": "spa-muhammadisagarc",
       "slug": "spanish",
       "asset": "dzikr-spanish.zip",
-      "size": 22144,
-      "sha256": "5b9802e7a8391422ee843f1b87d0b24e7c0cfffdab9e5ceef0ec7eb115229e35",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-spanish.zip",
+      "size": 22154,
+      "sha256": "419a790d8e5f809120b21d5792adf0a5533b750f4b8fa08881217ec5e21b1a8b",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-spanish.zip",
       "files": [
         "translations/spa/pagi-petang.json",
         "translations/spa/doa-harian.json"
@@ -295,9 +299,9 @@
       "quran_edition": "deu-asfbubenheimand",
       "slug": "german",
       "asset": "dzikr-german.zip",
-      "size": 22656,
-      "sha256": "41430e9038a6d087829e3fb4f8be37b6f3ac7c5cc006e3733f65672c4dee9c7b",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-german.zip",
+      "size": 22666,
+      "sha256": "ae48660f7f475e783d880bac4c278206d0ba013936dd8448ad66f9023d8236b9",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-german.zip",
       "files": [
         "translations/deu/pagi-petang.json",
         "translations/deu/doa-harian.json"
@@ -314,9 +318,9 @@
       "quran_edition": "hin-suhelfarooqkhan",
       "slug": "hindi",
       "asset": "dzikr-hindi.zip",
-      "size": 24599,
-      "sha256": "c59055d3600ac8b36f62aaa8902d8b9526a40e8096fc95caf34e90535b31a1e1",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-hindi.zip",
+      "size": 24609,
+      "sha256": "d854e965c4aa3eedd841cec3604500cc70fb9337690534a95d148c1d9e3589f0",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-hindi.zip",
       "files": [
         "translations/hin/pagi-petang.json",
         "translations/hin/doa-harian.json"
@@ -333,19 +337,38 @@
       "quran_edition": "fas-hussainansarian",
       "slug": "persian",
       "asset": "dzikr-persian.zip",
-      "size": 22996,
-      "sha256": "a717c57294b8f138baa6fabf22007dd83905444098d280992738408c3ddaefb9",
-      "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-persian.zip",
+      "size": 23006,
+      "sha256": "1a4955f5f23d4855ae280cd36de8270174eb8d439247c116e74fd9f2876db78e",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-persian.zip",
       "files": [
         "translations/fas/pagi-petang.json",
         "translations/fas/doa-harian.json"
+      ]
+    },
+    {
+      "code": "tha",
+      "language": "Thai",
+      "native": "ไทย",
+      "direction": "ltr",
+      "translator": "Machine translation (Claude Haiku)",
+      "method": "machine",
+      "reviewed": false,
+      "quran_edition": "tha-groupfromthesoc",
+      "slug": "thai",
+      "asset": "dzikr-thai.zip",
+      "size": 25258,
+      "sha256": "d62c3664afea9f6e708e1330c7df7a281376aa15e738acc6d3bc46fd15f4b40b",
+      "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-thai.zip",
+      "files": [
+        "translations/tha/pagi-petang.json",
+        "translations/tha/doa-harian.json"
       ]
     }
   ],
   "all": {
     "asset": "dzikr-all.zip",
-    "size": 200033,
-    "sha256": "f05dfdaa16eebb6b23f40dd68cce9f56d0a5858fb0b7b668d14cc8ccfb038966",
-    "url": "https://github.com/bdsanxz/dzikr-registry/releases/download/v0.3.0/dzikr-all.zip"
+    "size": 216465,
+    "sha256": "f01cc140c26740cac71a8587baff9791009f255eb9cf3bbcb376bbe25e0d2125",
+    "url": "https://github.com/bdsanxz/islamic-library-registry/releases/download/v0.4.0/dzikr-all.zip"
   }
 }

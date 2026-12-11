@@ -17,7 +17,7 @@ import { DATA, ROOT, readJson } from "./lib/check.mjs";
 const DIST = path.join(ROOT, "dist");
 const STAGE = path.join(DIST, ".stage");
 const tag = process.argv[2] ?? "v0.0.0-dev";
-const REPO = "bdsanxz/dzikr-registry";
+const REPO = "bdsanxz/islamic-library-registry";
 
 execFileSync(process.execPath, [path.join(ROOT, "scripts", "validate.mjs"), "--write"], { stdio: "inherit" });
 const collections = readJson(path.join(DATA, "collections.json"));
@@ -65,12 +65,12 @@ for (const l of languages) {
 const all = makeZip("dzikr-all.zip", [...baseFiles, ...langFiles]);
 
 const registry = {
-  name: "dzikr-registry",
+  name: "islamic-library-registry",
   tag,
   repository: `https://github.com/${REPO}`,
   license: "CC-BY-4.0",
   license_url: "https://creativecommons.org/licenses/by/4.0/",
-  attribution: `Dzikr data: dzikr-registry (https://github.com/${REPO}) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection and language.`,
+  attribution: `Islamic library data: islamic-library-registry (https://github.com/${REPO}) by bdsanxz, licensed under CC BY 4.0. Texts and translations from the sources listed per collection and language.`,
   total_collections: collections.length,
   total_items: collections.reduce((n, c) => n + c.items, 0),
   total_languages: langAssets.length,

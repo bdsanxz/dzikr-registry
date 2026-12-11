@@ -14,7 +14,8 @@
       "spa": "Dhikr de la mañana y de la tarde",
       "deu": "Dhikr am Morgen und am Abend",
       "hin": "सुबह और शाम के ज़िक्र",
-      "fas": "اذکار صبح و شام"
+      "fas": "اذکار صبح و شام",
+      "tha": "ซิกรฺยามเช้าและยามเย็น"
     },
     "file": "collections/pagi-petang.json",
     "source": "https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html",
@@ -32,7 +33,8 @@
       "spa",
       "deu",
       "hin",
-      "fas"
+      "fas",
+      "tha"
     ]
   },
   {
@@ -50,7 +52,8 @@
       "spa": "Súplicas diarias",
       "deu": "Tägliche Bittgebete und Dhikr",
       "hin": "दुआएँ रोज़मर्रा की",
-      "fas": "دعاهای روزمره"
+      "fas": "دعاهای روزمره",
+      "tha": "ดุอาอ์ประจำวัน"
     },
     "file": "collections/doa-harian.json",
     "source": "https://almanhaj.or.id/84301-dzikir-dalam-keadaan-biasa.html",
@@ -68,7 +71,8 @@
       "spa",
       "deu",
       "hin",
-      "fas"
+      "fas",
+      "tha"
     ]
   }
 ]

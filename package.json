@@ -1,10 +1,10 @@
 {
-  "name": "dzikr-registry",
-  "version": "0.3.0",
+  "name": "islamic-library-registry",
+  "version": "0.4.0",
   "private": true,
-  "description": "Dzikir and du'a collections as local JSON assets in 13 languages, released per language",
+  "description": "Islamic library (dzikir and du'a collections) as local JSON assets in 14 languages, released per language",
   "license": "CC-BY-4.0",
-  "repository": "github:bdsanxz/dzikr-registry",
+  "repository": "github:bdsanxz/islamic-library-registry",
   "type": "module",
   "files": [
     "data/",

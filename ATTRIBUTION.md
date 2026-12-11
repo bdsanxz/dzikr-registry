@@ -1,17 +1,17 @@
 # Attribution
 
-**dzikr-registry** by bdsanxz is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-Source: https://github.com/bdsanxz/dzikr-registry
+**islamic-library-registry** by bdsanxz is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Source: https://github.com/bdsanxz/islamic-library-registry
 
 ## How to credit
 
 If you use this data in an app, website, book or dataset, include a credit like this one in your about page, credits screen, README or documentation:
 
-> Dzikr data: [dzikr-registry](https://github.com/bdsanxz/dzikr-registry) by bdsanxz, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <the `source` of the collection you use>. Translation: <the `translator` of the language you use>.
+> Islamic library data: [islamic-library-registry](https://github.com/bdsanxz/islamic-library-registry) by bdsanxz, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: <the `source` of the collection you use>. Translation: <the `translator` of the language you use>.
 
 CC BY 4.0 requires you to:
 
-1. **Credit** dzikr-registry with a link to this repository.
+1. **Credit** islamic-library-registry with a link to this repository.
 2. **Link to the license**: https://creativecommons.org/licenses/by/4.0/
 3. **Say whether you changed the data**, for example "converted to SQLite" or "only the morning items".
 

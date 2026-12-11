@@ -11,5 +11,6 @@
   { "code": "spa", "language": "Spanish", "native": "Español", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "spa-muhammadisagarc" },
   { "code": "deu", "language": "German", "native": "Deutsch", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "deu-asfbubenheimand" },
   { "code": "hin", "language": "Hindi", "native": "हिन्दी", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "hin-suhelfarooqkhan" },
-  { "code": "fas", "language": "Persian", "native": "فارسی", "direction": "rtl", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "fas-hussainansarian" }
+  { "code": "fas", "language": "Persian", "native": "فارسی", "direction": "rtl", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "fas-hussainansarian" },
+  { "code": "tha", "language": "Thai", "native": "ไทย", "direction": "ltr", "translator": "Machine translation (Claude Haiku)", "method": "machine", "reviewed": false, "quran_edition": "tha-groupfromthesoc" }
 ]
