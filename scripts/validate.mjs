@@ -53,6 +53,15 @@ for (const entry of index) {
       if (!Number.isInteger(q.chapter) || q.chapter < 1 || q.chapter > 114 || !Array.isArray(q.verses) || q.verses.length !== 2 || q.verses[0] > q.verses[1]) fail(w, "bad quran ref");
     }
   });
+  // Collections with categories: every item names a listed category, every category has items.
+  const cats = (c.categories ?? []).map((k) => k.id);
+  if (new Set(cats).size !== cats.length) fail(where, "duplicate category id");
+  for (const it of c.items) {
+    if (cats.length && !cats.includes(it.category)) fail(`${where}#${it.number}`, `unknown category ${it.category}`);
+    if (!cats.length && "category" in it) fail(`${where}#${it.number}`, "category given but the collection lists none");
+  }
+  for (const k of cats) if (!c.items.some((it) => it.category === k)) fail(where, `category ${k} has no items`);
+
   // Every group must pair a morning-only item with an evening-only item.
   const groups = Map.groupBy(c.items.filter((it) => it.group), (it) => it.group);
   for (const [g, list] of groups) {
@@ -68,6 +77,9 @@ for (const entry of index) {
   for (const l of languages) {
     if (!fs.existsSync(translationPath(l.code, c.id))) continue;
     errors.push(...checkTranslation(l.code, c.id, { allowPlaceholder: false }));
+    const tc = readJson(translationPath(l.code, c.id)).categories ?? {};
+    for (const k of cats) if (!(typeof tc[k] === "string" && tc[k].trim())) fail(`${l.code}/${c.id}`, `categories.${k} is missing or empty`);
+    for (const k of Object.keys(tc)) if (!cats.includes(k)) fail(`${l.code}/${c.id}`, `unknown category ${k}`);
     present.push(l.code);
   }
 

@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "fra",
+  "title": "Invocations quotidiennes",
+  "times": {
+    "daily": "Chaque jour, à tout moment"
+  },
+  "introduction": "Voici quelques invocations (dhikr) récitées dans certaines circonstances : dans les situations ordinaires, dans les moments difficiles ou lors d'un événement soudain.",
+  "categories": {
+    "tidur": "Sommeil et réveil",
+    "makan": "Repas",
+    "pakaian": "Habillement",
+    "kamar-kecil": "Entrée et sortie des toilettes",
+    "rumah": "Sortie de la maison",
+    "masjid": "Mosquée et appel à la prière",
+    "bepergian": "Voyage",
+    "alam": "Croissant de lune, nuages, pluie et vent",
+    "bersin": "Éternuement",
+    "sakit": "Maladie et malheur d'autrui",
+    "kesulitan": "Difficultés et épreuves",
+    "majelis": "Assemblées et fréquentations"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "Secouer la literie puis invoquer",
+      "translation": "En Ton nom, mon Seigneur, j'ai posé mon flanc, et par Toi je le relève. Si Tu retiens mon âme (c'est-à-dire la fais mourir), accorde-lui Ta miséricorde ; et si Tu la renvoies (c'est-à-dire la rends à mon corps), préserve-la comme Tu préserves Tes serviteurs vertueux.",
+      "notes": "Lorsque l'un d'entre vous se rend à son lit, qu'il le secoue avec le bord de son vêtement, car il ne sait pas ce qui s'y est introduit après qu'il l'a quitté.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6320, et Muslim, hadith n° 2714."
+    },
+    "tidur-sisi-kanan": {
+      "title": "Se coucher sur le côté droit",
+      "translation": "Ô Allah, je me remets à Toi, je tourne mon visage vers Toi, je confie mon affaire à Toi, je m'appuie sur Toi, par espoir et par crainte envers Toi. Il n'y a de refuge ni de salut auprès de Toi qu'en Toi. Je crois au Livre que Tu as fait descendre et au Prophète que Tu as envoyé.",
+      "notes": "Lorsque tu veux aller à ton lit, fais tes ablutions comme pour la prière, puis couche-toi sur ton côté droit.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6311, et Muslim, hadith n° 2710."
+    },
+    "tidur-1": {
+      "title": "Invocation avant de dormir (1)",
+      "translation": "Louange à Allah qui nous a nourris et abreuvés, qui nous a suffi et nous a donné un abri. Combien de gens n'ont personne pour leur suffire ni de toit pour les abriter.",
+      "reference": "Rapporté par Muslim, hadith n° 2715."
+    },
+    "tidur-2": {
+      "title": "Invocation avant de dormir (2)",
+      "translation": "Ô Allah, Tu as créé mon âme et c'est Toi qui la rappelles ; à Toi appartiennent sa mort et sa vie. Si Tu la fais vivre, préserve-la ; si Tu la fais mourir, pardonne-lui. Ô Allah, je Te demande la sécurité (le salut).",
+      "reference": "Rapporté par Muslim, hadith n° 2712."
+    },
+    "tidur-3": {
+      "title": "Invocation avant de dormir (3)",
+      "translation": "Ô Allah, Seigneur des sept cieux, Seigneur du Trône immense, notre Seigneur et Seigneur de toute chose, Celui qui fend le grain et le noyau, Celui qui a fait descendre la Torah, l'Évangile et le Furqan (le Coran). Je me réfugie auprès de Toi contre le mal de toute chose dont Tu tiens le toupet. Ô Allah, Tu es le Premier, il n'y a rien avant Toi ; Tu es le Dernier, il n'y a rien après Toi ; Tu es l'Apparent, il n'y a rien au-dessus de Toi ; Tu es le Caché, il n'y a rien en dessous de Toi. Acquitte nos dettes et enrichis-nous, afin que nous soyons libérés de la pauvreté.",
+      "reference": "Rapporté par Muslim, hadith n° 2713."
+    },
+    "tidur-4": {
+      "title": "Invocation avant de dormir (4)",
+      "translation": "Ô Allah, Créateur des cieux et de la terre, Connaisseur de l'invisible et du visible, Seigneur et Souverain de toute chose, j'atteste qu'il n'y a de divinité digne d'adoration que Toi. Je me réfugie auprès de Toi contre le mal de mon âme, contre le mal de Satan et son associationnisme (ses pièges de polythéisme).",
+      "reference": "Hadith sahih, rapporté par Thayalisy, n° 9, et Tirmizi, n° 3392."
+    },
+    "tidur-5": {
+      "title": "Invocation avant de dormir (5)",
+      "translation": "Ô Allah, préserve-moi de Ton châtiment le jour où Tu ressusciteras Tes serviteurs.",
+      "notes": "Il place sa main droite sous sa joue.",
+      "reference": "Hadith sahih, rapporté par Ahmad, n° 18659."
+    },
+    "tidur-6": {
+      "title": "Invocation avant de dormir (6)",
+      "translation": "Au nom d'Allah, je pose mon flanc. Ô Allah, pardonne-moi mon péché, éloigne mon démon compagnon, libère-moi de mes engagements et fais-moi demeurer au degré le plus élevé.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 5054."
+    },
+    "tidur-7": {
+      "title": "Invocation avant de dormir (7)",
+      "translation": "Ô Allah, c'est par Ton nom que je meurs et que je vis.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6314, et Muslim, hadith n° 2711."
+    },
+    "bangun-tidur-1": {
+      "title": "Invocation au réveil (1)",
+      "translation": "Louange à Allah, qui nous a fait revivre après nous avoir fait mourir, et c'est vers Lui que se fera la résurrection.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6314, et Muslim, hadith n° 2711."
+    },
+    "bangun-tidur-2": {
+      "title": "Invocation au réveil (2)",
+      "translation": "Louange à Allah qui m'a accordé la santé dans mon corps, qui m'a rendu mon âme et m'a permis de L'évoquer.",
+      "reference": "Hadith hasan, rapporté par Tirmizi, n° 3401."
+    },
+    "terbangun-malam": {
+      "title": "Invocation au réveil au milieu de la nuit",
+      "translation": "Il n'y a de divinité digne d'adoration qu'Allah, Seul, sans associé. À Lui la royauté et la louange, et Il est capable de toute chose. Louange à Allah, gloire à Allah, Allah est le Plus Grand, et il n'y a ni force ni puissance sinon par Allah, le Très Haut, le Très Grand. Ô mon Seigneur, pardonne-moi.",
+      "reference": "Rapporté par Bukhari, hadith n° 1154."
+    },
+    "lupa-bismillah": {
+      "title": "Oubli de dire « Bismillah »",
+      "translation": "Au nom d'Allah, au début et à la fin.",
+      "reference": "Hadith sahih, rapporté par Ibnu Hibban, n° 5213, et Ibnu Sunni, n° 461."
+    },
+    "selesai-makan": {
+      "title": "Invocation après le repas",
+      "translation": "Louange à Allah qui m'a donné cette nourriture et me l'a accordée, sans force ni puissance de ma part.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 4023, et Tirmizi, n° 3458."
+    },
+    "berpakaian": {
+      "title": "Invocation en s'habillant",
+      "translation": "Louange à Allah qui m'a revêtu de ce vêtement et me l'a accordé comme subsistance de Sa part, sans force ni puissance de ma part.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 4023, et Tirmizi, n° 3458."
+    },
+    "pakaian-baru": {
+      "title": "Invocation en portant un vêtement neuf",
+      "translation": "Ô Allah, à Toi la louange : c'est Toi qui m'as revêtu de cela. Je Te demande son bien et le bien pour lequel il a été confectionné, et je me réfugie auprès de Toi contre son mal et le mal pour lequel il a été confectionné.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 4020, et Tirmizi, n° 1767."
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "Invocation pour celui qui porte un vêtement neuf",
+      "translation": "Use-le jusqu'à ce qu'il s'use, qu'Allah le Très Haut t'en accorde un autre en remplacement.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 4020, et Tirmizi, n° 1767."
+    },
+    "masuk-wc": {
+      "title": "Invocation en entrant aux toilettes",
+      "translation": "Au nom d'Allah. Ô Allah, je me réfugie auprès de Toi contre les démons mâles et femelles.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 142, et Muslim, hadith n° 375."
+    },
+    "keluar-wc": {
+      "title": "Invocation en sortant des toilettes",
+      "translation": "Ton pardon, ô Allah.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 30, et Tirmizi, n° 7."
+    },
+    "keluar-rumah-1": {
+      "title": "Invocation en sortant de la maison (1)",
+      "translation": "Au nom d'Allah, je place ma confiance en Allah. Ô Allah, nous nous réfugions auprès de Toi contre le fait de glisser ou de nous égarer, contre le fait d'opprimer ou d'être opprimés, contre le fait d'être ignorants ou que l'on nous traite avec ignorance.",
+      "reference": "Hadith sahih, rapporté par Tirmizi, n° 3427, et Nasa'i, n° 5486."
+    },
+    "keluar-rumah-2": {
+      "title": "Invocation en sortant de la maison (2)",
+      "translation": "Au nom d'Allah, je place ma confiance en Allah, et il n'y a ni force ni puissance sinon par Allah.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 5095, et Tirmizi, n° 3426."
+    },
+    "menuju-masjid": {
+      "title": "Invocation en marchant vers la mosquée",
+      "translation": "Ô Allah, place une lumière dans mon cœur, une lumière dans ma langue, une lumière dans mon ouïe, une lumière dans ma vue, une lumière derrière moi, une lumière devant moi, une lumière au-dessus de moi, une lumière en dessous de moi. Ô Allah, accorde-moi une lumière.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6316, et Muslim, hadith n° 763."
+    },
+    "masuk-masjid-1": {
+      "title": "Invocation en entrant dans la mosquée (1)",
+      "translation": "Je cherche refuge auprès d'Allah le Très Grand, auprès de Sa Face noble et de Son pouvoir éternel, contre le démon maudit.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 466."
+    },
+    "masuk-masjid-2": {
+      "title": "Invocation en entrant dans la mosquée (2)",
+      "translation": "Au nom d'Allah, que la prière et la paix soient sur le Messager d'Allah. Ô Allah, ouvre-moi les portes de Ta miséricorde.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 465, Ibnu Majah, n° 773, et Ibnu Sunny, n° 88."
+    },
+    "keluar-masjid": {
+      "title": "Invocation en sortant de la mosquée",
+      "translation": "Au nom d'Allah, que la prière d'Allah soit sur Muhammad. Ô Allah, je Te demande de Ta grâce. Ô Allah, préserve-moi du démon maudit.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 465, Ibnu Majah, n° 773, et Ibnu Sunny, n° 88."
+    },
+    "sesudah-azan-1": {
+      "title": "Invocation après avoir entendu l'appel à la prière (1)",
+      "translation": "Ô Allah, Seigneur de cet appel parfait et de la prière qui va être accomplie, accorde à Muhammad le wasilah et la préférence (al-fadilah), et élève-le à la station louable que Tu lui as promise.",
+      "reference": "Rapporté par Bukhari, hadith n° 614."
+    },
+    "sesudah-azan-2": {
+      "title": "Invocation après avoir entendu l'appel à la prière (2)",
+      "translation": "J'atteste qu'il n'y a de divinité digne d'adoration qu'Allah, Seul, sans associé, et que Muhammad est Son serviteur et Son messager. J'agrée Allah comme Seigneur, Muhammad comme messager et l'Islam comme religion.",
+      "reference": "Rapporté par Muslim, hadith n° 386."
+    },
+    "melepas-musafir": {
+      "title": "Invocation de celui qui reste pour celui qui part en voyage",
+      "translation": "Je confie à Allah ta religion, ton dépôt et la fin de tes actions.",
+      "reference": "Hadith sahih, rapporté par Tirmizi, n° 3443, et Hakim, n° 1617."
+    },
+    "pamit-musafir": {
+      "title": "Invocation de celui qui part en voyage à l'adresse de ceux qu'il laisse",
+      "translation": "Je vous confie à Allah, Celui dont le dépôt ne se perd jamais.",
+      "reference": "Chaîne de transmission de ce hadith : jayyid. Rapporté par Ahmad, n° 9219, et Ibnu Majah, n° 2825."
+    },
+    "naik-kendaraan-1": {
+      "title": "Invocation en montant dans un véhicule (1)",
+      "translation": "afin que vous vous installiez sur leurs dos, et qu'ensuite, après vous y être installés, vous vous rappeliez le bienfait de votre Seigneur et que vous disiez: «Gloire à Celui qui nous a soumis tout cela alors que nous n'étions pas capables de les dominer (13) C'est vers notre Seigneur que nous retournerons» (14)",
+      "notes": "Puis il dit « Alhamdulillah » trois fois, puis « Allahu Akbar » trois fois.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 2602, et Tirmizi, n° 3446."
+    },
+    "naik-kendaraan-2": {
+      "title": "Invocation en montant dans un véhicule (2)",
+      "translation": "Gloire à Toi, j'ai certes fait du tort à mon âme ; pardonne-moi, car nul ne pardonne les péchés hormis Toi.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 2602, et Tirmizi, n° 3446."
+    },
+    "doa-safar": {
+      "title": "Invocation de voyage",
+      "translation": "(Gloire à Celui qui a mis cela à notre service, alors que nous n'étions pas capables de le dominer, et c'est vers notre Seigneur que nous retournerons). Ô Allah, nous Te demandons dans ce voyage la bonté et la piété, et des actes qui Te satisfont. Ô Allah, facilite-nous ce voyage et rapproche-nous sa distance. Ô Allah, Tu es le compagnon dans le voyage et le remplaçant auprès de la famille (laissée derrière). Ô Allah, je me réfugie auprès de Toi contre les peines du voyage, les spectacles affligeants, et le mal qui touche les biens, la famille et les enfants à notre retour.",
+      "reference": "Rapporté par Muslim, hadith n° 1342."
+    },
+    "pulang-safar": {
+      "title": "Invocation au retour de voyage",
+      "translation": "Nous revenons, repentants, adorateurs, et louant notre Seigneur.",
+      "notes": "Et lorsqu'il revient, qu'il récite l'invocation ci-dessus, en y ajoutant",
+      "reference": "Rapporté par Muslim, hadith n° 1342."
+    },
+    "singgah": {
+      "title": "Invocation lors d'une halte en un lieu",
+      "translation": "Je me réfugie dans les paroles parfaites d'Allah contre le mal de ce qu'Il a créé.",
+      "reference": "Rapporté par Muslim, hadith n° 2708."
+    },
+    "menjelang-subuh-safar": {
+      "title": "Invocation du voyageur à l'approche de l'aube",
+      "translation": "Que quelqu'un qui entend témoigne notre louange envers Allah pour Ses bienfaits et Sa belle épreuve à notre égard. Notre Seigneur, accompagne-nous et comble-nous de Tes faveurs, en me réfugiant auprès d'Allah contre le feu.",
+      "reference": "Rapporté par Muslim, hadith n° 2718."
+    },
+    "kendaraan-tersandung": {
+      "title": "Invocation lorsque le véhicule trébuche",
+      "translation": "Au nom d'Allah.",
+      "reference": "Hadith sahih, rapporté par Ahmad, n° 20867, et Abu Daud, n° 2599."
+    },
+    "melihat-perkampungan": {
+      "title": "Invocation en voyant un village",
+      "translation": "Ô Allah, Seigneur des sept cieux et de ce qu'ils couvrent, Seigneur des sept terres et de ce qu'elles portent, Seigneur des démons et de ce qu'ils égarent, Seigneur des vents et de ce qu'ils emportent. Je Te demande le bien de ce village, le bien de ses habitants et le bien de ce qui s'y trouve ; et je me réfugie auprès de Toi contre son mal, le mal de ses habitants et le mal de ce qui s'y trouve.",
+      "reference": "Hadith sahih, rapporté par Nasa'i, n° 8826."
+    },
+    "kembali-haji": {
+      "title": "Invocation au retour du pèlerinage et d'autres voyages",
+      "translation": "Il n'y a de divinité digne d'adoration qu'Allah, Seul, sans associé. À Lui la royauté et la louange, et Il est capable de toute chose. Nous revenons, repentants, adorateurs, prosternés et louant notre Seigneur. Allah a tenu Sa promesse, secouru Son serviteur et mis en déroute les coalisés, Lui seul.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 1797, et Muslim, hadith n° 1344."
+    },
+    "melihat-hilal": {
+      "title": "Invocation en voyant le croissant de lune",
+      "translation": "Ô Allah, fais que ce croissant se lève sur nous dans la bénédiction, la foi, la sécurité et l'Islam. Mon Seigneur et le tien, c'est Allah.",
+      "reference": "Hadith sahih, rapporté par Ahmad, n° 1397, et Tirmizi, n° 3451."
+    },
+    "melihat-awan": {
+      "title": "Invocation en voyant les nuages",
+      "translation": "Ô Allah, nous nous réfugions auprès de Toi contre le mal de ce que ce nuage transporte.",
+      "reference": "Hadith sahih, rapporté par Ibnu Majah, n° 3889."
+    },
+    "hujan-turun": {
+      "title": "Invocation lorsque la pluie tombe",
+      "translation": "Ô Allah, fais que ce soit une pluie bienfaisante et utile.",
+      "count_note": "Il le disait 2 ou 3 fois.",
+      "reference": "Hadith sahih, rapporté par Ibnu Majah, n° 3889."
+    },
+    "angin-kencang": {
+      "title": "Invocation lorsque le vent souffle fort",
+      "translation": "Ô Allah, je Te demande son bien, le bien qu'il transporte et le bien qui l'accompagne lorsqu'il est envoyé ; et je me réfugie auprès de Toi contre son mal, le mal qu'il transporte et le mal qui l'accompagne lorsqu'il est envoyé.",
+      "reference": "Rapporté par Muslim, hadith n° 899."
+    },
+    "bersin": {
+      "title": "Parole de celui qui éternue",
+      "translation": "Louange à Allah.",
+      "notes": "Lorsque l'un d'entre vous éternue, qu'il dise « Alhamdulillah », et que son compagnon (frère) lui dise « Yarhamukallah » ; et lorsqu'on dit à celui qui a éternué « Yarhamukallah », qu'il réponde « Yahdikumullah wa yuslihu balakum ».",
+      "reference": "Rapporté par Bukhari, hadith n° 6224."
+    },
+    "menjawab-bersin": {
+      "title": "Réponse à celui qui a éternué",
+      "translation": "Qu'Allah te fasse miséricorde.",
+      "reference": "Rapporté par Bukhari, hadith n° 6224."
+    },
+    "balasan-bersin": {
+      "title": "Réponse de celui qui a éternué",
+      "translation": "Qu'Allah te guide et améliore ta situation.",
+      "reference": "Rapporté par Bukhari, hadith n° 6224."
+    },
+    "melihat-musibah": {
+      "title": "Invocation en voyant quelqu'un frappé par une épreuve ou une maladie",
+      "translation": "Louange à Allah qui m'a préservé de ce dont Il t'a éprouvé, et qui m'a accordé une grande préférence sur beaucoup de Ses créatures.",
+      "reference": "Hadith sahih, rapporté par Thabrani, n° 5320."
+    },
+    "menjenguk-1": {
+      "title": "Invocation pour un malade lors de la visite (1)",
+      "translation": "Je demande à Allah, le Très Grand, Seigneur du Trône immense, de te guérir.",
+      "notes": "Celui qui rend visite à un malade dont le terme n'est pas encore venu et qui prononce cela auprès de lui 7 fois.",
+      "reference": "Hadith sahih, rapporté par Abu Daud, n° 3106, et Tirmizi, n° 2083."
+    },
+    "menjenguk-2": {
+      "title": "Invocation pour un malade lors de la visite (2)",
+      "translation": "Ô Allah, guéris Ton serviteur qui inflige une défaite à Tes ennemis ou qui marche pour Toi vers la prière.",
+      "reference": "Hadith hasan, rapporté par Ahmad, n° 6600, et Abu Daud, n° 3107."
+    },
+    "menjenguk-3": {
+      "title": "Invocation pour un malade lors de la visite (3)",
+      "translation": "Ô Allah, Seigneur des hommes, écarte le mal et guéris ; Tu es Celui qui guérit, il n'y a de guérison que Ta guérison, une guérison qui ne laisse aucune maladie.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 5675, et Muslim, hadith n° 2191."
+    },
+    "menjenguk-4": {
+      "title": "Invocation pour un malade lors de la visite (4)",
+      "translation": "Pas de mal, insha Allah, cela est une purification (du péché).",
+      "reference": "Rapporté par Bukhari, hadith n° 3616."
+    },
+    "sakit-sendiri": {
+      "title": "Invocation de celui qui ressent une douleur dans son corps",
+      "translation": "Je me réfugie dans la puissance d'Allah et Son pouvoir contre le mal que je ressens, que je rencontre et que je redoute.",
+      "notes": "Pose ta main sur la partie malade de ton corps, puis dis « Bismillah » 3 fois.",
+      "reference": "Rapporté par Muslim, hadith n° 2202."
+    },
+    "kesulitan-1": {
+      "title": "Invocation dans la difficulté (1)",
+      "translation": "Il n'y a de divinité digne d'adoration qu'Allah, le Très Grand, le Très Indulgent. Il n'y a de divinité digne d'adoration qu'Allah, Seigneur du Trône immense. Il n'y a de divinité digne d'adoration qu'Allah, Seigneur des cieux et Seigneur de la terre, Seigneur du noble Trône.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6346, et Muslim, hadith n° 2730."
+    },
+    "kesulitan-2": {
+      "title": "Invocation dans la difficulté (2)",
+      "translation": "Il n'y a de divinité que Toi ; gloire à Toi, j'ai certes été du nombre des injustes.",
+      "reference": "Hadith sahih, rapporté par Tirmizi, n° 3505."
+    },
+    "takut": {
+      "title": "Invocation en cas de crainte envers quelque chose",
+      "translation": "C'est Allah, mon Seigneur ; je ne Lui associe rien.",
+      "reference": "Hadith sahih, rapporté par Nasa'i, n° 657."
+    },
+    "gundah": {
+      "title": "Invocation dans l'angoisse et le trouble",
+      "translation": "Ô Allah, je suis Ton serviteur, le fils de Ton serviteur, le fils de Ta servante ; mon toupet est dans Ta main ; Ton jugement s'exerce sur moi, Ta décision est juste à mon égard. Je Te demande, par chacun de Tes noms par lesquels Tu T'es nommé Toi-même, ou que Tu as fait descendre dans Ton Livre, ou que Tu as enseigné à l'une de Tes créatures, ou que Tu as gardé secret dans la science de l'invisible auprès de Toi : fais du Coran le printemps de mon cœur, la lumière de ma poitrine, la dissipation de ma tristesse et la disparition de mon souci.",
+      "reference": "Hadith sahih, rapporté par Ahmad, n° 3712."
+    },
+    "hutang": {
+      "title": "Invocation de celui qui ne peut pas rembourser sa dette",
+      "translation": "Ô Allah, suffis-moi avec ce qui est licite, préserve-moi de ce qui est illicite, et enrichis-moi par Ta grâce, à l'exclusion de tout autre que Toi.",
+      "reference": "Hadith hasan, rapporté par Ahmad, n° 1319, et Tirmizi, n° 3563."
+    },
+    "sedih": {
+      "title": "Invocation pour se protéger de l'angoisse et de la tristesse",
+      "translation": "Ô Allah, je me réfugie auprès de Toi contre le souci et la tristesse, contre l'impuissance et la paresse, contre l'avarice et la lâcheté, contre le poids de la dette et la domination des hommes.",
+      "reference": "Rapporté par Bukhari, hadith n° 6369."
+    },
+    "musibah": {
+      "title": "Parole de celui qui subit une épreuve",
+      "translation": "Nous appartenons à Allah, et c'est vers Lui que nous retournerons. Ô Allah, récompense-moi dans mon épreuve et accorde-m'en en échange une meilleure.",
+      "reference": "Rapporté par Muslim, hadith n° 918."
+    },
+    "marah": {
+      "title": "Parole en cas de colère",
+      "translation": "Je me réfugie auprès d'Allah contre le démon maudit.",
+      "reference": "Muttafaq 'alayh, rapporté par Bukhari, hadith n° 6115, et Muslim, hadith n° 2610."
+    },
+    "kafaratul-majelis": {
+      "title": "Invocation en quittant une assemblée",
+      "translation": "Gloire à Toi, ô Allah, et louange à Toi. J'atteste qu'il n'y a de divinité que Toi. Je Te demande pardon et je me repens à Toi.",
+      "reference": "Hadith sahih, rapporté par Ahmad, n° 10420, et Tirmizi, n° 3433."
+    },
+    "berterima-kasih": {
+      "title": "Parole adressée à celui qui t'a fait du bien",
+      "translation": "Qu'Allah te récompense pour ton bienfait.",
+      "reference": "Hadith hasan, rapporté par Tirmizi, n° 2035."
+    },
+    "membalas-pinjaman": {
+      "title": "Invocation lors du remboursement d'un prêt",
+      "translation": "Qu'Allah bénisse ta famille et tes biens.",
+      "reference": "Hadith hasan, rapporté par Nasa'i, n° 4683, et Ibnu Majah, n° 2424."
+    },
+    "dipuji": {
+      "title": "Invocation de celui qui est loué",
+      "translation": "Ô Allah, ne me tiens pas responsable de ce qu'ils disent, et pardonne-moi ce qu'ils ignorent de moi.",
+      "reference": "Hadith sahih, rapporté par Bukhari dans le Kitab Adabul Mufrad, n° 782."
+    }
+  }
+}

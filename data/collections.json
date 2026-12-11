@@ -34,5 +34,41 @@
       "hin",
       "fas"
     ]
+  },
+  {
+    "id": "doa-harian",
+    "title": {
+      "ind": "Doa Harian",
+      "eng": "Daily Supplications",
+      "msa": "Doa Harian",
+      "urd": "روزمرہ کی دعائیں",
+      "tur": "Günlük Dualar",
+      "ben": "দৈনন্দিন দু‘আ",
+      "fra": "Invocations quotidiennes",
+      "rus": "Ежедневные доа",
+      "zho": "日常都阿",
+      "spa": "Súplicas diarias",
+      "deu": "Tägliche Bittgebete und Dhikr",
+      "hin": "दुआएँ रोज़मर्रा की",
+      "fas": "دعاهای روزمره"
+    },
+    "file": "collections/doa-harian.json",
+    "source": "https://almanhaj.or.id/84301-dzikir-dalam-keadaan-biasa.html",
+    "items": 63,
+    "languages": [
+      "ind",
+      "eng",
+      "msa",
+      "urd",
+      "tur",
+      "ben",
+      "fra",
+      "rus",
+      "zho",
+      "spa",
+      "deu",
+      "hin",
+      "fas"
+    ]
   }
 ]

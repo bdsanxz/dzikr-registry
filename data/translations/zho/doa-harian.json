@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "zho",
+  "title": "日常都阿",
+  "times": {
+    "daily": "每天，随时"
+  },
+  "introduction": "以下是一些在特定情况下念诵的赞念词：在平常时、在困难时，或在突然遭遇事情时。",
+  "categories": {
+    "tidur": "睡眠与醒来",
+    "makan": "饮食",
+    "pakaian": "穿衣",
+    "kamar-kecil": "进出厕所",
+    "rumah": "出门",
+    "masjid": "清真寺与宣礼",
+    "bepergian": "旅行",
+    "alam": "新月、云、雨与风",
+    "bersin": "打喷嚏",
+    "sakit": "疾病与他人的灾难",
+    "kesulitan": "困境与灾难",
+    "majelis": "聚会与交往"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "拍打床铺后的祈祷",
+      "translation": "奉你的名，我的主，我躺下身体；奉你的名，我再起身。如果你扣留我的灵魂（使我死去），求你怜悯它；如果你让它归还（即让它回到我的身体中），求你保护它，正如你保护你的善良仆人那样。",
+      "notes": "你们中若有人走向他的床铺，就应当用他的衣角拍打床铺，因为他不知道在他离开之后，什么东西弄脏了床铺。",
+      "reference": "双方共同辑录：Bukhari no. 6320 与 Muslim no. 2714。"
+    },
+    "tidur-sisi-kanan": {
+      "title": "侧身右卧",
+      "translation": "安拉啊，我把自己交托给你，我把脸转向你，我把事务托付给你，我把背靠向你，怀着对你的希望与敬畏。除你之外，没有可以逃避和依靠的地方。我相信你所降示的经典，相信你所派遣的先知。",
+      "notes": "当你想上床时，就像礼拜前那样行小净，然后侧身右卧。",
+      "reference": "双方共同辑录：Bukhari no. 6311 与 Muslim no. 2710。"
+    },
+    "tidur-1": {
+      "title": "睡前祈祷（1）",
+      "translation": "赞美安拉，他给了我们食物和饮水，使我们满足，又给了我们住处。有多少人没有人供养他，也没有住处。",
+      "reference": "辑录于 Muslim no. 2715。"
+    },
+    "tidur-2": {
+      "title": "睡前祈祷（2）",
+      "translation": "安拉啊，你创造了我，你也将使我死去。死与生都属于你。如果你使我活着，求你保护我；如果你使我死去，求你宽恕我。安拉啊，我求你赐予我平安。",
+      "reference": "辑录于 Muslim no. 2712。"
+    },
+    "tidur-3": {
+      "title": "睡前祈祷（3）",
+      "translation": "安拉啊，你是七重天的主，是伟大宝座的主，是我们的主，也是万物的主；你是劈开谷粒与果核的主，是降下《讨拉特》《引支勒》和《古尔阿尼》（《古兰经》）的主。我求你保护我，免受一切由你掌握其前额之物的侵害。安拉啊，你是最先的，在你之前没有任何事物；你是最后的，在你之后没有任何事物；你是显现的，在你之上没有任何事物；你是隐藏的，在你之下没有任何事物。求你替我们还清债务，使我们富足，摆脱贫困。",
+      "reference": "辑录于 Muslim no. 2713。"
+    },
+    "tidur-4": {
+      "title": "睡前祈祷（4）",
+      "translation": "安拉啊，天地的创造者，明察幽隐与显现的主，万物的主与统治者，我作证除你之外没有应受崇拜的主。我求你庇护我，免受自身的恶，免受撒旦的恶，以及免受以物配主的陷阱。",
+      "reference": "sahih 圣训，辑录于 Thayalisy no. 9 与 Tirmizi no. 3392。"
+    },
+    "tidur-5": {
+      "title": "睡前祈祷（5）",
+      "translation": "安拉啊，求你使我免受你的刑罚，就在你让众仆复活的那天。",
+      "notes": "把右手放在脸颊下面。",
+      "reference": "sahih 圣训，辑录于 Ahmad no. 18659。"
+    },
+    "tidur-6": {
+      "title": "睡前祈祷（6）",
+      "translation": "奉安拉之名，我侧身躺下。安拉啊，求你宽恕我的罪过，赶走陪伴我的撒旦，解除我的负担，并使我处于最高的位置。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 5054。"
+    },
+    "tidur-7": {
+      "title": "睡前祈祷（7）",
+      "translation": "安拉啊，奉你之名，我生，也我死。",
+      "reference": "双方共同辑录：Bukhari no. 6314 与 Muslim no. 2711。"
+    },
+    "bangun-tidur-1": {
+      "title": "醒来祈祷（1）",
+      "translation": "赞美安拉，他在使我们死去之后让我们复活，我们终将归向他。",
+      "reference": "双方共同辑录：Bukhari no. 6314 与 Muslim no. 2711。"
+    },
+    "bangun-tidur-2": {
+      "title": "醒来祈祷（2）",
+      "translation": "赞美安拉，他赐予我健康，归还我的灵魂，并允许我纪念他。",
+      "reference": "hasan 圣训，辑录于 Tirmizi no. 3401。"
+    },
+    "terbangun-malam": {
+      "title": "半夜醒来时的祈祷",
+      "translation": "除安拉外没有应受崇拜的主，他是独一的，没有任何伙伴。国度与赞颂皆属于他，他对万事都有权能。赞美安拉，安拉超绝万物，安拉至大；除非借至高至大的安拉的助佑，否则没有任何力量与能力。我的主啊，求你宽恕我的罪过。",
+      "reference": "辑录于 Bukhari no. 1154。"
+    },
+    "lupa-bismillah": {
+      "title": "忘记念诵“奉安拉之名”时",
+      "translation": "奉安拉之名，始于其始，终于其终。",
+      "reference": "sahih 圣训，辑录于 Ibnu Hibban no. 5213 与 Ibnu Sunni no. 461。"
+    },
+    "selesai-makan": {
+      "title": "饭后祈祷",
+      "translation": "赞美安拉，他赐予我这食物并供给我饮食，没有我的力量与能力。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 4023 与 Tirmizi no. 3458。"
+    },
+    "berpakaian": {
+      "title": "穿衣祈祷",
+      "translation": "赞美安拉，他赐予我这件衣服作为他的给养，没有我的力量与能力。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 4023 与 Tirmizi no. 3458。"
+    },
+    "pakaian-baru": {
+      "title": "穿新衣时的祈祷",
+      "translation": "安拉啊，赞美归于你，是你赐予我这件衣服。我求你赐予它的善，以及它被制作时所含的善；我也求你庇护我，免受它的恶，以及它被制作时所含的恶。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 4020 与 Tirmizi no. 1767。"
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "为穿新衣者的祈愿",
+      "translation": "愿你穿到破旧，愿安拉赐予你更好的替代。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 4020 与 Tirmizi no. 1767。"
+    },
+    "masuk-wc": {
+      "title": "进厕所的祈祷",
+      "translation": "奉安拉之名。安拉啊，我求你庇护我，免受雄性与雌性撒旦的侵害。",
+      "reference": "双方共同辑录：Bukhari no. 142 与 Muslim no. 375。"
+    },
+    "keluar-wc": {
+      "title": "出厕所的祈祷",
+      "translation": "安拉啊，求你宽恕。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 30 与 Tirmizi no. 7。"
+    },
+    "keluar-rumah-1": {
+      "title": "出门祈祷（1）",
+      "translation": "奉安拉之名，我托靠安拉。安拉啊，我们求你庇护，免于走错或迷失，免于欺压他人或被人欺压，免于愚弄他人或被人愚弄。",
+      "reference": "sahih 圣训，辑录于 Tirmizi no. 3427 与 Nasa'i no. 5486。"
+    },
+    "keluar-rumah-2": {
+      "title": "出门祈祷（2）",
+      "translation": "奉安拉之名，我托靠安拉。除安拉之外，没有任何力量与能力。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 5095 与 Tirmizi no. 3426。"
+    },
+    "menuju-masjid": {
+      "title": "走向清真寺时的祈祷",
+      "translation": "安拉啊，求你在我心中、在我舌上、在我听觉中、在我视觉中，从我身后、从我面前、从我上方、从我下方，赐予光明。安拉啊，求你赐予我光明。",
+      "reference": "双方共同辑录：Bukhari no. 6316 与 Muslim no. 763。"
+    },
+    "masuk-masjid-1": {
+      "title": "进入清真寺的祈祷（1）",
+      "translation": "我求伟大的安拉，以他尊贵的面容和他永恒的权能，庇护我免受被诅咒的撒旦之害。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 466。"
+    },
+    "masuk-masjid-2": {
+      "title": "进入清真寺的祈祷（2）",
+      "translation": "奉安拉之名，愿安拉的赞颂与平安降临使者。安拉啊，求你为我开启你的慈悲之门。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 465、Ibnu Majah no. 773 与 Ibnu Sunny no. 88。"
+    },
+    "keluar-masjid": {
+      "title": "出清真寺的祈祷",
+      "translation": "奉安拉之名，愿安拉的赞颂与平安降临使者。安拉啊，我向你求取你的恩惠。安拉啊，求你保护我，免受被诅咒的撒旦的诱惑。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 465、Ibnu Majah no. 773 与 Ibnu Sunny no. 88。"
+    },
+    "sesudah-azan-1": {
+      "title": "听到宣礼后的祈祷（1）",
+      "translation": "安拉啊，你是这完美的呼唤与即将开始的礼拜的主。求你赐予穆罕默德瓦西拉（wasilah）与尊荣，并使他复活于你所应许的受赞美之地。",
+      "reference": "辑录于 Bukhari no. 614。"
+    },
+    "sesudah-azan-2": {
+      "title": "听到宣礼后的祈祷（2）",
+      "translation": "我作证，除安拉之外没有应受崇拜的主，他是独一的，没有任何伙伴；穆罕默德是他的仆人与使者。我喜悦安拉为我的主，穆罕默德为使者，伊斯兰为我的宗教。",
+      "reference": "辑录于 Muslim no. 386。"
+    },
+    "melepas-musafir": {
+      "title": "居家者为出行者的祈愿",
+      "translation": "我把你的宗教、你的托付与你的善终，交托给安拉。",
+      "reference": "sahih 圣训，辑录于 Tirmizi no. 3443 与 Hakim no. 1617。"
+    },
+    "pamit-musafir": {
+      "title": "出行者向留守者的告别",
+      "translation": "我把你们托付给安拉，他所保管的东西永不丢失。",
+      "reference": "此圣训的传述链为 jayyid，辑录于 Ahmad no. 9219 与 Ibnu Majah no. 2825。"
+    },
+    "naik-kendaraan-1": {
+      "title": "乘坐交通工具的祈祷（1）",
+      "translation": "以便你们端坐在上面。然后，在端坐的时候，想着你们主的恩典，并且说：赞颂真主，超绝万物！他为我们制服此物，我们对于它本是无能的。 (13) 我们必定归于我们的主。 (14)",
+      "notes": "然后念：Alhamdulillah（赞美安拉）三次，接着念：Allahu Akbar（安拉至大）三次。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 2602 与 Tirmizi no. 3446。"
+    },
+    "naik-kendaraan-2": {
+      "title": "乘坐交通工具的祈祷（2）",
+      "translation": "赞美你超绝万物。我确已亏负自己，求你宽恕我，除你之外没有谁能赦免罪过。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 2602 与 Tirmizi no. 3446。"
+    },
+    "doa-safar": {
+      "title": "旅途祈祷",
+      "translation": "（赞美超绝万物的主，他使这一切为我们所用，而我们原本不能驾驭它；我们终将归向我们的主。）安拉啊，我们求你在此次旅途中赐予善行、敬畏，以及你所喜悦的善功。安拉啊，求你使这次旅程变得容易，缩短它的距离。安拉啊，你是旅途中的伴侣，是留守家人的替代者。安拉啊，我求你庇护我，免受旅途的艰辛、令人悲伤的景象，以及归来时在财产、家人与子女上所遇到的恶事。",
+      "reference": "辑录于 Muslim no. 1342。"
+    },
+    "pulang-safar": {
+      "title": "旅途归来的祈祷",
+      "translation": "我们归来，悔改，敬拜，并赞颂我们的主。",
+      "notes": "归来时应念上面的祈祷，并加上：",
+      "reference": "辑录于 Muslim no. 1342。"
+    },
+    "singgah": {
+      "title": "途中停留时的祈祷",
+      "translation": "我以安拉完美的言辞庇护自己，免受他所造之物的恶害。",
+      "reference": "辑录于 Muslim no. 2708。"
+    },
+    "menjelang-subuh-safar": {
+      "title": "旅途中临近黎明时的祈祷",
+      "translation": "愿听者听见我们对安拉的赞颂，以及他对我们的美好恩典与考验。我们的主啊，求你陪伴我们，赐予我们恩惠，并使我们借安拉得以免于火狱之火。",
+      "reference": "辑录于 Muslim no. 2718。"
+    },
+    "kendaraan-tersandung": {
+      "title": "坐骑绊倒时的祈祷",
+      "translation": "奉安拉之名。",
+      "reference": "sahih 圣训，辑录于 Ahmad no. 20867 与 Abu Daud no. 2599。"
+    },
+    "melihat-perkampungan": {
+      "title": "看见村庄时的祈祷",
+      "translation": "安拉啊，你是七重天及其所覆盖之物的主，是七层地及其所承载之物的主，是掌管众恶魔及其所迷惑之物的主，是掌管风及其所吹散之物的主。我求你赐予这个村庄的善，其居民的善，以及其中所有的善。我求你庇护我，免受这个村庄的恶，其居民的恶，以及其中所有的恶。",
+      "reference": "sahih 圣训，辑录于 Nasa'i no. 8826。"
+    },
+    "kembali-haji": {
+      "title": "从朝觐及其他旅途归来时的祈祷",
+      "translation": "除安拉之外没有应受崇拜的主，他是独一的，没有任何伙伴；国度与赞颂皆属于他，他对万事都有权能。我们归来，悔改，敬拜，叩拜并赞颂我们的主。安拉已实现了他的应许，援助了他的仆人，并独自击溃了敌人。",
+      "reference": "双方共同辑录：Bukhari no. 1797 与 Muslim no. 1344。"
+    },
+    "melihat-hilal": {
+      "title": "看见新月时的祈祷",
+      "translation": "安拉啊，求你使这轮明月为我们带来安全、信仰、平安与伊斯兰。我的主和你的主都是安拉。",
+      "reference": "sahih 圣训，辑录于 Ahmad no. 1397 与 Tirmizi no. 3451。"
+    },
+    "melihat-awan": {
+      "title": "看见云时的祈祷",
+      "translation": "安拉啊，我们求你庇护，免受这朵云所带来的灾祸。",
+      "reference": "sahih 圣训，辑录于 Ibnu Majah no. 3889。"
+    },
+    "hujan-turun": {
+      "title": "下雨时的祈祷",
+      "translation": "安拉啊，求你使这雨成为有益的甘霖。",
+      "count_note": "他（先知）念诵了2次或3次。",
+      "reference": "sahih 圣训，辑录于 Ibnu Majah no. 3889。"
+    },
+    "angin-kencang": {
+      "title": "狂风刮起时的祈祷",
+      "translation": "安拉啊，我求你赐予这风的善，它所带来的善，以及它所吹送的善；我求你庇护我，免受它的恶，它所带来的恶，以及它所吹送的恶。",
+      "reference": "辑录于 Muslim no. 899。"
+    },
+    "bersin": {
+      "title": "打喷嚏者的赞念",
+      "translation": "赞美安拉。",
+      "notes": "你们中若有人打喷嚏，就应说“Alhamdulillah（赞美安拉）”，他的同伴应说“Yarhamukallah（愿安拉怜悯你）”；若有人对打喷嚏者说“Yarhamukallah”，他应回答“Yahdikumullah wa Yushlihu Baalakum（愿安拉引导你们，并改善你们的事务）”。",
+      "reference": "辑录于 Bukhari no. 6224。"
+    },
+    "menjawab-bersin": {
+      "title": "回应打喷嚏者",
+      "translation": "愿安拉怜悯你。",
+      "reference": "辑录于 Bukhari no. 6224。"
+    },
+    "balasan-bersin": {
+      "title": "打喷嚏者的回应",
+      "translation": "愿安拉引导你，并改善你的事务。",
+      "reference": "辑录于 Bukhari no. 6224。"
+    },
+    "melihat-musibah": {
+      "title": "看见他人遭遇灾祸或疾病时的祈祷",
+      "translation": "赞美安拉，他使我免于你所遭受的考验，并使我胜过许多人，赐予我尊荣。",
+      "reference": "sahih 圣训，辑录于 Thabrani no. 5320。"
+    },
+    "menjenguk-1": {
+      "title": "探望病人的祈愿（1）",
+      "translation": "我祈求伟大的安拉，宝座伟大的主，使你痊愈。",
+      "notes": "凡探望尚未到寿终的病人，并在病人身边念诵此祈愿七次者。",
+      "reference": "sahih 圣训，辑录于 Abu Daud no. 3106 与 Tirmizi no. 2083。"
+    },
+    "menjenguk-2": {
+      "title": "探望病人的祈愿（2）",
+      "translation": "安拉啊，求你医治你的仆人，他（曾经）为对抗你的敌人而致残，或为了礼拜你而行走。",
+      "reference": "hasan 圣训，辑录于 Ahmad no. 6600 与 Abu Daud no. 3107。"
+    },
+    "menjenguk-3": {
+      "title": "探望病人的祈愿（3）",
+      "translation": "安拉啊，人类的主，求你除去病痛，并赐予痊愈。你是赐予痊愈的主，除你的痊愈之外再无痊愈，那是一种不留病痛的痊愈。",
+      "reference": "双方共同辑录：Bukhari no. 5675 与 Muslim no. 2191。"
+    },
+    "menjenguk-4": {
+      "title": "探望病人的祈愿（4）",
+      "translation": "没关系，若安拉意欲，这病会洗净（他的罪过）。",
+      "reference": "辑录于 Bukhari no. 3616。"
+    },
+    "sakit-sendiri": {
+      "title": "身体感到疼痛者的祈祷",
+      "translation": "我借安拉的荣耀与权能，庇护自己免受我所遭遇、所感受与所担忧的恶。",
+      "notes": "把你的手放在疼痛的身体部位上，然后念“Bismillah（奉安拉之名）”三次。",
+      "reference": "辑录于 Muslim no. 2202。"
+    },
+    "kesulitan-1": {
+      "title": "遇到困难时的祈祷（1）",
+      "translation": "除安拉之外没有应受崇拜的主，他至尊至仁；除安拉之外没有应受崇拜的主，他是伟大宝座的主；除安拉之外没有应受崇拜的主，他是天地的主，也是尊贵宝座的主。",
+      "reference": "双方共同辑录：Bukhari no. 6346 与 Muslim no. 2730。"
+    },
+    "kesulitan-2": {
+      "title": "遇到困难时的祈祷（2）",
+      "translation": "除你之外没有应受崇拜的主，我确是不义之人。",
+      "reference": "sahih 圣训，辑录于 Tirmizi no. 3505。"
+    },
+    "takut": {
+      "title": "害怕某事时的祈祷",
+      "translation": "他就是安拉，我的主，我不以任何事物与他并列。",
+      "reference": "sahih 圣训，辑录于 Nasa'i no. 657。"
+    },
+    "gundah": {
+      "title": "忧愁烦闷时的祈祷",
+      "translation": "安拉啊，我确是你的仆人，是你仆人的儿子，我的前额掌握在你手中，你对我的裁决已经确定，你对我的判决是公正的。我求你凭借你所拥有的每一个名称来祈求你——那些你为自己所命名的、降示在你经典中的、教授给你某位仆人的，或保留在你幽玄知识中的名称。求你使《古兰经》成为我心灵的良药，我胸中的光明，驱散我忧愁的良方，消除我烦恼的力量。",
+      "reference": "sahih 圣训，辑录于 Ahmad no. 3712。"
+    },
+    "hutang": {
+      "title": "无力偿还债务者的祈祷",
+      "translation": "安拉啊，求你以合法之物使我满足，使我远离非法之物，并以你的恩惠使我富足，使我不依赖你之外的任何人。",
+      "reference": "hasan 圣训，辑录于 Ahmad no. 1319 与 Tirmizi no. 3563。"
+    },
+    "sedih": {
+      "title": "求庇护于忧愁与悲伤的祈祷",
+      "translation": "安拉啊，我求你庇护我，免受忧愁与悲伤，免受软弱与懒惰，免受吝啬与怯懦，免受债务的重压以及专横之人的压迫。",
+      "reference": "辑录于 Bukhari no. 6369。"
+    },
+    "musibah": {
+      "title": "遭遇灾难者的话语",
+      "translation": "我们确属安拉，我们终将归向他。安拉啊，求你因我这次灾难赐予我报酬，并赐予我更好的替代。",
+      "reference": "辑录于 Muslim no. 918。"
+    },
+    "marah": {
+      "title": "愤怒时的话语",
+      "translation": "我求安拉庇护，免受被诅咒的撒旦之害。",
+      "reference": "双方共同辑录：Bukhari no. 6115 与 Muslim no. 2610。"
+    },
+    "kafaratul-majelis": {
+      "title": "聚会散去时的祈祷",
+      "translation": "安拉啊，赞美你超绝万物，赞美归于你。我作证，除你之外没有应受崇拜的主，我向你求饶并忏悔。",
+      "reference": "sahih 圣训，辑录于 Ahmad no. 10420 与 Tirmizi no. 3433。"
+    },
+    "berterima-kasih": {
+      "title": "对善待你的人所说的话",
+      "translation": "愿安拉回报你的善行。",
+      "reference": "hasan 圣训，辑录于 Tirmizi no. 2035。"
+    },
+    "membalas-pinjaman": {
+      "title": "偿还借款时的祈祷",
+      "translation": "愿安拉赐福你的家人与财产。",
+      "reference": "hasan 圣训，辑录于 Nasa'i no. 4683 与 Ibnu Majah no. 2424。"
+    },
+    "dipuji": {
+      "title": "受到赞扬者的祈祷",
+      "translation": "安拉啊，求你不要因他们的赞扬而惩罚我，求你宽恕我那些他们所不知道的过失。",
+      "reference": "sahih 圣训，辑录于 Bukhari 的 Adabul Mufrad 中，no. 782。"
+    }
+  }
+}

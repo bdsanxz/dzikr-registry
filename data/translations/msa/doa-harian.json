@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "msa",
+  "title": "Doa Harian",
+  "times": {
+    "daily": "Setiap hari, pada bila-bila masa"
+  },
+  "introduction": "Berikut ialah beberapa zikir yang diucapkan dalam keadaan tertentu, iaitu dalam keadaan biasa, ketika menghadapi kesukaran atau ketika berlaku perkara yang tiba-tiba.",
+  "categories": {
+    "tidur": "Tidur dan bangun tidur",
+    "makan": "Makan",
+    "pakaian": "Berpakaian",
+    "kamar-kecil": "Masuk dan keluar tandas",
+    "rumah": "Keluar rumah",
+    "masjid": "Masjid dan azan",
+    "bepergian": "Bermusafir",
+    "alam": "Anak bulan, awan, hujan dan angin",
+    "bersin": "Bersin",
+    "sakit": "Sakit dan musibah orang lain",
+    "kesulitan": "Kesulitan dan musibah",
+    "majelis": "Majlis dan pergaulan"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "Mengibas tempat tidur kemudian berdoa",
+      "translation": "Dengan nama-Mu, ya Tuhanku, aku meletakkan lambungku, dan dengan (nama)-Mu aku bangkit. Jika Engkau menahan nyawaku (mematikanku), maka kasihanilah dia; dan jika Engkau melepaskannya (mengembalikannya ke dalam tubuhku), maka peliharalah dia sebagaimana Engkau memelihara hamba-hamba-Mu yang soleh.",
+      "notes": "Apabila seorang daripada kamu hendak menuju ke tempat tidurnya, maka kibaslah tempat tidur itu dengan hujung kainnya, kerana sesungguhnya seseorang itu tidak tahu apa yang mengotori tempat tidurnya selepas dia meninggalkannya tadi",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 6320 dan Muslim no. hadis: 2714."
+    },
+    "tidur-sisi-kanan": {
+      "title": "Berbaring di sebelah kanan",
+      "translation": "Ya Allah, aku serahkan diriku kepada-Mu, aku hadapkan wajahku kepada-Mu, aku serahkan urusanku kepada-Mu, dan aku sandarkan belakangku kepada-Mu dengan penuh harap dan takut kepada-Mu. Tiada tempat berlindung dan bernaung daripada-Mu melainkan kepada-Mu. Aku beriman dengan kitab yang Engkau turunkan dan dengan Nabi yang Engkau utuskan.",
+      "notes": "Apabila engkau hendak mendatangi tempat tidurmu, berwuduklah seperti wuduk untuk solat, kemudian berbaringlah di atas lambung badanmu yang sebelah kanan",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 6311 dan Muslim no. hadis: 2710."
+    },
+    "tidur-1": {
+      "title": "Doa hendak tidur (1)",
+      "translation": "Segala puji bagi Allah yang telah memberi kami makan dan minum, mencukupi keperluan kami, dan memberi kami tempat tinggal. Betapa ramai orang yang tidak ada sesiapa yang mencukupinya dan tidak ada tempat untuk berteduh baginya.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 2715."
+    },
+    "tidur-2": {
+      "title": "Doa hendak tidur (2)",
+      "translation": "Ya Allah, sesungguhnya Engkaulah yang menciptakan diriku, dan Engkaulah yang akan mematikannya. Mati dan hidupnya hanya milik-Mu. Apabila Engkau menghidupkannya, maka peliharalah dia. Apabila Engkau mematikannya, maka ampunilah dia. Ya Allah, sesungguhnya aku memohon kepada-Mu keselamatan.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 2712."
+    },
+    "tidur-3": {
+      "title": "Doa hendak tidur (3)",
+      "translation": "Ya Allah, Tuhan yang memiliki tujuh langit, Tuhan yang memiliki 'Arasy yang agung, Tuhan kami dan Tuhan segala sesuatu, Tuhan yang membelah biji-bijian dan biji buah-buahan, Tuhan yang menurunkan Kitab Taurat, Injil dan Furqan (Al-Qur'an). Aku berlindung kepada-Mu daripada kejahatan segala sesuatu yang Engkau pegang ubun-ubunnya. Ya Allah, Engkaulah Yang Awal, maka tiada sesuatu pun sebelum-Mu. Engkaulah Yang Akhir, maka tiada sesuatu pun selepas-Mu. Engkaulah Yang Zahir, maka tiada sesuatu pun di atas-Mu. Engkaulah Yang Batin, maka tiada sesuatu pun di bawah-Mu. Lunaskanlah hutang kami dan berilah kami kekayaan sehingga kami terlepas daripada kefakiran.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 2713."
+    },
+    "tidur-4": {
+      "title": "Doa hendak tidur (4)",
+      "translation": "Ya Allah, Pencipta langit dan bumi, Yang Maha Mengetahui perkara yang ghaib dan yang nyata, Tuhan segala sesuatu dan Yang Memilikinya. Aku bersaksi bahawa tiada Tuhan yang berhak disembah melainkan Engkau. Aku berlindung kepada-Mu daripada kejahatan diriku, daripada kejahatan syaitan dan perangkap syirik.",
+      "reference": "Hadis sahih, diriwayatkan oleh Thayalisi no. hadis: 9 dan Tirmizi no. hadis: 3392."
+    },
+    "tidur-5": {
+      "title": "Doa hendak tidur (5)",
+      "translation": "Ya Allah, hindarkanlah aku daripada azab-Mu, pada hari Engkau membangkitkan hamba-hamba-Mu.",
+      "notes": "meletakkan tangan kanannya di bawah pipinya",
+      "reference": "Hadis sahih, diriwayatkan oleh Ahmad no. hadis: 18659."
+    },
+    "tidur-6": {
+      "title": "Doa hendak tidur (6)",
+      "translation": "Dengan nama Allah aku meletakkan lambungku. Ya Allah, ampunilah dosaku, usirlah syaitan yang mendampingiku, lepaskanlah tanggunganku dan jadikanlah aku berada di tempat yang paling tinggi.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 5054."
+    },
+    "tidur-7": {
+      "title": "Doa hendak tidur (7)",
+      "translation": "Ya Allah, dengan nama-Mu aku hidup dan dengan nama-Mu aku mati.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 6314 dan Muslim no. hadis: 2711."
+    },
+    "bangun-tidur-1": {
+      "title": "Doa bangun tidur (1)",
+      "translation": "Segala puji bagi Allah yang menghidupkan kami selepas Dia mematikan kami, dan kepada-Nyalah kami akan dibangkitkan.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 6314 dan Muslim no. hadis: 2711."
+    },
+    "bangun-tidur-2": {
+      "title": "Doa bangun tidur (2)",
+      "translation": "Segala puji bagi Allah yang telah memberikan kesihatan kepadaku, mengembalikan rohku dan mengizinkanku untuk berzikir kepada-Nya.",
+      "reference": "Hadis hasan, diriwayatkan oleh Tirmizi no. hadis: 3401."
+    },
+    "terbangun-malam": {
+      "title": "Doa apabila terbangun di tengah malam",
+      "translation": "Tiada Tuhan selain Allah, Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan pujian. Dia-lah Yang Maha Kuasa atas segala sesuatu. Segala puji bagi Allah, Maha Suci Allah, Allah Maha Besar, tiada daya dan kekuatan kecuali dengan pertolongan Allah Yang Maha Tinggi lagi Maha Agung. Ya Tuhanku, ampunilah dosaku.",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis: 1154."
+    },
+    "lupa-bismillah": {
+      "title": "Apabila lupa membaca bismillah",
+      "translation": "Dengan nama Allah pada permulaannya dan pada akhirnya.",
+      "reference": "Hadis sahih diriwayatkan oleh Ibnu Hibban no. hadis 5213 dan Ibnu Sunni no. hadis: 461."
+    },
+    "selesai-makan": {
+      "title": "Doa selepas makan",
+      "translation": "Segala puji bagi Allah Yang memberi makanan ini kepadaku dan Yang memberi rezeki ini kepadaku tanpa daya dan kekuatan daripadaku.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 4023 dan Tirmizi no. hadis 3458."
+    },
+    "berpakaian": {
+      "title": "Doa berpakaian",
+      "translation": "Segala puji bagi Allah Yang telah memberikan pakaian ini kepadaku sebagai rezeki daripada-Nya tanpa daya dan kekuatan daripadaku.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 4023 dan Tirmizi no. hadis 3458."
+    },
+    "pakaian-baru": {
+      "title": "Doa memakai pakaian baharu",
+      "translation": "Ya Allah, segala puji bagi-Mu, Engkaulah yang memberiku pakaian ini. Aku memohon kepada-Mu kebaikannya dan kebaikan tujuan ia dibuat, dan aku berlindung kepada-Mu daripada kejahatannya dan kejahatan tujuan ia dibuat.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 4020 dan Tirmizi no. hadis: 1767."
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "Doa untuk orang yang memakai pakaian baharu",
+      "translation": "Pakailah sehingga usang, semoga Allah ta'ala menggantikannya untukmu.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 4020 dan Tirmizi no. hadis: 1767."
+    },
+    "masuk-wc": {
+      "title": "Doa masuk tandas",
+      "translation": "Dengan nama Allah. Ya Allah, sesungguhnya aku berlindung kepada-Mu daripada syaitan lelaki dan syaitan perempuan.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 142 dan Muslim no. hadis 375."
+    },
+    "keluar-wc": {
+      "title": "Doa keluar daripada tandas",
+      "translation": "Ampunan-Mu, ya Allah.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 30 dan Tirmizi no. hadis 7."
+    },
+    "keluar-rumah-1": {
+      "title": "Doa keluar rumah (1)",
+      "translation": "Bismillah, aku bertawakal kepada Allah. Ya Allah, kami berlindung kepada-Mu daripada tergelincir atau sesat, daripada menzalimi atau dizalimi orang, dan daripada menjahili atau dijahili orang.",
+      "reference": "Hadis sahih, diriwayatkan oleh Tirmizi no. hadis: 3427 dan Nasa'i no. hadis 5486."
+    },
+    "keluar-rumah-2": {
+      "title": "Doa keluar rumah (2)",
+      "translation": "Bismillah, aku bertawakal kepada Allah, dan tiada daya serta upaya kecuali dengan Allah.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 5095 dan Tirmizi no. hadis 3426."
+    },
+    "menuju-masjid": {
+      "title": "Doa ketika berjalan menuju masjid",
+      "translation": "Ya Allah, jadikanlah cahaya di dalam hatiku, cahaya di lidahku, cahaya di pendengaranku, cahaya di penglihatanku, cahaya dari belakangku, cahaya dari hadapanku, cahaya dari atasku, dan cahaya dari bawahku. Ya Allah, berikanlah cahaya kepadaku.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 6316 dan Muslim no. hadis 763."
+    },
+    "masuk-masjid-1": {
+      "title": "Doa masuk masjid (1)",
+      "translation": "Aku berlindung kepada Allah Yang Maha Agung, dengan wajah-Nya yang mulia dan kekuasaan-Nya yang kekal, daripada syaitan yang terkutuk.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 466."
+    },
+    "masuk-masjid-2": {
+      "title": "Doa masuk masjid (2)",
+      "translation": "Dengan nama Allah dan semoga selawat serta salam dilimpahkan kepada Rasulullah. Ya Allah, bukakanlah untukku pintu-pintu rahmat-Mu.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 465, Ibnu Majah no. hadis 773 dan Ibnu Sunny no. hadis 88."
+    },
+    "keluar-masjid": {
+      "title": "Doa keluar masjid",
+      "translation": "Dengan nama Allah, semoga selawat dan salam dilimpahkan kepada Rasulullah. Ya Allah, sesungguhnya aku memohon kepada-Mu daripada kurnia-Mu. Ya Allah, peliharalah aku daripada godaan syaitan yang terkutuk.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 465, Ibnu Majah no. hadis 773 dan Ibnu Sunny no. hadis 88."
+    },
+    "sesudah-azan-1": {
+      "title": "Doa selepas mendengar azan (1)",
+      "translation": "Ya Allah, Tuhan yang empunya seruan yang sempurna ini dan solat yang akan didirikan ini! Berikanlah kepada Muhammad wasilah dan kelebihan, dan bangkitkanlah dia di tempat yang terpuji yang telah Engkau janjikan.",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis: 614."
+    },
+    "sesudah-azan-2": {
+      "title": "Doa selepas mendengar azan (2)",
+      "translation": "Aku bersaksi bahawa tiada Tuhan yang berhak disembah melainkan Allah Yang Maha Esa, tiada sekutu bagi-Nya, dan Muhammad itu hamba dan utusan-Nya. Aku reda Allah sebagai Tuhanku, Muhammad sebagai utusan Allah, dan Islam sebagai agamaku.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 386."
+    },
+    "melepas-musafir": {
+      "title": "Doa orang yang menetap untuk orang yang hendak bermusafir",
+      "translation": "Aku titipkan agamamu, amanahmu dan penutup amalanmu kepada Allah.",
+      "reference": "Hadis sahih, diriwayatkan oleh Tirmizi no. hadis 3443 dan Hakim no. hadis: 1617."
+    },
+    "pamit-musafir": {
+      "title": "Doa orang yang hendak bermusafir kepada orang yang ditinggalkan",
+      "translation": "Aku menitipkan kalian kepada Allah, yang titipan-Nya tidak akan hilang.",
+      "reference": "Sanad hadis ini jayyid, diriwayatkan oleh Ahmad no. hadis 9219 dan Ibnu Majah no. hadis:2825."
+    },
+    "naik-kendaraan-1": {
+      "title": "Doa menaiki kenderaan (1)",
+      "translation": "Supaya kamu duduk tetap di atasnya; kemudian kamu mengingati nikmat Tuhan kamu apabila kamu duduk tetap di atasnya, serta kamu (bersyukur dengan) mengucapkan:\" Maha Suci Tuhan yang telah memudahkan kenderaan ini untuk kami, sedang kami sebelum itu tidak terdaya menguasainya (13) Dan sesungguhnya kepada Tuhan kamilah, kami akan kembali (14)",
+      "notes": "kemudian dia mengucapkan: Alhamdulillah tiga kali, lalu mengucapkan: Allahu Akbar tiga kali",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 2602 dan Tirmizi no. hadis: 3446."
+    },
+    "naik-kendaraan-2": {
+      "title": "Doa menaiki kenderaan (2)",
+      "translation": "Maha Suci Engkau, sesungguhnya aku telah menzalimi diriku. Maka ampunilah aku, sesungguhnya tiada yang mengampuni dosa selain Engkau.",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 2602 dan Tirmizi no. hadis: 3446."
+    },
+    "doa-safar": {
+      "title": "Doa musafir",
+      "translation": "(Maha Suci Tuhan yang telah menundukkan semua ini untuk kami, padahal kami sebelumnya tidak mampu menguasainya, dan sesungguhnya kami akan kembali kepada Tuhan kami), Ya Allah, sesungguhnya kami memohon kepada-Mu dalam perjalanan ini kebaikan dan ketakwaan, serta amalan yang Engkau redai. Ya Allah, permudahkanlah perjalanan kami ini, dan dekatkanlah jauhnya perjalanan ini. Ya Allah, Engkaulah teman dalam perjalanan dan pengganti bagi keluarga (yang ditinggalkan). Ya Allah, aku berlindung kepada-Mu daripada sukarnya perjalanan, pemandangan yang menyedihkan, dan keburukan pada harta, keluarga dan anak ketika pulang.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 1342."
+    },
+    "pulang-safar": {
+      "title": "Doa pulang dari musafir",
+      "translation": "Kami kembali, bertaubat, beribadah dan memuji Tuhan kami.",
+      "notes": "Dan apabila kembali hendaklah mengucapkan doa di atas, ditambah",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 1342."
+    },
+    "singgah": {
+      "title": "Doa ketika singgah di suatu tempat",
+      "translation": "Aku berlindung dengan kalimat Allah yang sempurna daripada kejahatan makhluk-Nya.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 2708."
+    },
+    "menjelang-subuh-safar": {
+      "title": "Doa musafir ketika menjelang subuh",
+      "translation": "Semoga ada orang yang mendengar pujian kami kepada Allah atas nikmat dan ujian-Nya yang baik bagi kami. Wahai Tuhan kami, temanilah kami (peliharalah kami) dan kurniakanlah kepada kami dengan berlindung kepada Allah daripada api Neraka.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 2718."
+    },
+    "kendaraan-tersandung": {
+      "title": "Doa ketika kenderaannya tersandung",
+      "translation": "Bismillah.",
+      "reference": "Hadis sahih, diriwayatkan oleh Ahmad no. hadis: 20867 dan Abu Daud no. hadis: 2599."
+    },
+    "melihat-perkampungan": {
+      "title": "Doa ketika melihat sebuah perkampungan",
+      "translation": "Ya Allah, Tuhan tujuh langit dan apa yang dinaunginya, Tuhan penguasa tujuh bumi dan apa yang ada di permukaannya, Tuhan yang menguasai syaitan-syaitan dan apa yang mereka sesatkan, Tuhan yang menguasai angin dan apa yang diterbangkannya. Aku memohon kepada-Mu kebaikan kampung ini, kebaikan penduduknya dan apa yang ada di dalamnya. Aku berlindung kepada-Mu daripada kejahatan kampung ini, kejahatan penduduknya dan apa yang ada di dalamnya.",
+      "reference": "Hadis sahih, diriwayatkan oleh Nasa'i no. hadis: 8826."
+    },
+    "kembali-haji": {
+      "title": "Doa ketika pulang daripada perjalanan haji dan lain-lain",
+      "translation": "Tiada Tuhan yang berhak diibadati melainkan Allah, Yang Maha Esa, tiada sekutu bagi-Nya, bagi-Nya segala kerajaan dan pujian, Dia Maha Berkuasa atas segala sesuatu. Kami kembali, bertaubat, beribadah, bersujud dan memuji Tuhan kami. Allah telah menepati janji-Nya, menolong hamba-Nya, dan menewaskan musuh-musuh sendirian.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 1797 dan Muslim no. hadis: 1344."
+    },
+    "melihat-hilal": {
+      "title": "Doa ketika melihat anak bulan",
+      "translation": "Ya Allah, jadikanlah bulan itu terbit kepada kami dengan keamanan, keimanan, keselamatan dan Islam. Tuhanku dan Tuhanmu ialah Allah.",
+      "reference": "Hadis sahih, diriwayatkan oleh Ahmad no. hadis: 1397 dan Tirmizi no. hadis 3451."
+    },
+    "melihat-awan": {
+      "title": "Doa ketika melihat awan",
+      "translation": "Ya Allah, kami berlindung kepada-Mu daripada bahaya yang dibawa oleh awan ini.",
+      "reference": "Hadis sahih diriwayatkan oleh Ibnu Majah no. hadis: 3889."
+    },
+    "hujan-turun": {
+      "title": "Doa ketika hujan turun",
+      "translation": "Ya Allah, jadikanlah hujan yang turun ini hujan yang bermanfaat.",
+      "count_note": "Baginda mengucapkannya 2 atau 3 kali",
+      "reference": "Hadis sahih diriwayatkan oleh Ibnu Majah no. hadis: 3889."
+    },
+    "angin-kencang": {
+      "title": "Doa ketika angin bertiup kencang",
+      "translation": "Ya Allah, sesungguhnya aku memohon kepada-Mu kebaikannya dan kebaikan yang dibawanya, serta kebaikan yang dihembuskannya. Aku berlindung kepada-Mu daripada kejahatannya, kejahatan yang dibawanya, dan kejahatan yang dihembuskannya.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis 899."
+    },
+    "bersin": {
+      "title": "Ucapan orang yang bersin",
+      "translation": "Segala puji bagi Allah.",
+      "notes": "Apabila salah seorang kamu bersin, maka ucapkanlah “Alhamdulillah”, dan temannya (saudaranya) hendaklah mengucapkan “Yarhamukallah”. Apabila diucapkan “Yarhamukallah” kepada orang yang bersin, hendaklah dia mengucapkan “Yahdikumullah wa Yushlihu Baalakum”",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis: 6224."
+    },
+    "menjawab-bersin": {
+      "title": "Jawapan kepada orang yang bersin",
+      "translation": "Semoga Allah merahmatimu.",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis: 6224."
+    },
+    "balasan-bersin": {
+      "title": "Balasan orang yang bersin",
+      "translation": "Semoga Allah memberi petunjuk kepadamu dan memperbaiki urusanmu.",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis: 6224."
+    },
+    "melihat-musibah": {
+      "title": "Doa apabila melihat orang yang ditimpa musibah atau sakit",
+      "translation": "Segala puji bagi Allah yang telah menyelamatkan aku daripada apa yang Dia timpakan kepadamu, dan Allah telah memuliakan aku melebihi ramai orang yang diciptakan-Nya.",
+      "reference": "Hadis sahih, diriwayatkan oleh Thabrani no. hadis: 5320."
+    },
+    "menjenguk-1": {
+      "title": "Doa untuk orang sakit ketika menziarahi (1)",
+      "translation": "Aku memohon kepada Allah Yang Maha Agung, Tuhan yang memiliki 'Arasy yang agung, agar Dia menyembuhkanmu.",
+      "notes": "Sesiapa yang menziarahi orang sakit yang ajalnya belum tiba, lalu dia mengucapkan di sisi orang itu sebanyak 7 kali",
+      "reference": "Hadis sahih, diriwayatkan oleh Abu Daud no. hadis: 3106 dan Tirmizi no. hadis 2083."
+    },
+    "menjenguk-2": {
+      "title": "Doa untuk orang sakit ketika menziarahi (2)",
+      "translation": "Ya Allah, sembuhkanlah hamba-Mu yang melemahkan musuh-Mu atau yang berjalan kerana-Mu untuk mengerjakan solat.",
+      "reference": "Hadis hasan, diriwayatkan oleh Ahmad no. hadis: 6600 dan Abu Daud no. hadis 3107."
+    },
+    "menjenguk-3": {
+      "title": "Doa untuk orang sakit ketika menziarahi (3)",
+      "translation": "Ya Allah, Tuhan manusia, hilangkanlah penyakit ini dan sembuhkanlah. Engkaulah Yang Maha Menyembuhkan, tiada kesembuhan melainkan kesembuhan daripada-Mu, kesembuhan yang tidak meninggalkan sebarang penyakit.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis: 5675 dan Muslim no. hadis: 2191."
+    },
+    "menjenguk-4": {
+      "title": "Doa untuk orang sakit ketika menziarahi (4)",
+      "translation": "Tidak mengapa, insya Allah, ia menyucikan (daripada dosa).",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis: 3616."
+    },
+    "sakit-sendiri": {
+      "title": "Doa orang yang merasai sakit pada tubuhnya",
+      "translation": "Aku berlindung dengan kemuliaan Allah dan kekuasaan-Nya daripada keburukan yang aku dapati, yang aku rasai dan yang aku takuti.",
+      "notes": "Letakkan tanganmu di atas anggota tubuhmu yang sakit kemudian ucapkan “Bismillah” 3x",
+      "reference": "Diriwayatkan oleh Muslim no. hadis: 2202."
+    },
+    "kesulitan-1": {
+      "title": "Doa ketika menghadapi kesukaran (1)",
+      "translation": "Tiada Tuhan yang berhak disembah melainkan Allah Yang Maha Agung lagi Maha Penyantun. Tiada Tuhan yang berhak disembah melainkan Allah, Tuhan 'Arasy yang agung. Tiada Tuhan yang berhak disembah melainkan Allah, Tuhan langit dan bumi, dan 'Arasy yang mulia.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis 6346 dan Muslim no. hadis: 2730."
+    },
+    "kesulitan-2": {
+      "title": "Doa ketika menghadapi kesukaran (2)",
+      "translation": "Tiada Tuhan yang berhak disembah selain-Mu, dan sesungguhnya aku termasuk golongan orang yang zalim.",
+      "reference": "Hadis sahih diriwayatkan oleh Tirmizi no. hadis: 3505."
+    },
+    "takut": {
+      "title": "Doa apabila takut terhadap sesuatu",
+      "translation": "Dialah Allah, Tuhanku, aku tidak mensyirikkan-Nya dengan sesuatu pun.",
+      "reference": "Hadis sahih diriwayatkan oleh Nasa'i no. hadis: 657."
+    },
+    "gundah": {
+      "title": "Doa ketika runsing dan resah",
+      "translation": "Ya Allah, sesungguhnya aku hamba-Mu, anak hamba-Mu, ubun-ubunku (nasibku) berada di tangan-Mu, hukum-Mu terhadapku telah berlaku, ketetapan-Mu terhadapku adil. Aku memohon kepada-Mu dengan perantaraan semua nama-Mu yang Engkau namakan untuk diri-Mu sendiri, atau Engkau turunkan dalam kitab-Mu, atau Engkau ajarkan kepada seseorang daripada hamba-Mu, atau Engkau rahsiakan dalam ilmu ghaib di sisi-Mu. Jadikanlah Al-Qur'an sebagai penawar hatiku, cahaya dadaku, penghapus dukacitaku dan pengusir kegelisahanku.",
+      "reference": "Hadis sahih diriwayatkan oleh Ahmad no. hadis: 3712."
+    },
+    "hutang": {
+      "title": "Doa orang yang tidak mampu membayar hutangnya",
+      "translation": "Ya Allah, cukupkanlah aku dengan yang halal daripada yang haram, dan kayakanlah aku dengan kurnia-Mu sehingga tidak bergantung kepada selain-Mu.",
+      "reference": "Hadis hasan, diriwayatkan oleh Ahmad no. hadis 1319 dan Tirmizi no. hadis 3563."
+    },
+    "sedih": {
+      "title": "Doa memohon perlindungan daripada keluh kesah dan rasa sedih",
+      "translation": "Ya Allah, sesungguhnya aku berlindung kepada-Mu daripada keluh kesah dan rasa sedih, daripada kelemahan dan kemalasan, daripada sifat bakhil dan penakut, daripada belitan hutang dan daripada orang lelaki yang menindas (aku).",
+      "reference": "Diriwayatkan oleh Bukhari no. hadis 6369."
+    },
+    "musibah": {
+      "title": "Ucapan orang yang ditimpa musibah",
+      "translation": "Sesungguhnya kami milik Allah dan sesungguhnya kami akan kembali kepada-Nya. Ya Allah, berilah aku pahala dalam musibahku ini dan gantikanlah untukku yang lebih baik daripadanya.",
+      "reference": "Diriwayatkan oleh Muslim no. hadis 918."
+    },
+    "marah": {
+      "title": "Ucapan ketika marah",
+      "translation": "Aku berlindung kepada Allah daripada syaitan yang terkutuk.",
+      "reference": "Muttafaq 'alaih, diriwayatkan oleh Bukhari no. hadis 6115 dan Muslim no. hadis 2610."
+    },
+    "kafaratul-majelis": {
+      "title": "Doa ketika bersurai daripada suatu majlis",
+      "translation": "Maha Suci Engkau ya Allah, dan segala pujian untuk-Mu. Aku bersaksi bahawa tiada Tuhan yang berhak diibadati melainkan Engkau. Aku memohon ampun dan bertaubat kepada-Mu.",
+      "reference": "Hadis sahih, diriwayatkan oleh Ahmad no. hadis 10420 dan Tirmizi no. hadis 3433."
+    },
+    "berterima-kasih": {
+      "title": "Ucapan kepada orang yang telah berbuat baik kepadamu",
+      "translation": "Semoga Allah membalas kebaikanmu.",
+      "reference": "Hadis hasan diriwayatkan oleh Tirmizi no. hadis: 2035."
+    },
+    "membalas-pinjaman": {
+      "title": "Doa ketika membayar pinjaman",
+      "translation": "Semoga Allah memberkati keluarga dan hartamu.",
+      "reference": "Hadis hasan diriwayatkan oleh Nasa'i no. hadis: 4683 dan Ibnu Majah no. hadis: 2424."
+    },
+    "dipuji": {
+      "title": "Doa orang yang dipuji",
+      "translation": "Ya Allah, janganlah Engkau menyiksaku kerana pujian mereka, dan ampunilah aku daripada perkara yang mereka tidak ketahui.",
+      "reference": "Hadis sahih, diriwayatkan oleh Bukhari dalam kitab Adabul Mufrad no. hadis 782."
+    }
+  }
+}

@@ -37,3 +37,27 @@ Changes from the article:
 - The evening forms (items 7, 9 and 18) have no footnote of their own in the article; they carry the footnote of their morning form, which cites the same hadith.
 - Item titles in Latin script were added by this repository.
 - Missing spaces in the Arabic were fixed: `أَعُوذُبِكَ` → `أَعُوذُ بِكَ`, `أَصْبَحْنَا،وَبِكَ` → `أَصْبَحْنَا، وَبِكَ`, `وَ النَّاسِ` → `وَالنَّاسِ`.
+
+### `doa-harian`: Doa Harian
+
+- Book: *Mukhtashar al-Fiqh al-Islami* by Syaikh Muhammad bin Ibrahim at-Tuwaijri, chapter *Fiqih Al-Qur'an dan Sunnah (Keutamaan Amal, Adab, Dzikir dan Doa-Doa)*.
+- Indonesian translation: Tim Indonesia islamhouse.com (Eko Haryanto Abu Ziyad and Mohammad Latif Lc.), Maktab Dakwah dan Bimbingan Jaliyat Rabwah, IslamHouse.com, 2012.
+- Articles on almanhaj.or.id, series *A8. Ringkasan Fiqih Islam*, retrieved 11 December 2026. Each item's `source` field gives its article:
+  - [Dzikir Dalam Keadaan Biasa](https://almanhaj.or.id/84301-dzikir-dalam-keadaan-biasa.html)
+  - [Adab Tidur dan Bangun Tidur](https://almanhaj.or.id/84783-adab-tidur-dan-bangun-tidur.html)
+  - [Adab Makan dan Minum](https://almanhaj.or.id/85574-adab-makan-dan-minum.html)
+  - [Adab Bepergian](https://almanhaj.or.id/85425-adab-bepergian.html)
+  - [Doa Saat Jalan Mendaki dan Saat Jalan Menurun](https://almanhaj.or.id/85420-doa-saat-jalan-mendaki-dan-saat-jalan-menurun.html)
+  - [Dzikir Pada Waktu-Waktu Tertentu](https://almanhaj.or.id/84279-dzikir-pada-waktu-waktu-tertentu.html)
+  - [Dzikir yang Diucapkan pada Waktu Kesulitan](https://almanhaj.or.id/84289-dzikir-yang-diucapkan-pada-waktu-kesulitan.html)
+  - [Adab Menjenguk Orang Sakit](https://almanhaj.or.id/84509-adab-menjenguk-orang-sakit.html)
+  - [Adab Bersin](https://almanhaj.or.id/84523-adab-bersin.html)
+
+The collection is cut from saved copies of these articles (`references/doa-harian/`) by `scripts/extract-doa-harian.mjs`, which records the article line of every text. Changes from the articles:
+
+- Only the du'a are taken: for each, `arabic` holds the words to say, without the rest of the hadith; `translation` is the article's meaning of those words; `reference` is the article's footnote (the takhrij). Adab and instructions that have no words to say are left out. Where the article gives how or how often to say it, that sentence is kept in `notes` or `count_note`.
+- Items are grouped by situation (`category`) in an order that follows the day, not by article. Category names and item titles in Latin script were added by this repository.
+- `bersin`: the article gives the sneezer's words only as "Alhamdulillah"; its translation, "Segala puji bagi Allah", is the book's own rendering of الحمد لله in *Adab Tidur dan Bangun Tidur*. The reply phrases use the book's renderings in the same *Adab Bersin* article.
+- `naik-kendaraan-1` is Qur'an 43:13-14; in languages other than Indonesian its translation comes from quran-registry, as for the Qur'an passages of `pagi-petang`. `doa-safar` begins with the same verses but is translated as a whole.
+- Typos fixed: Arabic `مِن ْ` → `مِنْ` (`berpakaian`), a stray tatweel and a doubled fatha in `رَبَّنـَا` / `وََأَنْتَ` (`tidur-3`), `سَيْيَا` → `صَيِّبًا` (`hujan-turun`, as in Sahih al-Bukhari 1032); Indonesian `perilaharalah` → `peliharalah`, `hadapakan` → `hadapkan`, `lamgit` → `langit`, `dan dia akhir` → `dan di akhir`, `dari dari` → `dari`, `Segal puji` → `Segala puji`, `kami kami` → `kami`, `Adabuk mufrad` → `Adabul Mufrad`.
+- Quotation marks, the collector line after each text and the footnote marks were removed; spacing before punctuation was tidied and each translation ends with a full stop.

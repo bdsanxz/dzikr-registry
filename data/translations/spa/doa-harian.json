@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "spa",
+  "title": "Súplicas diarias",
+  "times": {
+    "daily": "Todos los días, en cualquier momento"
+  },
+  "introduction": "A continuación se presentan algunos dhikr que se recitan en ciertas situaciones: en circunstancias ordinarias, en tiempos difíciles o cuando ocurre algo repentino.",
+  "categories": {
+    "tidur": "Dormir y despertar",
+    "makan": "Comer",
+    "pakaian": "Vestirse",
+    "kamar-kecil": "Entrar y salir del baño (W.C.)",
+    "rumah": "Salir de casa",
+    "masjid": "La mezquita y el adhán",
+    "bepergian": "Viajar",
+    "alam": "La luna creciente, las nubes, la lluvia y el viento",
+    "bersin": "Estornudar",
+    "sakit": "Enfermedad y calamidad de otros",
+    "kesulitan": "Dificultades y calamidades",
+    "majelis": "Asambleas y convivencia"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "Sacudir la cama y luego invocar",
+      "translation": "En Tu nombre, Señor mío, me acuesto, y en Tu nombre me levanto. Si retienes mi alma, ten misericordia de ella; y si la devuelves, protégela como proteges a Tus siervos justos.",
+      "notes": "Cuando uno de ustedes se dirija a su cama, que la sacuda con la orilla de su vestidura, pues no sabe qué ha dejado en ella tras levantarse.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6320, y por Muslim, hadiz n.º 2714."
+    },
+    "tidur-sisi-kanan": {
+      "title": "Acostarse sobre el lado derecho",
+      "translation": "¡Oh Allah! Me entrego a Ti, dirijo mi rostro hacia Ti, confío mi asunto a Ti y apoyo mi espalda en Ti, con esperanza y temor de Ti. No hay refugio ni salvación de Ti sino en Ti. Creo en el Libro que hiciste descender y en el Profeta que enviaste.",
+      "notes": "Cuando quieras acostarte, haz la ablución como para la oración y luego recuéstate sobre tu lado derecho.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6311, y por Muslim, hadiz n.º 2710."
+    },
+    "tidur-1": {
+      "title": "Súplica al ir a dormir (1)",
+      "translation": "Alabado sea Allah, que nos ha dado de comer y de beber, nos ha bastado y nos ha dado refugio; cuántos hay que no tienen quien les baste ni quien les dé refugio.",
+      "reference": "Narrado por Muslim, hadiz n.º 2715."
+    },
+    "tidur-2": {
+      "title": "Súplica al ir a dormir (2)",
+      "translation": "¡Oh Allah! Tú creaste mi alma y Tú la llevarás. Tuya es su muerte y Tuya su vida. Si la mantienes viva, protégela; si la haces morir, perdónala. ¡Oh Allah! Te pido bienestar.",
+      "reference": "Narrado por Muslim, hadiz n.º 2712."
+    },
+    "tidur-3": {
+      "title": "Súplica al ir a dormir (3)",
+      "translation": "¡Oh Allah! Señor de los siete cielos, Señor del Trono magnífico, Señor nuestro y Señor de todas las cosas, que haces brotar el grano y el hueso del dátil, que hiciste descender la Tawrat, el Evangelio y el Furqán (el Corán): me refugio en Ti del mal de todo lo que tienes bajo Tu control. ¡Oh Allah! Tú eres el Primero, y nada existe antes de Ti; Tú eres el Último, y nada existe después de Ti; Tú eres el Manifiesto, y nada está por encima de Ti; Tú eres el Oculto, y nada está por debajo de Ti. Salda nuestras deudas y bástanos contra la pobreza.",
+      "reference": "Narrado por Muslim, hadiz n.º 2713."
+    },
+    "tidur-4": {
+      "title": "Súplica al ir a dormir (4)",
+      "translation": "¡Oh Allah! Creador de los cielos y de la tierra, Conocedor de lo oculto y de lo manifiesto, Señor y Soberano de todas las cosas: doy testimonio de que no hay más dios que Tú. Me refugio en Ti del mal de mi alma, del mal de Satanás y de su trampa de idolatría.",
+      "reference": "Hadiz sahih, narrado por Thayalisy, hadiz n.º 9, y por Tirmizi, hadiz n.º 3392."
+    },
+    "tidur-5": {
+      "title": "Súplica al ir a dormir (5)",
+      "translation": "¡Oh Allah! Protégeme de Tu castigo el día en que resucites a Tus siervos.",
+      "notes": "Poner la mano derecha bajo la mejilla.",
+      "reference": "Hadiz sahih, narrado por Ahmad, hadiz n.º 18659."
+    },
+    "tidur-6": {
+      "title": "Súplica al ir a dormir (6)",
+      "translation": "En el nombre de Allah me acuesto de costado. ¡Oh Allah! Perdona mis pecados, aleja de mí al demonio que me acompaña, libérame de mis cargas y hazme estar en el lugar más elevado.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 5054."
+    },
+    "tidur-7": {
+      "title": "Súplica al ir a dormir (7)",
+      "translation": "¡Oh Allah! En Tu nombre vivo y en Tu nombre muero.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6314, y por Muslim, hadiz n.º 2711."
+    },
+    "bangun-tidur-1": {
+      "title": "Súplica al despertar (1)",
+      "translation": "Alabado sea Allah, que nos ha devuelto la vida después de habernos hecho morir, y a Él será la resurrección.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6314, y por Muslim, hadiz n.º 2711."
+    },
+    "bangun-tidur-2": {
+      "title": "Súplica al despertar (2)",
+      "translation": "Alabado sea Allah, que me ha dado salud en mi cuerpo, me ha devuelto mi alma y me ha permitido recordarle.",
+      "reference": "Hadiz hasan, narrado por Tirmizi, hadiz n.º 3401."
+    },
+    "terbangun-malam": {
+      "title": "Súplica al despertar en mitad de la noche",
+      "translation": "No hay más dios que Allah, Único, sin asociados. Suyo es el dominio y Suya es la alabanza, y Él tiene poder sobre todas las cosas. Alabado sea Allah, glorificado sea Allah, Allah es el Más Grande; no hay poder ni fuerza sino con Allah, el Altísimo, el Grandioso. ¡Señor mío, perdona mis pecados!",
+      "reference": "Narrado por Bukhari, hadiz n.º 1154."
+    },
+    "lupa-bismillah": {
+      "title": "Si olvidas decir Bismillah",
+      "translation": "En el nombre de Allah, al principio y al final.",
+      "reference": "Hadiz sahih, narrado por Ibnu Hibban, hadiz n.º 5213, e Ibnu Sunni, hadiz n.º 461."
+    },
+    "selesai-makan": {
+      "title": "Súplica después de comer",
+      "translation": "Alabado sea Allah, que me ha dado de comer este alimento y me lo ha provisto sin fuerza ni poder de mi parte.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 4023, y por Tirmizi, hadiz n.º 3458."
+    },
+    "berpakaian": {
+      "title": "Súplica al vestirse",
+      "translation": "Alabado sea Allah, que me ha dado esta vestimenta y me la ha provisto sin fuerza ni poder de mi parte.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 4023, y por Tirmizi, hadiz n.º 3458."
+    },
+    "pakaian-baru": {
+      "title": "Súplica al ponerse ropa nueva",
+      "translation": "¡Oh Allah! Toda alabanza es para Ti, pues Tú me has vestido con esto. Te pido su bien y el bien para lo que fue confeccionado, y me refugio en Ti de su mal y del mal para lo que fue confeccionado.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 4020, y por Tirmizi, hadiz n.º 1767."
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "Súplica para quien estrena ropa nueva",
+      "translation": "Úsala hasta que se desgaste, y que Allah, el Altísimo, te dé a cambio una mejor.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 4020, y por Tirmizi, hadiz n.º 1767."
+    },
+    "masuk-wc": {
+      "title": "Súplica al entrar al baño (W.C.)",
+      "translation": "En el nombre de Allah. ¡Oh Allah! Me refugio en Ti de los demonios, machos y hembras.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 142, y por Muslim, hadiz n.º 375."
+    },
+    "keluar-wc": {
+      "title": "Súplica al salir del baño (W.C.)",
+      "translation": "Tu perdón, Señor.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 30, y por Tirmizi, hadiz n.º 7."
+    },
+    "keluar-rumah-1": {
+      "title": "Súplica al salir de casa (1)",
+      "translation": "En el nombre de Allah, me encomiendo a Allah. ¡Oh Allah! Nos refugiamos en Ti de resbalar o extraviarnos, de oprimir o ser oprimidos, y de actuar con ignorancia o padecerla.",
+      "reference": "Hadiz sahih, narrado por Tirmizi, hadiz n.º 3427, y por Nasa’I, hadiz n.º 5486."
+    },
+    "keluar-rumah-2": {
+      "title": "Súplica al salir de casa (2)",
+      "translation": "En el nombre de Allah, me encomiendo a Allah; no hay poder ni fuerza sino con Allah.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 5095, y por Tirmizi, hadiz n.º 3426."
+    },
+    "menuju-masjid": {
+      "title": "Súplica al caminar hacia la mezquita",
+      "translation": "¡Oh Allah! Pon luz en mi corazón, luz en mi lengua, luz en mi oído, luz en mi vista, luz detrás de mí, luz delante de mí, luz sobre mí y luz bajo mí. ¡Oh Allah! Concédeme luz.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6316, y por Muslim, hadiz n.º 763."
+    },
+    "masuk-masjid-1": {
+      "title": "Súplica al entrar a la mezquita (1)",
+      "translation": "Me refugio en Allah, el Grandioso, en Su noble rostro y en Su poder eterno, del demonio maldito.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 466."
+    },
+    "masuk-masjid-2": {
+      "title": "Súplica al entrar a la mezquita (2)",
+      "translation": "En el nombre de Allah, y que la paz y las bendiciones sean sobre el Mensajero de Allah. ¡Oh Allah! Ábreme las puertas de Tu misericordia.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 465, por Ibnu Majah, hadiz n.º 773, e Ibnu Sunny, hadiz n.º 88."
+    },
+    "keluar-masjid": {
+      "title": "Súplica al salir de la mezquita",
+      "translation": "En el nombre de Allah, y que la paz y las bendiciones sean sobre el Mensajero de Allah. ¡Oh Allah! Te pido de Tu gracia. ¡Oh Allah! Protégeme del demonio maldito.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 465, por Ibnu Majah, hadiz n.º 773, e Ibnu Sunny, hadiz n.º 88."
+    },
+    "sesudah-azan-1": {
+      "title": "Súplica después de escuchar el adhán (1)",
+      "translation": "¡Oh Allah! Señor de esta llamada perfecta y de la oración que se establece, concede a Muhammad el wasilah y la fadila, y resucítalo en la posición de alabanza que le prometiste.",
+      "reference": "Narrado por Bukhari, hadiz n.º 614."
+    },
+    "sesudah-azan-2": {
+      "title": "Súplica después de escuchar el adhán (2)",
+      "translation": "Doy testimonio de que no hay más dios que Allah, Único, sin asociados, y de que Muhammad es Su siervo y Su mensajero. Me complazco en Allah como mi Señor, en Muhammad como mensajero y en el Islam como mi religión.",
+      "reference": "Narrado por Muslim, hadiz n.º 386."
+    },
+    "melepas-musafir": {
+      "title": "Súplica de quien se queda para quien va a viajar",
+      "translation": "Encomiendo a Allah tu religión, tu depósito de confianza y el desenlace de tus obras.",
+      "reference": "Hadiz sahih, narrado por Tirmizi, hadiz n.º 3443, y por Hakim, hadiz n.º 1617."
+    },
+    "pamit-musafir": {
+      "title": "Súplica de quien va a viajar hacia quien se queda",
+      "translation": "Os encomiendo a Allah, cuyo depósito jamás se pierde.",
+      "reference": "La cadena de transmisión de este hadiz es jayyid; narrado por Ahmad, hadiz n.º 9219, y por Ibnu Majah, hadiz n.º 2825."
+    },
+    "naik-kendaraan-1": {
+      "title": "Súplica al subir a un vehículo (1)",
+      "translation": "para que se transporten en ellos y agradezcan las mercedes de su Señor. Pero una vez sentados digan: \"Glorificado sea Quien nos lo ha facilitado, ya que nosotros no habríamos sido capaces [por nuestro mero esfuerzo] (13) y ante nuestro Señor hemos de regresar (14)",
+      "notes": "Luego dice: Alhamdulillah tres veces, y después: Allahu Akbar tres veces.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 2602, y por Tirmizi, hadiz n.º 3446."
+    },
+    "naik-kendaraan-2": {
+      "title": "Súplica al subir a un vehículo (2)",
+      "translation": "¡Gloria a Ti! Ciertamente me he hecho daño a mí mismo; perdóname, pues nadie perdona los pecados sino Tú.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 2602, y por Tirmizi, hadiz n.º 3446."
+    },
+    "doa-safar": {
+      "title": "Súplica de viaje",
+      "translation": "(Gloria a Quien nos ha sometido esto, cuando nosotros no éramos capaces de dominarlo, y ciertamente volveremos a nuestro Señor). ¡Oh Allah! Te pedimos en este viaje la piedad y el temor de Allah, y obras que Te agraden. ¡Oh Allah! Facilita este viaje nuestro y acorta su distancia. ¡Oh Allah! Tú eres el Compañero en el viaje y el Sustituto en la familia. ¡Oh Allah! Me refugio en Ti de las dificultades del viaje, de la visión dolorosa y de encontrar algo malo en los bienes, la familia y los hijos al regresar.",
+      "reference": "Narrado por Muslim, hadiz n.º 1342."
+    },
+    "pulang-safar": {
+      "title": "Súplica al regresar de viaje",
+      "translation": "Regresamos, nos arrepentimos, adoramos y alabamos a nuestro Señor.",
+      "notes": "Y al regresar, que se diga la súplica anterior, agregando:",
+      "reference": "Narrado por Muslim, hadiz n.º 1342."
+    },
+    "singgah": {
+      "title": "Súplica al detenerse en un lugar",
+      "translation": "Me refugio en las palabras perfectas de Allah del mal de lo que Él ha creado.",
+      "reference": "Narrado por Muslim, hadiz n.º 2708."
+    },
+    "menjelang-subuh-safar": {
+      "title": "Súplica del viajero al amanecer",
+      "translation": "Que lo oiga quien escuche nuestra alabanza a Allah por Su gracia y por Su buena prueba hacia nosotros. ¡Señor nuestro, acompáñanos y concédenos Tu favor, siendo nosotros quienes nos refugiamos en Allah del Fuego!",
+      "reference": "Narrado por Muslim, hadiz n.º 2718."
+    },
+    "kendaraan-tersandung": {
+      "title": "Súplica cuando el vehículo tropieza",
+      "translation": "En el nombre de Allah.",
+      "reference": "Hadiz sahih, narrado por Ahmad, hadiz n.º 20867, y por Abu Daud, hadiz n.º 2599."
+    },
+    "melihat-perkampungan": {
+      "title": "Súplica al ver un poblado",
+      "translation": "¡Oh Allah! Señor de los siete cielos y de lo que cobijan, Señor de las siete tierras y de lo que sostienen, Señor de los demonios y de lo que extravían, Señor de los vientos y de lo que dispersan: te pido el bien de este pueblo, el bien de sus habitantes y lo bueno que hay en él. Me refugio en Ti del mal de este pueblo, del mal de sus habitantes y del mal que hay en él.",
+      "reference": "Hadiz sahih, narrado por Nasa’i, hadiz n.º 8826."
+    },
+    "kembali-haji": {
+      "title": "Súplica al regresar de la peregrinación (hach) y de otros viajes",
+      "translation": "No hay más dios que Allah, Único, sin asociados. Suyo es el dominio y Suya es la alabanza, y Él tiene poder sobre todas las cosas. Regresamos, nos arrepentimos, adoramos, nos postramos y alabamos a nuestro Señor. Allah ha cumplido Su promesa, ha auxiliado a Su siervo y ha derrotado Él solo a las facciones.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 1797, y por Muslim, hadiz n.º 1344."
+    },
+    "melihat-hilal": {
+      "title": "Súplica al ver la luna creciente",
+      "translation": "¡Oh Allah! Haz que esta luna traiga sobre nosotros seguridad, fe, salvación e Islam. Mi Señor y tu Señor es Allah.",
+      "reference": "Hadiz sahih, narrado por Ahmad, hadiz n.º 1397, y por Tirmizi, hadiz n.º 3451."
+    },
+    "melihat-awan": {
+      "title": "Súplica al ver las nubes",
+      "translation": "¡Oh Allah! Nos refugiamos en Ti del mal que trae esta nube.",
+      "reference": "Hadiz sahih, narrado por Ibnu Majah, hadiz n.º 3889."
+    },
+    "hujan-turun": {
+      "title": "Súplica cuando llueve",
+      "translation": "¡Oh Allah! Haz que sea una lluvia benéfica.",
+      "count_note": "Él lo decía dos o tres veces.",
+      "reference": "Hadiz sahih, narrado por Ibnu Majah, hadiz n.º 3889."
+    },
+    "angin-kencang": {
+      "title": "Súplica cuando el viento sopla con fuerza",
+      "translation": "¡Oh Allah! Te pido su bien, el bien que trae y el bien que sopla, y me refugio en Ti de su mal, del mal que trae y del mal que sopla.",
+      "reference": "Narrado por Muslim, hadiz n.º 899."
+    },
+    "bersin": {
+      "title": "Expresión de quien estornuda",
+      "translation": "Alabado sea Allah.",
+      "notes": "Cuando uno de ustedes estornude, que diga “Alhamdulillah”, y su compañero debe decir “Yarhamukallah”. Cuando se le diga “Yarhamukallah” a quien estornudó, que responda: “Yahdikumullah wa Yushlihu Baalakum”.",
+      "reference": "Narrado por Bukhari, hadiz n.º 6224."
+    },
+    "menjawab-bersin": {
+      "title": "Respuesta a quien estornuda",
+      "translation": "Que Allah te tenga misericordia.",
+      "reference": "Narrado por Bukhari, hadiz n.º 6224."
+    },
+    "balasan-bersin": {
+      "title": "Respuesta de quien estornudó",
+      "translation": "Que Allah te guíe y mejore tus asuntos.",
+      "reference": "Narrado por Bukhari, hadiz n.º 6224."
+    },
+    "melihat-musibah": {
+      "title": "Súplica al ver a alguien que sufre una calamidad o enfermedad",
+      "translation": "Alabado sea Allah, que me ha preservado de aquello con lo que te ha probado, y me ha preferido por encima de muchas de Sus criaturas.",
+      "reference": "Hadiz sahih, narrado por Thabrani, hadiz n.º 5320."
+    },
+    "menjenguk-1": {
+      "title": "Súplica al visitar a un enfermo (1)",
+      "translation": "Le pido a Allah, el Grandioso, Señor del Trono magnífico, que te cure.",
+      "notes": "Quien visite a un enfermo cuyo plazo aún no ha llegado y pronuncie esta súplica junto a él 7 veces.",
+      "reference": "Hadiz sahih, narrado por Abu Daud, hadiz n.º 3106, y por Tirmizi, hadiz n.º 2083."
+    },
+    "menjenguk-2": {
+      "title": "Súplica al visitar a un enfermo (2)",
+      "translation": "¡Oh Allah! Sana a Tu siervo, que debilita a Tu enemigo o camina por Ti hacia la oración.",
+      "reference": "Hadiz hasan, narrado por Ahmad, hadiz n.º 6600, y por Abu Daud, hadiz n.º 3107."
+    },
+    "menjenguk-3": {
+      "title": "Súplica al visitar a un enfermo (3)",
+      "translation": "¡Oh Allah, Señor de los hombres! Aleja la enfermedad y cura, pues Tú eres el Sanador; no hay curación sino la Tuya, una curación que no deja tras de sí ninguna dolencia.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 5675, y por Muslim, hadiz n.º 2191."
+    },
+    "menjenguk-4": {
+      "title": "Súplica al visitar a un enfermo (4)",
+      "translation": "No importa; si Allah quiere, esto lo purificará (de los pecados).",
+      "reference": "Narrado por Bukhari, hadiz n.º 3616."
+    },
+    "sakit-sendiri": {
+      "title": "Súplica de quien siente dolor en su cuerpo",
+      "translation": "Me refugio en el honor de Allah y en Su poder, del mal que siento, del que encuentro y del que temo.",
+      "notes": "Pon tu mano sobre la parte del cuerpo que te duele y di “Bismillah” tres veces.",
+      "reference": "Narrado por Muslim, hadiz n.º 2202."
+    },
+    "kesulitan-1": {
+      "title": "Súplica en momentos de dificultad (1)",
+      "translation": "No hay más dios que Allah, el Grandioso, el Indulgente. No hay más dios que Allah, Señor del Trono magnífico. No hay más dios que Allah, Señor de los cielos, Señor de la tierra y Señor del Trono noble.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6346, y por Muslim, hadiz n.º 2730."
+    },
+    "kesulitan-2": {
+      "title": "Súplica en momentos de dificultad (2)",
+      "translation": "No hay más dios que Tú; gloria a Ti; ciertamente he sido de los injustos.",
+      "reference": "Hadiz sahih, narrado por Tirmizi, hadiz n.º 3505."
+    },
+    "takut": {
+      "title": "Súplica cuando se teme algo",
+      "translation": "Él es Allah, mi Señor; no le asocio nada en absoluto.",
+      "reference": "Hadiz sahih, narrado por Nasa’i, hadiz n.º 657."
+    },
+    "gundah": {
+      "title": "Súplica en la angustia y la aflicción",
+      "translation": "¡Oh Allah! Soy Tu siervo, hijo de Tu siervo y de Tu sierva; mi copete está en Tu mano; Tu juicio sobre mí se cumple y Tu decreto sobre mí es justo. Te pido, por todos los nombres que Te pertenecen, con los que Te has nombrado a Ti mismo, o que has revelado en Tu Libro, o que has enseñado a alguno de Tus criaturas, o que has reservado para Ti en el conocimiento de lo oculto: que hagas del Corán el alivio de mi corazón, la luz de mi pecho, el remedio de mi tristeza y la disipación de mi angustia.",
+      "reference": "Hadiz sahih, narrado por Ahmad, hadiz n.º 3712."
+    },
+    "hutang": {
+      "title": "Súplica de quien no puede pagar sus deudas",
+      "translation": "¡Oh Allah! Basta con lo lícito para evitar lo ilícito, y concédeme riqueza con Tu gracia, para no depender de nadie más que de Ti.",
+      "reference": "Hadiz hasan, narrado por Ahmad, hadiz n.º 1319, y por Tirmizi, hadiz n.º 3563."
+    },
+    "sedih": {
+      "title": "Súplica para refugiarse de la angustia y la tristeza",
+      "translation": "¡Oh Allah! Me refugio en Ti de la angustia y la tristeza, de la debilidad y la pereza, de la avaricia y la cobardía, de la carga de las deudas y de la opresión de los hombres.",
+      "reference": "Narrado por Bukhari, hadiz n.º 6369."
+    },
+    "musibah": {
+      "title": "Expresión de quien sufre una calamidad",
+      "translation": "Ciertamente pertenecemos a Allah y a Él retornaremos. ¡Oh Allah! Recompénsame por esta calamidad y dame algo mejor que ella.",
+      "reference": "Narrado por Muslim, hadiz n.º 918."
+    },
+    "marah": {
+      "title": "Expresión al enojarse",
+      "translation": "Me refugio en Allah del demonio maldito.",
+      "reference": "Muttafaq ‘alaih, narrado por Bukhari, hadiz n.º 6115, y por Muslim, hadiz n.º 2610."
+    },
+    "kafaratul-majelis": {
+      "title": "Súplica al terminar una asamblea",
+      "translation": "¡Gloria a Ti, oh Allah, y a Ti la alabanza! Doy testimonio de que no hay más dios que Tú; pido Tu perdón y me arrepiento ante Ti.",
+      "reference": "Hadiz sahih, narrado por Ahmad, hadiz n.º 10420, y por Tirmizi, hadiz n.º 3433."
+    },
+    "berterima-kasih": {
+      "title": "Expresión a quien te ha hecho un bien",
+      "translation": "Que Allah te recompense por tu bondad.",
+      "reference": "Hadiz hasan, narrado por Tirmizi, hadiz n.º 2035."
+    },
+    "membalas-pinjaman": {
+      "title": "Súplica al devolver un préstamo",
+      "translation": "Que Allah bendiga a tu familia y a tu hacienda.",
+      "reference": "Hadiz hasan, narrado por Nasa’i, hadiz n.º 4683, y por Ibnu Majah, hadiz n.º 2424."
+    },
+    "dipuji": {
+      "title": "Súplica de quien recibe elogios",
+      "translation": "¡Oh Allah! No me castigues por lo que dicen de mí, y perdóname por lo que ellos no saben.",
+      "reference": "Hadiz sahih, narrado por Bukhari en el libro Al-Adab Al-Mufrad, hadiz n.º 782."
+    }
+  }
+}

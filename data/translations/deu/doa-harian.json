@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "deu",
+  "title": "Tägliche Bittgebete und Dhikr",
+  "times": {
+    "daily": "Täglich, jederzeit"
+  },
+  "introduction": "Im Folgenden sind einige Dhikr-Formeln aufgeführt, die unter bestimmten Umständen gesprochen werden: im gewöhnlichen Alltag, in schwierigen Zeiten oder wenn etwas Unerwartetes eintritt.",
+  "categories": {
+    "tidur": "Schlafen und Aufwachen",
+    "makan": "Essen",
+    "pakaian": "Sich kleiden",
+    "kamar-kecil": "Betreten und Verlassen der Toilette",
+    "rumah": "Das Haus verlassen",
+    "masjid": "Moschee und Adhan",
+    "bepergian": "Reisen",
+    "alam": "Mondsichel, Wolken, Regen und Wind",
+    "bersin": "Niesen",
+    "sakit": "Krankheit und das Unglück anderer",
+    "kesulitan": "Schwierigkeiten und Unglück",
+    "majelis": "Versammlungen und Umgang"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "Das Bett ausklopfen und dann beten",
+      "translation": "Mit Deinem Namen, mein Herr, lege ich meine Seite nieder, und mit Dir richte ich mich wieder auf. Hältst Du meine Seele zurück, so erbarme Dich ihrer; sendest Du sie zurück, so bewahre sie, wie Du Deine rechtschaffenen Diener bewahrst.",
+      "notes": "Wenn einer von euch zu seinem Bett geht, soll er es mit dem Saum seines Gewandes ausklopfen, denn er weiß nicht, was sich nach seinem Weggehen darauf verirrt hat.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6320, und Muslim, Hadith Nr. 2714."
+    },
+    "tidur-sisi-kanan": {
+      "title": "Auf der rechten Seite liegen",
+      "translation": "O Allah, ich übergebe mich Dir, ich wende mein Antlitz Dir zu, ich übertrage Dir meine Angelegenheit, ich lehne meinen Rücken an Dich in Hoffnung und Furcht vor Dir. Es gibt keine Zuflucht und keinen Schutz vor Dir außer bei Dir. Ich glaube an das Buch, das Du herabgesandt hast, und an den Propheten, den Du gesandt hast.",
+      "notes": "Wenn du dich zu deinem Bett begibst, verrichte die Waschung wie für das Gebet und lege dich dann auf deine rechte Seite.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6311, und Muslim, Hadith Nr. 2710."
+    },
+    "tidur-1": {
+      "title": "Bittgebet vor dem Schlafen (1)",
+      "translation": "Lob sei Allah, der uns zu essen und zu trinken gegeben, uns genügt und uns eine Bleibe geschenkt hat. Wie viele gibt es, für die niemand sorgt und die keine Bleibe haben.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 2715."
+    },
+    "tidur-2": {
+      "title": "Bittgebet vor dem Schlafen (2)",
+      "translation": "O Allah, Du hast meine Seele erschaffen, und Du wirst sie abberufen. Dir gehören ihr Tod und ihr Leben. Wenn Du sie am Leben erhältst, dann bewahre sie; wenn Du sie sterben lässt, dann vergib ihr. O Allah, ich bitte Dich um Wohlergehen.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 2712."
+    },
+    "tidur-3": {
+      "title": "Bittgebet vor dem Schlafen (3)",
+      "translation": "O Allah, Herr der sieben Himmel, Herr des gewaltigen Thrones, unser Herr und Herr aller Dinge, Du, der das Korn und den Dattelkern spaltet, Du, der die Tora, das Evangelium und die Furqan (den Qur'an) herabgesandt hat. Ich suche Zuflucht bei Dir vor dem Übel alles dessen, dessen Scheitel Du in Deiner Hand hältst. O Allah, Du bist der Erste, und vor Dir ist nichts. Du bist der Letzte, und nach Dir ist nichts. Du bist der Offenbare, und über Dir ist nichts. Du bist der Verborgene, und unter Dir ist nichts. Tilge unsere Schulden und mach uns reich, damit wir von der Armut befreit sind.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 2713."
+    },
+    "tidur-4": {
+      "title": "Bittgebet vor dem Schlafen (4)",
+      "translation": "O Allah, Schöpfer der Himmel und der Erde, Kenner des Verborgenen und des Offenkundigen, Herr und Besitzer aller Dinge. Ich bezeuge, dass es keinen Gott gibt außer Dir. Ich suche Zuflucht bei Dir vor dem Übel meiner selbst, vor dem Übel des Satans und vor seiner Verstrickung in Schirk.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Tayalisi, Nr. 9, und Tirmizi, Nr. 3392."
+    },
+    "tidur-5": {
+      "title": "Bittgebet vor dem Schlafen (5)",
+      "translation": "O Allah, bewahre mich vor Deiner Strafe an dem Tag, an dem Du Deine Diener auferweckst.",
+      "notes": "Die rechte Hand unter die Wange legen.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ahmad, Nr. 18659."
+    },
+    "tidur-6": {
+      "title": "Bittgebet vor dem Schlafen (6)",
+      "translation": "Im Namen Allahs lege ich meine Seite nieder. O Allah, vergib mir meine Sünde, vertreibe den Satan, der mir nahe ist, nimm meine Last von mir und mach mich zu denen, die in der höchsten Stätte sind.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Nr. 5054."
+    },
+    "tidur-7": {
+      "title": "Bittgebet vor dem Schlafen (7)",
+      "translation": "O Allah, in Deinem Namen sterbe ich und lebe ich.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6314, und Muslim, Hadith Nr. 2711."
+    },
+    "bangun-tidur-1": {
+      "title": "Bittgebet beim Aufwachen (1)",
+      "translation": "Lob sei Allah, der uns nach dem Sterben wieder lebendig gemacht hat, und zu Ihm ist die Auferstehung.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6314, und Muslim, Hadith Nr. 2711."
+    },
+    "bangun-tidur-2": {
+      "title": "Bittgebet beim Aufwachen (2)",
+      "translation": "Lob sei Allah, der mir meine Gesundheit im Körper geschenkt, meine Seele zu mir zurückgebracht und mir erlaubt hat, Ihn zu gedenken.",
+      "reference": "Hadith hasan, überliefert von Tirmizi, Hadith Nr. 3401."
+    },
+    "terbangun-malam": {
+      "title": "Bittgebet beim Erwachen mitten in der Nacht",
+      "translation": "Es gibt keinen Gott außer Allah, dem Einen, ohne Teilhaber. Ihm gehört die Herrschaft, und Ihm gebührt das Lob. Er hat Macht über alle Dinge. Lob sei Allah, Preis sei Allah, Allah ist der Größte, und es gibt keine Kraft und keine Stärke außer durch Allah, den Erhabenen und Gewaltigen. Mein Herr, vergib mir.",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 1154."
+    },
+    "lupa-bismillah": {
+      "title": "Wenn man vergessen hat, Bismillah zu sprechen",
+      "translation": "Im Namen Allahs am Anfang und am Ende.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ibnu Hibban, Hadith Nr. 5213, und Ibnu Sunni, Hadith Nr. 461."
+    },
+    "selesai-makan": {
+      "title": "Bittgebet nach dem Essen",
+      "translation": "Lob sei Allah, der mir dies zu essen gegeben und mich versorgt hat, ohne dass ich Kraft oder Stärke dazu hatte.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 4023, und Tirmizi, Hadith Nr. 3458."
+    },
+    "berpakaian": {
+      "title": "Bittgebet beim Anziehen",
+      "translation": "Lob sei Allah, der mir dieses Gewand gegeben und es mir als Versorgung von Ihm geschenkt hat, ohne dass ich Kraft oder Stärke dazu hatte.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 4023, und Tirmizi, Hadith Nr. 3458."
+    },
+    "pakaian-baru": {
+      "title": "Bittgebet beim Anlegen neuer Kleidung",
+      "translation": "O Allah, Dir gebührt das Lob, denn Du hast mir dieses Gewand gegeben. Ich bitte Dich um sein Gutes und um das Gute, für das es hergestellt wurde, und ich suche Zuflucht bei Dir vor seinem Übel und vor dem Übel, für das es hergestellt wurde.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 4020, und Tirmizi, Hadith Nr. 1767."
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "Bittgebet für jemanden, der neue Kleidung trägt",
+      "translation": "Trage es, bis es verschlissen ist, und möge Allah, der Erhabene, dir dafür einen Ersatz geben.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 4020, und Tirmizi, Hadith Nr. 1767."
+    },
+    "masuk-wc": {
+      "title": "Bittgebet beim Betreten der Toilette",
+      "translation": "Im Namen Allahs. O Allah, ich suche Zuflucht bei Dir vor den männlichen und weiblichen Dämonen.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 142, und Muslim, Hadith Nr. 375."
+    },
+    "keluar-wc": {
+      "title": "Bittgebet beim Verlassen der Toilette",
+      "translation": "Deine Vergebung, o Allah.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 30, und Tirmizi, Hadith Nr. 7."
+    },
+    "keluar-rumah-1": {
+      "title": "Bittgebet beim Verlassen des Hauses (1)",
+      "translation": "Im Namen Allahs, ich vertraue auf Allah. O Allah, wir suchen Zuflucht bei Dir davor, abzugleiten oder irrezugehen, davor, Unrecht zu tun oder Unrecht zu erleiden, und davor, unwissend zu handeln oder dass man unwissend mit uns umgeht.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Tirmizi, Hadith Nr. 3427, und Nasa'i, Hadith Nr. 5486."
+    },
+    "keluar-rumah-2": {
+      "title": "Bittgebet beim Verlassen des Hauses (2)",
+      "translation": "Im Namen Allahs, ich vertraue auf Allah, und es gibt keine Kraft und keine Stärke außer durch Allah.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 5095, und Tirmizi, Hadith Nr. 3426."
+    },
+    "menuju-masjid": {
+      "title": "Bittgebet auf dem Weg zur Moschee",
+      "translation": "O Allah, lege Licht in mein Herz, Licht in meine Zunge, Licht in mein Gehör, Licht in mein Sehen, Licht hinter mir, Licht vor mir, Licht über mir und Licht unter mir. O Allah, schenke mir Licht.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6316, und Muslim, Hadith Nr. 763."
+    },
+    "masuk-masjid-1": {
+      "title": "Bittgebet beim Betreten der Moschee (1)",
+      "translation": "Ich suche Zuflucht bei Allah, dem Gewaltigen, bei Seinem edlen Antlitz und Seiner ewigen Herrschaft, vor dem verfluchten Satan.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 466."
+    },
+    "masuk-masjid-2": {
+      "title": "Bittgebet beim Betreten der Moschee (2)",
+      "translation": "Im Namen Allahs, und Friede und Segen seien auf dem Gesandten Allahs. O Allah, öffne mir die Tore Deiner Barmherzigkeit.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 465, Ibnu Majah, Hadith Nr. 773, und Ibnu Sunny, Hadith Nr. 88."
+    },
+    "keluar-masjid": {
+      "title": "Bittgebet beim Verlassen der Moschee",
+      "translation": "Im Namen Allahs. Friede und Segen seien auf dem Gesandten Allahs. O Allah, ich bitte Dich um Deine Gunst. O Allah, bewahre mich vor dem verfluchten Satan.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 465, Ibnu Majah, Hadith Nr. 773, und Ibnu Sunny, Hadith Nr. 88."
+    },
+    "sesudah-azan-1": {
+      "title": "Bittgebet nach dem Hören des Adhan (1)",
+      "translation": "O Allah, Herr dieses vollkommenen Rufes und des Gebets, das verrichtet wird, gewähre Muhammad die Wasila und die Vorzugsstellung und erhebe ihn zu der lobenswerten Stellung, die Du ihm versprochen hast.",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 614."
+    },
+    "sesudah-azan-2": {
+      "title": "Bittgebet nach dem Hören des Adhan (2)",
+      "translation": "Ich bezeuge, dass es keinen Gott gibt außer Allah, dem Einen, ohne Teilhaber, und dass Muhammad Sein Diener und Gesandter ist. Ich bin zufrieden mit Allah als meinem Herrn, mit Muhammad als Gesandtem und mit dem Islam als meiner Religion.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 386."
+    },
+    "melepas-musafir": {
+      "title": "Bittgebet des Daheimgebliebenen für jemanden, der reist",
+      "translation": "Ich vertraue deine Religion, dein Anvertrautes und den Ausgang deiner Taten Allah an.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Tirmizi, Hadith Nr. 3443, und Hakim, Hadith Nr. 1617."
+    },
+    "pamit-musafir": {
+      "title": "Bittgebet des Reisenden an die Zurückbleibenden",
+      "translation": "Ich vertraue euch Allah an, dessen Anvertrautes niemals verloren geht.",
+      "reference": "Die Überlieferungskette dieses Hadiths ist jayyid; überliefert von Ahmad, Hadith Nr. 9219, und Ibnu Majah, Hadith Nr. 2825."
+    },
+    "naik-kendaraan-1": {
+      "title": "Bittgebet beim Besteigen eines Fahrzeugs (1)",
+      "translation": "damit ihr euch auf ihren Rücken zurechtsetzt und hierauf der Gunst eures Herrn gedenkt, wenn ihr euch darauf zurechtgesetzt habt, und sagt: \"Preis sei demjenigen, Der uns dies dienstbar gemacht hat! Wir wären hierzu ja nicht imstande gewesen (13) Und wir werden ganz gewiß zu unserem Herrn zurückkehren (14)",
+      "notes": "Danach spricht er dreimal „Alhamdulillah“ und dann dreimal „Allahu Akbar“.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 2602, und Tirmizi, Hadith Nr. 3446."
+    },
+    "naik-kendaraan-2": {
+      "title": "Bittgebet beim Besteigen eines Fahrzeugs (2)",
+      "translation": "Preis sei Dir. Ich habe mir selbst Unrecht getan. Vergib mir, denn niemand vergibt Sünden außer Dir.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 2602, und Tirmizi, Hadith Nr. 3446."
+    },
+    "doa-safar": {
+      "title": "Bittgebet für die Reise",
+      "translation": "(Preis sei Dem, der uns dies dienstbar gemacht hat, obwohl wir es nicht selbst bezwingen konnten, und zu unserem Herrn kehren wir gewiss zurück.) O Allah, wir bitten Dich auf dieser unserer Reise um Rechtschaffenheit und Gottesfurcht und um Taten, die Dir wohlgefallen. O Allah, erleichtere uns diese unsere Reise und verkürze uns ihre Entfernung. O Allah, Du bist der Gefährte auf der Reise und der Stellvertreter für die Familie. O Allah, ich suche Zuflucht bei Dir vor der Beschwerlichkeit der Reise, vor einem betrüblichen Anblick und vor einem Übel bei Besitz, Familie und Kindern, wenn man zurückkehrt.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 1342."
+    },
+    "pulang-safar": {
+      "title": "Bittgebet bei der Rückkehr von einer Reise",
+      "translation": "Wir kehren zurück, bereuen, dienen Allah und preisen unseren Herrn.",
+      "notes": "Und bei der Rückkehr soll man das obige Bittgebet sprechen, ergänzt um",
+      "reference": "Überliefert von Muslim, Hadith Nr. 1342."
+    },
+    "singgah": {
+      "title": "Bittgebet beim Halt an einem Ort",
+      "translation": "Ich suche Zuflucht bei den vollkommenen Worten Allahs vor dem Übel dessen, was Er erschaffen hat.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 2708."
+    },
+    "menjelang-subuh-safar": {
+      "title": "Bittgebet des Reisenden gegen Ende der Nacht vor dem Morgengrauen",
+      "translation": "Möge jemand unser Lob für Allah und Seine guten Prüfungen für uns hören. Unser Herr, begleite uns und gewähre uns Gunst, und ich suche bei Allah Zuflucht vor dem Feuer der Hölle.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 2718."
+    },
+    "kendaraan-tersandung": {
+      "title": "Bittgebet, wenn das Fahrzeug strauchelt",
+      "translation": "Im Namen Allahs.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ahmad, Hadith Nr. 20867, und Abu Daud, Hadith Nr. 2599."
+    },
+    "melihat-perkampungan": {
+      "title": "Bittgebet beim Anblick eines Dorfes",
+      "translation": "O Allah, Herr der sieben Himmel und dessen, was sie überschatten, Herr der sieben Erden und dessen, was sie tragen, Herr der Satane und dessen, was sie irreführen, Herr der Winde und dessen, was sie verwehen. Ich bitte Dich um das Gute dieses Dorfes, das Gute seiner Bewohner und das Gute dessen, was darin ist. Ich suche Zuflucht bei Dir vor dem Übel dieses Dorfes, dem Übel seiner Bewohner und dem Übel dessen, was darin ist.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Nasa'i, Hadith Nr. 8826."
+    },
+    "kembali-haji": {
+      "title": "Bittgebet bei der Rückkehr von der Pilgerfahrt (Hadsch) und anderen Reisen",
+      "translation": "Es gibt keinen Gott, der angebetet werden darf, außer Allah, dem Einen, ohne Teilhaber. Ihm gehört die Herrschaft, und Ihm gebührt das Lob, und Er hat Macht über alle Dinge. Wir kehren zurück, bereuen, dienen Allah, werfen uns nieder und preisen unseren Herrn. Allah hat Sein Versprechen erfüllt, Seinem Diener geholfen und die Verbündeten allein besiegt.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 1797, und Muslim, Hadith Nr. 1344."
+    },
+    "melihat-hilal": {
+      "title": "Bittgebet beim Anblick der Mondsichel",
+      "translation": "O Allah, lass diesen Mond mit Segen, Glauben, Sicherheit und dem Islam über uns aufgehen. Mein Herr und dein Herr ist Allah.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ahmad, Hadith Nr. 1397, und Tirmizi, Hadith Nr. 3451."
+    },
+    "melihat-awan": {
+      "title": "Bittgebet beim Anblick von Wolken",
+      "translation": "O Allah, wir suchen Zuflucht bei Dir vor dem Unheil, das diese Wolke bringt.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ibnu Majah, Hadith Nr. 3889."
+    },
+    "hujan-turun": {
+      "title": "Bittgebet, wenn der Regen fällt",
+      "translation": "O Allah, mach ihn zu einem nützlichen Regen.",
+      "count_note": "Er sprach es 2- oder 3-mal aus.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ibnu Majah, Hadith Nr. 3889."
+    },
+    "angin-kencang": {
+      "title": "Bittgebet, wenn der Wind heftig weht",
+      "translation": "O Allah, ich bitte Dich um sein Gutes, um das Gute, das in ihm ist, und um das Gute, mit dem er gesandt wurde. Und ich suche Zuflucht bei Dir vor seinem Übel, vor dem Übel, das in ihm ist, und vor dem Übel, mit dem er gesandt wurde.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 899."
+    },
+    "bersin": {
+      "title": "Ausspruch dessen, der niest",
+      "translation": "Lob sei Allah.",
+      "notes": "Wenn einer von euch niest, soll er „Alhamdulillah“ sagen, und sein Bruder soll „Yarhamukallah“ sagen. Wenn ihm „Yarhamukallah“ gesagt wird, soll er „Yahdikumullah wa Yushlihu Baalakum“ antworten.",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 6224."
+    },
+    "menjawab-bersin": {
+      "title": "Antwort auf den, der niest",
+      "translation": "Allah möge sich deiner erbarmen.",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 6224."
+    },
+    "balasan-bersin": {
+      "title": "Antwort dessen, der niest",
+      "translation": "Allah möge dich leiten und deine Angelegenheiten gut ordnen.",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 6224."
+    },
+    "melihat-musibah": {
+      "title": "Bittgebet beim Anblick eines Menschen, der von einem Unglück oder einer Krankheit getroffen ist",
+      "translation": "Lob sei Allah, der mich davor bewahrt hat, womit Er dich geprüft hat, und der mich vor vielen Seiner Geschöpfe deutlich bevorzugt hat.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Thabrani, Hadith Nr. 5320."
+    },
+    "menjenguk-1": {
+      "title": "Bittgebet für einen Kranken beim Besuch (1)",
+      "translation": "Ich bitte Allah, den Gewaltigen, den Herrn des gewaltigen Thrones, dass Er dich heilt.",
+      "notes": "Wer einen Kranken besucht, dessen Ende noch nicht gekommen ist, und bei ihm siebenmal diesen Satz spricht,",
+      "reference": "Authentisches Hadith (sahih), überliefert von Abu Daud, Hadith Nr. 3106, und Tirmizi, Hadith Nr. 2083."
+    },
+    "menjenguk-2": {
+      "title": "Bittgebet für einen Kranken beim Besuch (2)",
+      "translation": "O Allah, heile Deinen Diener, der Deinen Feinden zusetzt oder für Dich zum Gebet geht.",
+      "reference": "Hadith hasan, überliefert von Ahmad, Hadith Nr. 6600, und Abu Daud, Hadith Nr. 3107."
+    },
+    "menjenguk-3": {
+      "title": "Bittgebet für einen Kranken beim Besuch (3)",
+      "translation": "O Allah, Herr der Menschen, nimm das Leid hinweg und heile. Du bist der Heilende. Es gibt keine Heilung außer Deiner Heilung, eine Heilung, die keinen Schmerz zurücklässt.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 5675, und Muslim, Hadith Nr. 2191."
+    },
+    "menjenguk-4": {
+      "title": "Bittgebet für einen Kranken beim Besuch (4)",
+      "translation": "Es macht nichts, so Allah will, es ist eine Reinigung (von den Sünden).",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 3616."
+    },
+    "sakit-sendiri": {
+      "title": "Bittgebet für jemanden, der Schmerzen im Körper spürt",
+      "translation": "Ich suche Zuflucht bei der Macht und Stärke Allahs vor dem Übel, das ich finde, spüre und fürchte.",
+      "notes": "Lege deine Hand auf den schmerzenden Körperteil und sprich dreimal „Bismillah“.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 2202."
+    },
+    "kesulitan-1": {
+      "title": "Bittgebet in Schwierigkeiten (1)",
+      "translation": "Es gibt keinen Gott, der angebetet werden darf, außer Allah, dem Großen, dem Nachsichtigen. Es gibt keinen Gott, der angebetet werden darf, außer Allah, dem Herrn des gewaltigen Thrones. Es gibt keinen Gott, der angebetet werden darf, außer Allah, dem Herrn der Himmel und dem Herrn der Erde und dem Herrn des edlen Thrones.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6346, und Muslim, Hadith Nr. 2730."
+    },
+    "kesulitan-2": {
+      "title": "Bittgebet in Schwierigkeiten (2)",
+      "translation": "Es gibt keinen Gott außer Dir. Preis sei Dir, ich gehörte zu den Ungerechten.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Tirmizi, Hadith Nr. 3505."
+    },
+    "takut": {
+      "title": "Bittgebet bei Furcht vor etwas",
+      "translation": "Er ist Allah, mein Herr. Ich setze Ihm nichts zur Seite.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Nasa'i, Hadith Nr. 657."
+    },
+    "gundah": {
+      "title": "Bittgebet bei Kummer und Sorge",
+      "translation": "O Allah, ich bin Dein Diener, der Sohn Deines Dieners und der Sohn Deiner Dienerin. Meine Stirnlocke ist in Deiner Hand, Dein Urteil über mich wird vollzogen, Deine Entscheidung über mich ist gerecht. Ich bitte Dich bei allen Namen, die Dein sind, mit denen Du Dich selbst benannt hast, die Du in Deinem Buch herabgesandt hast, die Du einen Deiner Geschöpfe gelehrt hast oder die Du im verborgenen Wissen bei Dir behalten hast: Mach den Qur'an zum Frühling meines Herzens, zum Licht meiner Brust, zum Vertreiber meiner Trauer und zum Hinwegnehmer meiner Sorgen.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ahmad, Hadith Nr. 3712."
+    },
+    "hutang": {
+      "title": "Bittgebet für jemanden, der seine Schulden nicht begleichen kann",
+      "translation": "O Allah, genüge mir mit dem Erlaubten statt dem Verbotenen, und mach mich durch Deine Gunst reich, unabhängig von allen außer Dir.",
+      "reference": "Hadith hasan, überliefert von Ahmad, Hadith Nr. 1319, und Tirmizi, Hadith Nr. 3563."
+    },
+    "sedih": {
+      "title": "Bittgebet um Schutz vor Kummer und Traurigkeit",
+      "translation": "O Allah, ich suche Zuflucht bei Dir vor Kummer und Traurigkeit, vor Schwäche und Trägheit, vor Geiz und Feigheit, vor der Last der Schulden und vor der Gewalt der Männer.",
+      "reference": "Überliefert von Bukhari, Hadith Nr. 6369."
+    },
+    "musibah": {
+      "title": "Ausspruch dessen, den ein Unglück trifft",
+      "translation": "Wir gehören Allah, und zu Ihm kehren wir zurück. O Allah, belohne mich für mein Unglück und gib mir dafür einen besseren Ersatz.",
+      "reference": "Überliefert von Muslim, Hadith Nr. 918."
+    },
+    "marah": {
+      "title": "Ausspruch im Zorn",
+      "translation": "Ich suche bei Allah Zuflucht vor dem verfluchten Satan.",
+      "reference": "Muttafaq alaih, überliefert von Bukhari, Hadith Nr. 6115, und Muslim, Hadith Nr. 2610."
+    },
+    "kafaratul-majelis": {
+      "title": "Bittgebet beim Verlassen einer Versammlung",
+      "translation": "Preis sei Dir, o Allah, und Dir gebührt das Lob. Ich bezeuge, dass es keinen Gott gibt, der angebetet werden darf, außer Dir. Ich bitte Dich um Vergebung und wende mich reuig Dir zu.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Ahmad, Hadith Nr. 10420, und Tirmizi, Hadith Nr. 3433."
+    },
+    "berterima-kasih": {
+      "title": "Ausspruch gegenüber jemandem, der dir Gutes getan hat",
+      "translation": "Möge Allah dir deine Güte vergelten.",
+      "reference": "Hadith hasan, überliefert von Tirmizi, Hadith Nr. 2035."
+    },
+    "membalas-pinjaman": {
+      "title": "Bittgebet beim Zurückzahlen eines Darlehens",
+      "translation": "Möge Allah deine Familie und dein Vermögen segnen.",
+      "reference": "Hadith hasan, überliefert von Nasa'i, Hadith Nr. 4683, und Ibnu Majah, Hadith Nr. 2424."
+    },
+    "dipuji": {
+      "title": "Bittgebet für jemanden, der gelobt wird",
+      "translation": "O Allah, bestrafe mich nicht für ihr Lob und vergib mir, was sie nicht wissen.",
+      "reference": "Authentisches Hadith (sahih), überliefert von Bukhari im Adabul Mufrad, Hadith Nr. 782."
+    }
+  }
+}

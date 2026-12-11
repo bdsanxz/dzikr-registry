@@ -9,12 +9,13 @@ Dzikir and du'a collections as plain JSON, ready to use as **local assets**, in 
 | id | Title | Items | Source |
 |---|---|---|---|
 | `pagi-petang` | Dzikir Pagi dan Petang | 25 | [almanhaj.or.id](https://almanhaj.or.id/11518-dzikir-pagi-dan-petang.html), from *Do'a dan Wirid* by Yazid bin 'Abdul Qadir Jawas |
+| `doa-harian` | Doa Harian, in 12 situations | 63 | [almanhaj.or.id](https://almanhaj.or.id/84301-dzikir-dalam-keadaan-biasa.html), from *Mukhtashar al-Fiqh al-Islami* by Muhammad bin Ibrahim at-Tuwaijri, Indonesian by the islamhouse.com team |
 
 ## Languages
 
 | Code | Language | Translation | Qur'an passages from |
 |---|---|---|---|
-| `ind` | Indonesian | Source text (Yazid bin 'Abdul Qadir Jawas) | the source |
+| `ind` | Indonesian | Source text of each collection | the source |
 | `eng` | English | Machine, not yet reviewed | `eng-ummmuhammad` (Saheeh International) |
 | `msa` | Malay | Machine, not yet reviewed | `msa-abdullahmuhamma` (Basmeih) |
 | `urd` | Urdu | Machine, not yet reviewed | `urd-muhammadjunagar` (Junagarhi) |
@@ -28,7 +29,7 @@ Dzikir and du'a collections as plain JSON, ready to use as **local assets**, in 
 | `hin` | Hindi | Machine, not yet reviewed | `hin-suhelfarooqkhan` (Suhel Farooq Khan) |
 | `fas` | Persian | Machine, not yet reviewed | `fas-hussainansarian` (Ansarian) |
 
-Translations other than Indonesian were made by machine (Claude Haiku) from the Arabic, with the Indonesian as a guide, and have **not been reviewed** by a scholar or native speaker. `method` and `reviewed` in `languages.json` say so per language. Qur'an passages (Ayat Kursi, Al-Ikhlas, Al-Falaq, An-Nas) are not machine translated: they come from the published translation in quran-registry named above. Please have a translation checked before relying on it, and send corrections.
+Translations other than Indonesian were made by machine (Claude Haiku) from the Arabic, with the Indonesian as a guide, and have **not been reviewed** by a scholar or native speaker. `method` and `reviewed` in `languages.json` say so per language. Qur'an passages (Ayat Kursi, Al-Ikhlas, Al-Falaq, An-Nas, and Az-Zukhruf 43:13-14 in `doa-harian`) are not machine translated: they come from the published translation in quran-registry named above. Please have a translation checked before relying on it, and send corrections.
 
 ## Download
 
@@ -44,7 +45,7 @@ Each [release](https://github.com/bdsanxz/dzikr-registry/releases/latest) has:
 Get the base plus the languages you want, and unzip them all into the same folder:
 
 ```bash
-TAG=v0.2.0
+TAG=v0.3.0
 BASE=https://github.com/bdsanxz/dzikr-registry/releases/download/$TAG
 mkdir -p assets/dzikr && cd assets/dzikr
 for a in base indonesian english; do curl -sSLO "$BASE/dzikr-$a.zip" && unzip -oq "dzikr-$a.zip" && rm "dzikr-$a.zip"; done
@@ -57,7 +58,9 @@ assets/dzikr/
   collections.json
   languages.json
   collections/pagi-petang.json
+  collections/doa-harian.json
   translations/ind/pagi-petang.json
+  translations/ind/doa-harian.json
   translations/eng/pagi-petang.json
 ```
 
@@ -91,6 +94,8 @@ Language asset names are the language in lowercase with spaces and symbols repla
 | `group` | Links a morning form with its evening form (e.g. أَصْبَحْنَا / أَمْسَيْنَا). Show the one that fits the time |
 | `quran` | For Qur'an passages: chapter and verse range, matching [quran-registry](https://github.com/bdsanxz/quran-registry) |
 | `basmalah` | `true` when the passage is a surah read with the basmalah before it (not included in `arabic`) |
+| `category` | In collections that list `categories` (e.g. `doa-harian`): the situation the item belongs to. `categories` in the collection gives their order, the translation file their names |
+| `source` | In `doa-harian`: the article the item was taken from |
 
 **`translations/<code>/<id>.json`**: one language, with items keyed by item `id`:
 
@@ -101,6 +106,7 @@ Language asset names are the language in lowercase with spaces and symbols repla
   "title": "Morning and Evening Remembrance",
   "times": { "morning": "...", "evening": "...", "daily": "..." },
   "introduction": "...",
+  "categories": { "tidur": "Sleeping and waking" },
   "items": {
     "ayat-kursi": {
       "title": "Ayat al-Kursi",
@@ -146,6 +152,7 @@ data/collections/*.json           Arabic text, time and count of every item
 data/translations/<code>/*.json   one language
 registry.json                     asset list of the latest release
 scripts/check-translation.mjs     check one language file against the Indonesian source
+scripts/extract-doa-harian.mjs    cut doa-harian from the saved articles in references/doa-harian/
 scripts/fill-quran.mjs            fill Qur'an passages from quran-registry editions
 scripts/validate.mjs              check everything, refresh collections.json
 scripts/build-release.mjs         build dist/*.zip + registry.json (runs validate first)
@@ -154,7 +161,7 @@ scripts/build-release.mjs         build dist/*.zip + registry.json (runs validat
 To add a language: add it to `data/languages.json`, write `data/translations/<code>/<collection>.json` with the same item ids and fields as the Indonesian file (put `"__QURAN__"` as the translation of Qur'an passages), then:
 
 ```bash
-node scripts/check-translation.mjs <code>
+node scripts/check-translation.mjs <code> <collection>
 node scripts/fill-quran.mjs --quran-dir ../quran-registry/data
 node scripts/validate.mjs --write
 ```
@@ -162,8 +169,8 @@ node scripts/validate.mjs --write
 To release:
 
 ```bash
-node scripts/build-release.mjs v0.2.0
-gh release create v0.2.0 dist/*
+node scripts/build-release.mjs v0.3.0
+gh release create v0.3.0 dist/*
 ```
 
 ## License

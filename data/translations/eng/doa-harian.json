@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "eng",
+  "title": "Daily Supplications",
+  "times": {
+    "daily": "Every day, at any time"
+  },
+  "introduction": "The following are remembrances recited in particular circumstances: in ordinary situations, in times of difficulty, or when something sudden happens.",
+  "categories": {
+    "tidur": "Sleeping and waking up",
+    "makan": "Eating",
+    "pakaian": "Dressing",
+    "kamar-kecil": "Entering and leaving the toilet",
+    "rumah": "Leaving the house",
+    "masjid": "The mosque and the adhan",
+    "bepergian": "Travel",
+    "alam": "The crescent moon, clouds, rain and wind",
+    "bersin": "Sneezing",
+    "sakit": "Illness and the calamities of others",
+    "kesulitan": "Hardship and calamity",
+    "majelis": "Gatherings and social conduct"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "Dusting off the bed, then supplicating",
+      "translation": "In Your name, my Lord, I lay down my side, and in Your name I rise. If You take my soul, then have mercy on it; and if You release it, then protect it in the way You protect Your righteous servants.",
+      "notes": "When one of you goes to his bed, let him dust it off with the edge of his garment, for he does not know what may have fallen onto it after he left.",
+      "reference": "Agreed upon (Muttafaq 'alayh): narrated by Bukhari, hadith no. 6320, and Muslim, hadith no. 2714."
+    },
+    "tidur-sisi-kanan": {
+      "title": "Lying down on the right side",
+      "translation": "O Allah, I submit myself to You, I turn my face to You, I entrust my affair to You, and I lean my back on You, out of hope and fear of You. There is no refuge and no escape from You except to You. I believe in Your Book which You have sent down, and in Your Prophet whom You have sent.",
+      "notes": "When you wish to go to your bed, perform wudu as you do for prayer, then lie down on your right side.",
+      "reference": "Agreed upon: narrated by Bukhari, hadith no. 6311, and Muslim, hadith no. 2710."
+    },
+    "tidur-1": {
+      "title": "Supplication before sleeping (1)",
+      "translation": "All praise is due to Allah, who has fed us and given us drink, sufficed us and sheltered us, for how many there are who have no one to suffice them or shelter them.",
+      "reference": "Narrated by Muslim, hadith no. 2715."
+    },
+    "tidur-2": {
+      "title": "Supplication before sleeping (2)",
+      "translation": "O Allah, You created my soul and You will take it back. Its death and its life belong to You. If You give it life, then preserve it; if You cause it to die, then forgive it. O Allah, I ask You for well-being.",
+      "reference": "Narrated by Muslim, hadith no. 2712."
+    },
+    "tidur-3": {
+      "title": "Supplication before sleeping (3)",
+      "translation": "O Allah, Lord of the seven heavens, Lord of the Mighty Throne, our Lord and the Lord of all things, Cleaver of the grain and the date-stone, Sender down of the Torah, the Gospel and the Furqan (the Qur'an). I seek refuge in You from the evil of everything You hold by its forelock. O Allah, You are the First, there is nothing before You; You are the Last, there is nothing after You; You are the Manifest, there is nothing above You; You are the Hidden, there is nothing beneath You. Settle our debt for us and enrich us from poverty.",
+      "reference": "Narrated by Muslim, hadith no. 2713."
+    },
+    "tidur-4": {
+      "title": "Supplication before sleeping (4)",
+      "translation": "O Allah, Originator of the heavens and the earth, Knower of the unseen and the seen, Lord and Sovereign of all things, I bear witness that there is no god worthy of worship except You. I seek refuge in You from the evil of my own soul, from the evil of Satan and his snare of shirk (associating partners with Allah).",
+      "reference": "Sahih hadith, narrated by Thayalisy, hadith no. 9, and Tirmizi, hadith no. 3392."
+    },
+    "tidur-5": {
+      "title": "Supplication before sleeping (5)",
+      "translation": "O Allah, protect me from Your punishment on the Day You resurrect Your servants.",
+      "notes": "Placing the right hand under the cheek.",
+      "reference": "Sahih hadith, narrated by Ahmad, hadith no. 18659."
+    },
+    "tidur-6": {
+      "title": "Supplication before sleeping (6)",
+      "translation": "In the name of Allah I lay my side down. O Allah, forgive my sin, drive away the devil who is with me, release my burden, and make me among those in the highest place.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 5054."
+    },
+    "tidur-7": {
+      "title": "Supplication before sleeping (7)",
+      "translation": "O Allah, in Your name I live and I die.",
+      "reference": "Agreed upon: narrated by Bukhari, hadith no. 6314, and Muslim, hadith no. 2711."
+    },
+    "bangun-tidur-1": {
+      "title": "Supplication upon waking (1)",
+      "translation": "All praise is due to Allah, who gave us life after causing us to die, and to Him is the resurrection.",
+      "reference": "Agreed upon: narrated by Bukhari, hadith no. 6314, and Muslim, hadith no. 2711."
+    },
+    "bangun-tidur-2": {
+      "title": "Supplication upon waking (2)",
+      "translation": "All praise is due to Allah, who has granted me health in my body, returned my soul to me, and permitted me to remember Him.",
+      "reference": "Hasan hadith, narrated by Tirmizi, hadith no. 3401."
+    },
+    "terbangun-malam": {
+      "title": "Supplication upon waking in the middle of the night",
+      "translation": "There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He is capable of all things. All praise is due to Allah, glory be to Allah, Allah is the Greatest, and there is no power and no strength except with Allah, the Most High, the Most Great. My Lord, forgive me.",
+      "reference": "Narrated by Bukhari, hadith no. 1154."
+    },
+    "lupa-bismillah": {
+      "title": "Forgetting to say Bismillah",
+      "translation": "In the name of Allah at its beginning and its end.",
+      "reference": "Sahih hadith, narrated by Ibnu Hibban, hadith no. 5213, and Ibnu Sunni, hadith no. 461."
+    },
+    "selesai-makan": {
+      "title": "Supplication after eating",
+      "translation": "All praise is due to Allah, who fed me this and provided it for me without any power or strength on my part.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 4023, and Tirmizi, hadith no. 3458."
+    },
+    "berpakaian": {
+      "title": "Supplication when dressing",
+      "translation": "All praise is due to Allah, who has clothed me with this and provided it for me as sustenance from Him, without any power or strength on my part.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 4023, and Tirmizi, hadith no. 3458."
+    },
+    "pakaian-baru": {
+      "title": "Supplication when wearing new clothes",
+      "translation": "O Allah, praise is Yours. You have clothed me with it. I ask You for its goodness and the goodness for which it was made, and I seek refuge in You from its evil and the evil for which it was made.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 4020, and Tirmizi, hadith no. 1767."
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "Words for someone who has put on new clothes",
+      "translation": "Wear it until it wears out, and may Allah the Most High give you a replacement.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 4020, and Tirmizi, hadith no. 1767."
+    },
+    "masuk-wc": {
+      "title": "Supplication upon entering the toilet",
+      "translation": "In the name of Allah. O Allah, I seek refuge in You from the male and female devils.",
+      "reference": "Agreed upon, narrated by Bukhari, hadith no. 142, and Muslim, hadith no. 375."
+    },
+    "keluar-wc": {
+      "title": "Supplication upon leaving the toilet",
+      "translation": "Your forgiveness, O Allah.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 30, and Tirmizi, hadith no. 7."
+    },
+    "keluar-rumah-1": {
+      "title": "Supplication when leaving the house (1)",
+      "translation": "In the name of Allah, I place my trust in Allah. O Allah, we seek refuge in You from slipping or going astray, from wronging or being wronged, from acting ignorantly or being treated ignorantly.",
+      "reference": "Sahih hadith, narrated by Tirmizi, hadith no. 3427, and Nasa’I, hadith no. 5486."
+    },
+    "keluar-rumah-2": {
+      "title": "Supplication when leaving the house (2)",
+      "translation": "In the name of Allah, I place my trust in Allah, and there is no might and no power except with Allah.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 5095, and Tirmizi, hadith no. 3426."
+    },
+    "menuju-masjid": {
+      "title": "Supplication while walking to the mosque",
+      "translation": "O Allah, place light in my heart, light on my tongue, light in my hearing, light in my sight, light behind me, light before me, light above me, and light below me. O Allah, grant me light.",
+      "reference": "Agreed upon, narrated by Bukhari, hadith no. 6316, and Muslim, hadith no. 763."
+    },
+    "masuk-masjid-1": {
+      "title": "Supplication upon entering the mosque (1)",
+      "translation": "I seek refuge in Allah the Mighty, in His noble Face and His eternal authority, from the accursed Satan.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 466."
+    },
+    "masuk-masjid-2": {
+      "title": "Supplication upon entering the mosque (2)",
+      "translation": "In the name of Allah, and may blessings and peace be upon the Messenger of Allah. O Allah, open the gates of Your mercy for me.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 465, Ibnu Majah, hadith no. 773, and Ibnu Sunny, hadith no. 88."
+    },
+    "keluar-masjid": {
+      "title": "Supplication upon leaving the mosque",
+      "translation": "In the name of Allah, and may blessings and peace be upon the Messenger of Allah. O Allah, I ask You from Your bounty. O Allah, protect me from the accursed Satan.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 465, Ibnu Majah, hadith no. 773, and Ibnu Sunny, hadith no. 88."
+    },
+    "sesudah-azan-1": {
+      "title": "Supplication after hearing the adhan (1)",
+      "translation": "O Allah, Lord of this perfect call and of the prayer to be established, grant Muhammad the wasilah and the excellence, and raise him to the praiseworthy station that You have promised him.",
+      "reference": "Narrated by Bukhari, hadith no. 614."
+    },
+    "sesudah-azan-2": {
+      "title": "Supplication after hearing the adhan (2)",
+      "translation": "I bear witness that there is no god worthy of worship except Allah, the One, without partner, and that Muhammad is His servant and Messenger. I am pleased with Allah as my Lord, with Muhammad as Messenger, and with Islam as my religion.",
+      "reference": "Narrated by Muslim, hadith no. 386."
+    },
+    "melepas-musafir": {
+      "title": "Supplication of a resident for one who is departing on a journey",
+      "translation": "I entrust your religion, your trust, and the final outcome of your deeds to Allah.",
+      "reference": "Sahih hadith, narrated by Tirmizi, hadith no. 3443, and Hakim, hadith no. 1617."
+    },
+    "pamit-musafir": {
+      "title": "Supplication of the traveler to those left behind",
+      "translation": "I entrust you to Allah, whose trust is never lost.",
+      "reference": "Its chain is jayyid. Narrated by Ahmad, hadith no. 9219, and Ibnu Majah, hadith no. 2825."
+    },
+    "naik-kendaraan-1": {
+      "title": "Supplication when mounting a vehicle (1)",
+      "translation": "That you may settle yourselves upon their backs and then remember the favor of your Lord when you have settled upon them and say. \"Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it (13) And indeed we, to our Lord, will [surely] return (14)",
+      "notes": "Then he says: Alhamdulillah three times, then he says: Allahu Akbar three times.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 2602, and Tirmizi, hadith no. 3446."
+    },
+    "naik-kendaraan-2": {
+      "title": "Supplication when mounting a vehicle (2)",
+      "translation": "Glory be to You. Indeed I have wronged myself, so forgive me, for none forgives sins except You.",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 2602, and Tirmizi, hadith no. 3446."
+    },
+    "doa-safar": {
+      "title": "Travel supplication",
+      "translation": "(Glory be to the One who has subjected this to us, though we could not have done so by ourselves, and indeed to our Lord we will return.) O Allah, we ask You on this journey for righteousness and piety, and for deeds that please You. O Allah, make this journey easy for us and shorten its distance for us. O Allah, You are the Companion on the journey and the Guardian over the family left behind. O Allah, I seek refuge in You from the hardship of travel, from a sorrowful sight, and from evil in property, family and children upon returning.",
+      "reference": "Narrated by Muslim, hadith no. 1342."
+    },
+    "pulang-safar": {
+      "title": "Supplication upon returning from travel",
+      "translation": "We return, repentant, worshipping, and praising our Lord.",
+      "notes": "And when returning, one should say the supplication above, with the following added:",
+      "reference": "Narrated by Muslim, hadith no. 1342."
+    },
+    "singgah": {
+      "title": "Supplication upon stopping at a place",
+      "translation": "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+      "reference": "Narrated by Muslim, hadith no. 2708."
+    },
+    "menjelang-subuh-safar": {
+      "title": "Supplication of a traveler near dawn",
+      "translation": "May a listener hear our praise of Allah for His favor and His good trial upon us. Our Lord, accompany us and bestow Your favor upon us, seeking refuge in Allah from the Fire.",
+      "reference": "Narrated by Muslim, hadith no. 2718."
+    },
+    "kendaraan-tersandung": {
+      "title": "Supplication when one's mount stumbles",
+      "translation": "In the name of Allah.",
+      "reference": "Sahih hadith, narrated by Ahmad, hadith no. 20867, and Abu Daud, hadith no. 2599."
+    },
+    "melihat-perkampungan": {
+      "title": "Supplication upon seeing a village",
+      "translation": "O Allah, Lord of the seven heavens and what they overshadow, Lord of the seven earths and what they carry, Lord of the devils and what they lead astray, Lord of the winds and what they scatter. I ask You for the good of this village, the good of its people, and the good within it. I seek refuge in You from its evil, the evil of its people, and the evil within it.",
+      "reference": "Sahih hadith, narrated by Nasa’i, hadith no. 8826."
+    },
+    "kembali-haji": {
+      "title": "Supplication upon returning from Hajj or other journeys",
+      "translation": "There is no god worthy of worship except Allah, alone, without partner. His is the dominion and His is the praise, and He is capable of all things. We return, repentant, worshipping, prostrating, and praising our Lord. Allah has fulfilled His promise, supported His servant, and defeated the confederates alone.",
+      "reference": "Agreed upon: narrated by Bukhari, hadith no. 1797, and Muslim, hadith no. 1344."
+    },
+    "melihat-hilal": {
+      "title": "Supplication upon seeing the crescent moon",
+      "translation": "O Allah, bring this crescent over us with security, faith, safety and Islam. My Lord and your Lord is Allah.",
+      "reference": "Sahih hadith, narrated by Ahmad, hadith no. 1397, and Tirmizi, hadith no. 3451."
+    },
+    "melihat-awan": {
+      "title": "Supplication upon seeing a cloud",
+      "translation": "O Allah, we seek refuge in You from the harm that this cloud brings.",
+      "reference": "Sahih hadith, narrated by Ibnu Majah, hadith no. 3889."
+    },
+    "hujan-turun": {
+      "title": "Supplication when rain falls",
+      "translation": "O Allah, make it a beneficial rain.",
+      "count_note": "He said it 2 or 3 times.",
+      "reference": "Sahih hadith, narrated by Ibnu Majah, hadith no. 3889."
+    },
+    "angin-kencang": {
+      "title": "Supplication when the wind blows strongly",
+      "translation": "O Allah, I ask You for its good, the good it carries, and the good for which it is sent. I seek refuge in You from its evil, the evil it carries, and the evil for which it is sent.",
+      "reference": "Narrated by Muslim, hadith no. 899."
+    },
+    "bersin": {
+      "title": "What the one who sneezes says",
+      "translation": "All praise is due to Allah.",
+      "notes": "When one of you sneezes, let him say “Alhamdulillah”, and his companion should say “Yarhamukallah”. When someone who has sneezed is told “Yarhamukallah”, he should respond, “Yahdikumullah wa Yushlihu Baalakum”.",
+      "reference": "Narrated by Bukhari, hadith no. 6224."
+    },
+    "menjawab-bersin": {
+      "title": "Response to one who sneezes",
+      "translation": "May Allah have mercy on you.",
+      "reference": "Narrated by Bukhari, hadith no. 6224."
+    },
+    "balasan-bersin": {
+      "title": "Reply of the one who sneezed",
+      "translation": "May Allah guide you and set your affairs right.",
+      "reference": "Narrated by Bukhari, hadith no. 6224."
+    },
+    "melihat-musibah": {
+      "title": "Supplication when seeing someone afflicted by calamity or illness",
+      "translation": "All praise is due to Allah, who has saved me from what He has afflicted you with, and has favored me above many of His creation.",
+      "reference": "Sahih hadith, narrated by Thabrani, hadith no. 5320."
+    },
+    "menjenguk-1": {
+      "title": "Supplication for a sick person when visiting (1)",
+      "translation": "I ask Allah, the Mighty, Lord of the Mighty Throne, to heal you.",
+      "notes": "Whoever visits a sick person whose appointed time has not yet come, and says this beside him seven times,",
+      "reference": "Sahih hadith, narrated by Abu Daud, hadith no. 3106, and Tirmizi, hadith no. 2083."
+    },
+    "menjenguk-2": {
+      "title": "Supplication for a sick person when visiting (2)",
+      "translation": "O Allah, heal Your servant who fights Your enemies or walks to prayer for Your sake.",
+      "reference": "Hasan hadith, narrated by Ahmad, hadith no. 6600, and Abu Daud, hadith no. 3107."
+    },
+    "menjenguk-3": {
+      "title": "Supplication for a sick person when visiting (3)",
+      "translation": "O Allah, Lord of mankind, remove the affliction and heal, for You are the Healer; there is no cure but Your cure, a cure that leaves no illness behind.",
+      "reference": "Agreed upon: narrated by Bukhari, hadith no. 5675, and Muslim, hadith no. 2191."
+    },
+    "menjenguk-4": {
+      "title": "Supplication for a sick person when visiting (4)",
+      "translation": "No harm; it is a purification (from sins), God willing.",
+      "reference": "Narrated by Bukhari, hadith no. 3616."
+    },
+    "sakit-sendiri": {
+      "title": "Supplication for one who feels pain in his body",
+      "translation": "I seek refuge in the might of Allah and His power from the evil I find and that I fear.",
+      "notes": "Place your hand on the part of your body that hurts, then say “Bismillah” three times.",
+      "reference": "Narrated by Muslim, hadith no. 2202."
+    },
+    "kesulitan-1": {
+      "title": "Supplication in difficulty (1)",
+      "translation": "There is no god worthy of worship except Allah, the Mighty, the Forbearing. There is no god worthy of worship except Allah, Lord of the Mighty Throne. There is no god worthy of worship except Allah, Lord of the heavens and Lord of the earth, and Lord of the Noble Throne.",
+      "reference": "Agreed upon: narrated by Bukhari, hadith no. 6346, and Muslim, hadith no. 2730."
+    },
+    "kesulitan-2": {
+      "title": "Supplication in difficulty (2)",
+      "translation": "There is no god but You; glory be to You. Indeed, I have been among the wrongdoers.",
+      "reference": "Sahih hadith, narrated by Tirmizi, hadith no. 3505."
+    },
+    "takut": {
+      "title": "Supplication when fearing something",
+      "translation": "He is Allah, my Lord; I do not associate anything with Him.",
+      "reference": "Sahih hadith, narrated by Nasa’i, hadith no. 657."
+    },
+    "gundah": {
+      "title": "Supplication in anxiety and distress",
+      "translation": "O Allah, I am Your servant, the son of Your servant and the son of Your maidservant. My forelock is in Your hand; Your judgment over me prevails, and Your decree concerning me is just. I ask You by every name that is Yours, which You named Yourself with, revealed in Your Book, taught to any of Your creation, or kept hidden in the knowledge of the unseen with You, to make the Qur'an the spring of my heart, the light of my chest, the removal of my sorrow, and the dispeller of my distress.",
+      "reference": "Sahih hadith, narrated by Ahmad, hadith no. 3712."
+    },
+    "hutang": {
+      "title": "Supplication for one unable to repay a debt",
+      "translation": "O Allah, suffice me with what is lawful so that I need not what is unlawful, and enrich me with Your bounty so that I need no one besides You.",
+      "reference": "Hasan hadith, narrated by Ahmad, hadith no. 1319, and Tirmizi, hadith no. 3563."
+    },
+    "sedih": {
+      "title": "Supplication seeking refuge from distress and sorrow",
+      "translation": "O Allah, I seek refuge in You from anxiety and sorrow, from weakness and laziness, from miserliness and cowardice, from the burden of debt and from being overpowered by men.",
+      "reference": "Narrated by Bukhari, hadith no. 6369."
+    },
+    "musibah": {
+      "title": "What one says when afflicted by a calamity",
+      "translation": "Indeed we belong to Allah and to Him we shall return. O Allah, reward me for this calamity and give me something better in exchange for it.",
+      "reference": "Narrated by Muslim, hadith no. 918."
+    },
+    "marah": {
+      "title": "What one says when angry",
+      "translation": "I seek refuge in Allah from the accursed Satan.",
+      "reference": "Agreed upon, narrated by Bukhari, hadith no. 6115, and Muslim, hadith no. 2610."
+    },
+    "kafaratul-majelis": {
+      "title": "Supplication upon leaving a gathering",
+      "translation": "Glory be to You, O Allah, and praise be to You. I bear witness that there is no god worthy of worship except You. I seek Your forgiveness and turn to You in repentance.",
+      "reference": "Sahih hadith, narrated by Ahmad, hadith no. 10420, and Tirmizi, hadith no. 3433."
+    },
+    "berterima-kasih": {
+      "title": "What one says to someone who has done good to you",
+      "translation": "May Allah reward you for your kindness.",
+      "reference": "Hasan hadith, narrated by Tirmizi, hadith no. 2035."
+    },
+    "membalas-pinjaman": {
+      "title": "Supplication when repaying a loan",
+      "translation": "May Allah bless your family and your wealth.",
+      "reference": "Hasan hadith, narrated by Nasa’i, hadith no. 4683, and Ibnu Majah, hadith no. 2424."
+    },
+    "dipuji": {
+      "title": "Supplication for one who is praised",
+      "translation": "O Allah, do not punish me for what they say, and forgive me for what they do not know.",
+      "reference": "Sahih hadith, narrated by Bukhari in Al-Adab Al-Mufrad, hadith no. 782."
+    }
+  }
+}

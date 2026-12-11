@@ -1,0 +1,349 @@
+{
+  "collection": "doa-harian",
+  "language": "tur",
+  "title": "Günlük Dualar",
+  "times": {
+    "daily": "Her gün, istediğiniz zaman"
+  },
+  "introduction": "Aşağıda belirli durumlarda okunan bazı zikirler yer almaktadır: olağan hallerde, zor zamanlarda veya ani bir durum karşısında.",
+  "categories": {
+    "tidur": "Uyku ve uyanma",
+    "makan": "Yemek",
+    "pakaian": "Giyinme",
+    "kamar-kecil": "Tuvalete girip çıkma",
+    "rumah": "Evden çıkma",
+    "masjid": "Mescid ve ezan",
+    "bepergian": "Yolculuk",
+    "alam": "Hilal, bulut, yağmur ve rüzgâr",
+    "bersin": "Hapşırma",
+    "sakit": "Hastalık ve başkasının musibeti",
+    "kesulitan": "Zorluklar ve musibetler",
+    "majelis": "Meclis ve birliktelik"
+  },
+  "items": {
+    "tidur-mengibas": {
+      "title": "Yatağı silkeleyip dua etmek",
+      "translation": "Rabbim, Senin adınla yanımı yatağa koydum ve Senin adınla onu kaldıracağım. Canımı alıkoyarsan (öldürürsen) ona merhamet eyle; onu geri gönderirsen (yani bedenime geri koyarsan) salih kullarını koruduğun gibi onu koru.",
+      "notes": "Biriniz yatağına gittiğinde, yatağını etek ucuyla silkelesin; çünkü kendisi ayrıldıktan sonra yatağı neyin kirlettiğini bilemez.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 6320 ve Muslim hadis no: 2714 ile rivayet edilmiştir."
+    },
+    "tidur-sisi-kanan": {
+      "title": "Sağ yan üzere yatmak",
+      "translation": "Allah'ım, nefsimi Sana teslim ettim, yüzümü Sana çevirdim, işimi Sana havale ettim ve sırtımı Sana dayadım; Sana olan ümit ve korkuyla. Senden başka sığınacak ve barınacak yer yoktur. İndirdiğin kitaba ve gönderdiğin Peygambere iman ettim.",
+      "notes": "Yatağına gitmek istediğinde namaz abdesti gibi abdest al, sonra bedeninin sağ tarafı üzere yat.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 6311 ve Muslim hadis no: 2710 ile rivayet edilmiştir."
+    },
+    "tidur-1": {
+      "title": "Uyumak isteyince dua (1)",
+      "translation": "Bizi yediren, içiren, bize yeten ve bize barınak veren Allah'a hamd olsun. Nice kimseler vardır ki, onları yeterli kılan ve barındıran kimse yoktur.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 2715."
+    },
+    "tidur-2": {
+      "title": "Uyumak isteyince dua (2)",
+      "translation": "Allah'ım, sen nefsimi yarattın ve onu sen öldüreceksin. Onun ölümü ve hayatı yalnız Sana aittir. Onu hayatta tutarsan koru; öldürürsen bağışla. Allah'ım, Senden afiyet dilerim.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 2712."
+    },
+    "tidur-3": {
+      "title": "Uyumak isteyince dua (3)",
+      "translation": "Allah'ım, yedi kat göğün Rabbi, büyük Arş'ın Rabbi, Rabbimiz ve her şeyin Rabbi; tohumu ve çekirdeği yarıp çıkaran, Tevrat'ı, İncil'i ve Furkan'ı (Kur'an'ı) indiren Allah'ım! Perçeminden tuttuğun her şeyin şerrinden Sana sığınırım. Allah'ım, Sen ilksin; senden önce hiçbir şey yoktur. Sen sonsun; senden sonra hiçbir şey yoktur. Sen zahirsin; senin üstünde hiçbir şey yoktur. Sen bâtınsın; senin altında hiçbir şey yoktur. Borcumuzu öde ve bizi fakirlikten kurtarıp zenginleştir.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 2713."
+    },
+    "tidur-4": {
+      "title": "Uyumak isteyince dua (4)",
+      "translation": "Allah'ım, göklerin ve yerin yaratıcısı, gaybı ve şahidi bilen, her şeyin Rabbi ve sahibi! Senden başka hak ilah olmadığına şahitlik ederim. Nefsimin şerrinden, şeytanın şerrinden ve onun şirk tuzaklarından Sana sığınırım.",
+      "reference": "Sahih hadis; Thayalisy hadis no: 9 ve Tirmizi hadis no: 3392 tarafından rivayet edilmiştir."
+    },
+    "tidur-5": {
+      "title": "Uyumak isteyince dua (5)",
+      "translation": "Allah'ım, kullarını diriltecek günde azabından beni koru.",
+      "notes": "Sağ elini yanağının altına koyar.",
+      "reference": "Sahih hadis; Ahmad hadis no: 18659 tarafından rivayet edilmiştir."
+    },
+    "tidur-6": {
+      "title": "Uyumak isteyince dua (6)",
+      "translation": "Allah'ın adıyla yan tarafımı yere koydum. Allah'ım, günahımı bağışla, yanımdaki şeytanı kovala, yükümü hafiflet ve beni en yüksek makamda kıl.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 5054 tarafından rivayet edilmiştir."
+    },
+    "tidur-7": {
+      "title": "Uyumak isteyince dua (7)",
+      "translation": "Allah'ım, Senin adınla yaşarım ve ölürüm.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 6314 ve Muslim hadis no: 2711 ile rivayet edilmiştir."
+    },
+    "bangun-tidur-1": {
+      "title": "Uykudan uyanınca dua (1)",
+      "translation": "Bizi öldürdükten sonra yeniden dirilten Allah'a hamd olsun; dönüş ancak O'nadır.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 6314 ve Muslim hadis no: 2711 ile rivayet edilmiştir."
+    },
+    "bangun-tidur-2": {
+      "title": "Uykudan uyanınca dua (2)",
+      "translation": "Bedenime sağlık veren, ruhumu bana geri döndüren ve beni Kendisini zikretmeye izin veren Allah'a hamd olsun.",
+      "reference": "Hasen hadis; Tirmizi hadis no: 3401 tarafından rivayet edilmiştir."
+    },
+    "terbangun-malam": {
+      "title": "Gece uyanınca okunan dua",
+      "translation": "Allah'tan başka ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir. Hamd Allah'a mahsustur, Allah'ı tesbih ederim, Allah en büyüktür; yüce ve ulu Allah'ın yardımı olmadan hiçbir güç ve kuvvet yoktur. Rabbim, beni bağışla.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no: 1154."
+    },
+    "lupa-bismillah": {
+      "title": "Besmele çekmeyi unutunca",
+      "translation": "Allah'ın adıyla, başta ve sonda.",
+      "reference": "Sahih hadis; Ibnu Hibban hadis no 5213 ve Ibnu Sunni hadis no: 461 tarafından rivayet edilmiştir."
+    },
+    "selesai-makan": {
+      "title": "Yemekten sonra dua",
+      "translation": "Bu yemeği bana yediren ve benim gücüm ve kuvvetim olmaksızın bana rızık veren Allah'a hamd olsun.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 4023 ve Tirmizi hadis no 3458 tarafından rivayet edilmiştir."
+    },
+    "berpakaian": {
+      "title": "Giyinirken dua",
+      "translation": "Bu elbiseyi bana giydiren ve benim gücüm ve kuvvetim olmaksızın onu bana rızık olarak veren Allah'a hamd olsun.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 4023 ve Tirmizi hadis no 3458 tarafından rivayet edilmiştir."
+    },
+    "pakaian-baru": {
+      "title": "Yeni elbise giyerken dua",
+      "translation": "Allah'ım, hamd Sanadır; bana bu elbiseyi giydiren Sensin. Senden onun hayrını ve onun için yapıldığı hayrı dilerim; onun şerrinden ve onun için yapıldığı şerrinden Sana sığınırım.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 4020 ve Tirmizi hadis no: 1767 tarafından rivayet edilmiştir."
+    },
+    "pakaian-baru-orang-lain": {
+      "title": "Yeni elbise giyen kişiye dua",
+      "translation": "Eskiyinceye kadar giy; Allah Teâlâ sana onun yerine (daha iyisini) versin.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 4020 ve Tirmizi hadis no: 1767 tarafından rivayet edilmiştir."
+    },
+    "masuk-wc": {
+      "title": "Tuvalete girerken dua",
+      "translation": "Allah'ın adıyla. Allah'ım, erkek ve dişi şeytanlardan Sana sığınırım.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 142 ve Muslim hadis no 375 ile rivayet edilmiştir."
+    },
+    "keluar-wc": {
+      "title": "Tuvaletten çıkarken dua",
+      "translation": "Ey Allah'ım, bağışlamanı dilerim.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 30 ve Tirmizi hadis no 7 tarafından rivayet edilmiştir."
+    },
+    "keluar-rumah-1": {
+      "title": "Evden çıkarken dua (1)",
+      "translation": "Allah'ın adıyla; Allah'a tevekkül ettim. Allah'ım, ayağımızın kaymasından ya da yolumuzu şaşırmaktan, zulmetmekten ya da zulme uğramaktan, başkalarına cahillik etmekten ya da başkalarının bize cahillik etmesinden Sana sığınırız.",
+      "reference": "Sahih hadis; Tirmizi hadis no: 3427 ve Nasa'i hadis no 5486 tarafından rivayet edilmiştir."
+    },
+    "keluar-rumah-2": {
+      "title": "Evden çıkarken dua (2)",
+      "translation": "Allah'ın adıyla; Allah'a tevekkül ettim. Allah'ın yardımı olmadan hiçbir güç ve kuvvet yoktur.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 5095 ve Tirmizi hadis no 3426 tarafından rivayet edilmiştir."
+    },
+    "menuju-masjid": {
+      "title": "Mescide giderken dua",
+      "translation": "Allah'ım! Kalbime nur ver, dilime nur ver, kulağıma nur ver, gözüme nur ver; arkamdan nur ver, önümden nur ver, üstümden nur ver, altımdan nur ver. Allah'ım, bana nur ver.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 6316 ve Muslim hadis no 763 ile rivayet edilmiştir."
+    },
+    "masuk-masjid-1": {
+      "title": "Mescide girerken dua (1)",
+      "translation": "Yüce Allah'a, onun kerim yüzüne ve kadim hükümranlığına, kovulmuş şeytandan sığınırım.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 466 tarafından rivayet edilmiştir."
+    },
+    "masuk-masjid-2": {
+      "title": "Mescide girerken dua (2)",
+      "translation": "Allah'ın adıyla; Allah'ın Resulüne salat ve selam olsun. Allah'ım, bana rahmetinin kapılarını aç.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 465, Ibnu Majah hadis no 773 ve Ibnu Sunny hadis no 88 tarafından rivayet edilmiştir."
+    },
+    "keluar-masjid": {
+      "title": "Mescitten çıkarken dua",
+      "translation": "Allah'ın adıyla; Rasulullah'a salat ve selam olsun. Allah'ım, lütfundan Senden dilerim. Allah'ım, kovulmuş şeytanın vesvesesinden beni koru.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 465, Ibnu Majah hadis no 773 ve Ibnu Sunny hadis no 88 tarafından rivayet edilmiştir."
+    },
+    "sesudah-azan-1": {
+      "title": "Ezanı duyunca dua (1)",
+      "translation": "Allah'ım, bu mükemmel davetin ve kılınacak namazın Rabbi! Muhammed'e vesile ve fazilet ver; va'd ettiğin övülmüş makama onu yükselt.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no: 614."
+    },
+    "sesudah-azan-2": {
+      "title": "Ezanı duyunca dua (2)",
+      "translation": "Allah'tan başka hak ilah olmadığına, O'nun tek olduğuna ve ortağı bulunmadığına şahitlik ederim. Muhammed'in O'nun kulu ve elçisi olduğuna şahitlik ederim. Allah'ı Rabbim olarak, Muhammed'i elçi olarak ve İslam'ı din olarak kabul ettim.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 386."
+    },
+    "melepas-musafir": {
+      "title": "Evde kalanın, yolculuğa çıkacak kişi için duası",
+      "translation": "Dinini, emanetini ve amellerinin sonunu Allah'a emanet ediyorum.",
+      "reference": "Sahih hadis; Tirmizi hadis no 3443 ve Hakim hadis no: 1617 tarafından rivayet edilmiştir."
+    },
+    "pamit-musafir": {
+      "title": "Yolculuğa çıkan kişinin geride kalanlara duası",
+      "translation": "Sizi, emaneti asla zayi olmayan Allah'a emanet ediyorum.",
+      "reference": "Bu hadisin senedi cayyiddir; Ahmad hadis no 9219 ve Ibnu Majah hadis no: 2825 tarafından rivayet edilmiştir."
+    },
+    "naik-kendaraan-1": {
+      "title": "Binek aracına binince dua (1)",
+      "translation": "Her sınıf varlığı yaratan O'dur. Gemiler ve hayvanlardan binesiniz diye size binekler var etmiştir. Bütün bunlar; üzerlerine oturunca Rabbinizin nimetini anarak: \"Bunları buyruğumuza veren ne yücedir; zaten bizim takatimiz bunlara yetmezdi; şüphesiz Rabbimize döneceğiz\" demeniz içindir (13) Her sınıf varlığı yaratan O'dur. Gemiler ve hayvanlardan binesiniz diye size binekler var etmiştir. Bütün bunlar; üzerlerine oturunca Rabbinizin nimetini anarak: \"Bunları buyruğumuza veren ne yücedir; zaten bizim takatimiz bunlara yetmezdi; şüphesiz Rabbimize döneceğiz\" demeniz içindir (14)",
+      "notes": "Ardından üç kez “Elhamdülillah”, sonra üç kez “Allahu Ekber” söyler.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 2602 ve Tirmizi hadis no: 3446 tarafından rivayet edilmiştir."
+    },
+    "naik-kendaraan-2": {
+      "title": "Binek aracına binince dua (2)",
+      "translation": "Sen noksan sıfatlardan münezzehsin! Ben kendime zulmettim, beni bağışla; çünkü günahları Senden başka bağışlayacak yoktur.",
+      "reference": "Sahih hadis; Abu Daud hadis no: 2602 ve Tirmizi hadis no: 3446 tarafından rivayet edilmiştir."
+    },
+    "doa-safar": {
+      "title": "Yolculuk duası",
+      "translation": "(Bunları bize boyun eğdiren Allah'ın şanı yücedir; biz buna güç yetiremezdik ve şüphesiz biz Rabbimize döneceğiz.) Allah'ım, bu yolculuğumuzda Senden iyilik, takva ve Senin razı olduğun ameller dileriz. Allah'ım, bu yolculuğumuzu kolaylaştır ve uzaklığını yakınlaştır. Allah'ım, yolculukta yoldaş ve geride kalan ailemize sen halifesin. Allah'ım, yolculuğun zorluğundan, hüzünlü manzaradan ve dönüşte mal, aile ve çocuklarda görülecek kötülükten Sana sığınırım.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 1342."
+    },
+    "pulang-safar": {
+      "title": "Yolculuktan dönüşte dua",
+      "translation": "Döneriz, tevbe ederiz, ibadet ederiz ve Rabbimizi överiz.",
+      "notes": "Dönüşte yukarıdaki dua okunmalı ve buna şu ilave edilmelidir:",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 1342."
+    },
+    "singgah": {
+      "title": "Bir yerde konaklarken dua",
+      "translation": "Allah'ın tam kelimelerine sığınırım; O'nun yarattıklarının şerrinden.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 2708."
+    },
+    "menjelang-subuh-safar": {
+      "title": "Sabaha yaklaşırken yolcunun duası",
+      "translation": "Allah'ın nimetine ve bize verdiği güzel sınava dair hamdimizi duyuracak bir işitici olsun. Rabbimiz, bizimle birlikte ol, bizi koru ve bize lütfeyle; cehennem ateşinden Allah'a sığınırız.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 2718."
+    },
+    "kendaraan-tersandung": {
+      "title": "Binek aracı tökezlediğinde dua",
+      "translation": "Bismillah.",
+      "reference": "Sahih hadis; Ahmad hadis no: 20867 ve Abu Daud hadis no: 2599 tarafından rivayet edilmiştir."
+    },
+    "melihat-perkampungan": {
+      "title": "Bir köy gördüğünde dua",
+      "translation": "Allah'ım, yedi göğün ve onların gölgelediklerinin Rabbi; yedi yerin ve onların taşıdıklarının Rabbi; şeytanların ve onların saptırdıklarının Rabbi; rüzgârların ve onların savurduklarının Rabbi! Bu köyün hayrını, halkının hayrını ve içindeki her şeyin hayrını Senden dilerim. Bu köyün şerrinden, halkının şerrinden ve içindeki her şeyin şerrinden Sana sığınırım.",
+      "reference": "Sahih hadis; Nasa'i hadis no: 8826 tarafından rivayet edilmiştir."
+    },
+    "kembali-haji": {
+      "title": "Hac ve diğer yolculuklardan döndüğünde dua",
+      "translation": "Allah'tan başka ibadete layık hiçbir ilah yoktur; O tektir, ortağı yoktur. Mülk O'nundur, hamd O'nadır ve O her şeye kadirdir. Döneriz, tevbe ederiz, ibadet eder, secde eder ve Rabbimizi överiz. Allah va'dini yerine getirdi, kulunu destekledi ve düşman birliklerini yalnız Kendi gücüyle bozguna uğrattı.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 1797 ve Muslim hadis no: 1344 ile rivayet edilmiştir."
+    },
+    "melihat-hilal": {
+      "title": "Hilali gördüğünde dua",
+      "translation": "Allah'ım, bu hilali bize güven, iman, esenlik ve İslam ile doğdur. Benim Rabbim de senin Rabbin de Allah'tır.",
+      "reference": "Sahih hadis; Ahmad hadis no: 1397 ve Tirmizi hadis no 3451 tarafından rivayet edilmiştir."
+    },
+    "melihat-awan": {
+      "title": "Bulutu gördüğünde dua",
+      "translation": "Allah'ım, bu bulutun getirdiği felaketten Sana sığınırız.",
+      "reference": "Sahih hadis; Ibnu Majah hadis no: 3889 tarafından rivayet edilmiştir."
+    },
+    "hujan-turun": {
+      "title": "Yağmur yağarken dua",
+      "translation": "Allah'ım, yararlı bir yağmur kıl.",
+      "count_note": "Peygamber bunu 2 veya 3 kez söylemiştir.",
+      "reference": "Sahih hadis; Ibnu Majah hadis no: 3889 tarafından rivayet edilmiştir."
+    },
+    "angin-kencang": {
+      "title": "Rüzgâr şiddetle estiğinde dua",
+      "translation": "Allah'ım, rüzgârın hayrını, içindeki hayrı ve gönderildiği hayrı Senden dilerim; rüzgârın şerrinden, içindeki şerrden ve gönderildiği şerrinden Sana sığınırım.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no 899."
+    },
+    "bersin": {
+      "title": "Hapşıran kişinin sözü",
+      "translation": "Hamd Allah'a mahsustur.",
+      "notes": "Biriniz hapşırdığında “Alhamdulillah” desin; kardeşi de “Yarhamukallah” desin. Hapşıran kişiye “Yarhamukallah” denildiğinde, o da “Yahdikumullah wa Yushlihu Baalakum” desin.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no: 6224."
+    },
+    "menjawab-bersin": {
+      "title": "Hapşıranın cevabı",
+      "translation": "Allah sana rahmet etsin.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no: 6224."
+    },
+    "balasan-bersin": {
+      "title": "Hapşırana verilen karşılık",
+      "translation": "Allah seni hidayete erdirsin ve işini düzeltsin.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no: 6224."
+    },
+    "melihat-musibah": {
+      "title": "Bir musibete veya hastalığa uğramış kişiyi gördüğünde dua",
+      "translation": "Sana verdiği belayla seni denemiş olduğu şeyden beni koruyan Allah'a hamd olsun. Ve Allah beni, yarattıklarının çoğundan açıkça üstün tutarak fazîletlendirdi.",
+      "reference": "Sahih hadis; Thabrani hadis no: 5320 tarafından rivayet edilmiştir."
+    },
+    "menjenguk-1": {
+      "title": "Hasta ziyaretinde hastaya dua (1)",
+      "translation": "Büyük Arş'ın Rabbi olan Yüce Allah'tan, seni şifalandırmasını dilerim.",
+      "notes": "Eceli henüz gelmemiş bir hastayı ziyaret edip onun yanında bunu 7 kez söyleyen kimse:",
+      "reference": "Sahih hadis; Abu Daud hadis no: 3106 ve Tirmizi hadis no 2083 tarafından rivayet edilmiştir."
+    },
+    "menjenguk-2": {
+      "title": "Hasta ziyaretinde hastaya dua (2)",
+      "translation": "Ya Allah, Senin için düşmanı yenilgiye uğratan ya da namaza Senin için yürüyen kulunu şifalandır.",
+      "reference": "Hasen hadis; Ahmad hadis no: 6600 ve Abu Daud hadis no 3107 tarafından rivayet edilmiştir."
+    },
+    "menjenguk-3": {
+      "title": "Hasta ziyaretinde hastaya dua (3)",
+      "translation": "Ey insanların Rabbi Allah'ım! Hastalığı gider ve şifa ver; şifa veren Sensin. Senin şifandan başka şifa yoktur; geride hiçbir hastalık bırakmayan bir şifa ver.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no: 5675 ve Muslim hadis no: 2191 ile rivayet edilmiştir."
+    },
+    "menjenguk-4": {
+      "title": "Hasta ziyaretinde hastaya dua (4)",
+      "translation": "Zararı yok, inşallah bu (hastalık) günahlardan arındırıcıdır.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no: 3616."
+    },
+    "sakit-sendiri": {
+      "title": "Vücudunda ağrı hisseden kişinin duası",
+      "translation": "Allah'ın izzetine ve kudretine, bulduğum, hissettiğim ve korktuğum kötülükten sığınırım.",
+      "notes": "Elini hastalıklı organının üzerine koy, sonra 3 kez “Bismillah” de.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no: 2202."
+    },
+    "kesulitan-1": {
+      "title": "Zorluk anında dua (1)",
+      "translation": "Yüce ve Halim olan Allah'tan başka ilah yoktur. Büyük Arş'ın Rabbi olan Allah'tan başka ilah yoktur. Göklerin ve yerin Rabbi, kerim Arş'ın Rabbi olan Allah'tan başka ilah yoktur.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no 6346 ve Muslim hadis no: 2730 ile rivayet edilmiştir."
+    },
+    "kesulitan-2": {
+      "title": "Zorluk anında dua (2)",
+      "translation": "Senden başka ilah yoktur. Seni tenzih ederim; şüphesiz ben zalimlerden oldum.",
+      "reference": "Sahih hadis; Tirmizi hadis no: 3505 tarafından rivayet edilmiştir."
+    },
+    "takut": {
+      "title": "Bir şeyden korktuğunda dua",
+      "translation": "O Allah, Rabbimdir; O'na hiçbir şeyi ortak koşmam.",
+      "reference": "Sahih hadis; Nasa'i hadis no: 657 tarafından rivayet edilmiştir."
+    },
+    "gundah": {
+      "title": "Üzüntü ve kaygı anında dua",
+      "translation": "Allah'ım, ben Senin kulunum, kulunun oğluyum, cariyenin oğluyum; alnım Senin elindedir. Hakkımdaki hükmün geçerlidir, hakkımdaki kaderin adildir. Senin kendi adın olan, Kitabında indirdiğin, kullarından birine öğrettiğin ya da gaybın ilminde kendinde sakladığın her ismin vesilesiyle Senden dilerim: Kur'an'ı kalbimin baharı, göğsümün nuru, hüznümün giderici ve kederimin dağıtıcısı kıl.",
+      "reference": "Sahih hadis; Ahmad hadis no: 3712 tarafından rivayet edilmiştir."
+    },
+    "hutang": {
+      "title": "Borcunu ödeyemeyen kişinin duası",
+      "translation": "Allah'ım, helal olanla bana yet, haramdan uzak tut ve Senin lütfunla beni Senden başkasına muhtaç olmaktan zenginleştir.",
+      "reference": "Hasen hadis; Ahmad hadis no 1319 ve Tirmizi hadis no 3563 tarafından rivayet edilmiştir."
+    },
+    "sedih": {
+      "title": "Üzüntü ve kederden korunma duası",
+      "translation": "Allah'ım, Sana sığınırım; keder ve üzüntüden, acizlik ve tembellikten, cimrilik ve korkaklıktan, borç yükünden ve insanların bana baskısından.",
+      "reference": "Bukhari tarafından rivayet edilmiştir, hadis no 6369."
+    },
+    "musibah": {
+      "title": "Musibete uğrayanın sözü",
+      "translation": "Biz Allah'a aidiz ve şüphesiz O'na döneceğiz. Allah'ım, bu musibetimde bana sevap ver ve bunun yerine daha hayırlısını ver.",
+      "reference": "Muslim tarafından rivayet edilmiştir, hadis no 918."
+    },
+    "marah": {
+      "title": "Öfkelendiğinde söylenen söz",
+      "translation": "Kovulmuş şeytandan Allah'a sığınırım.",
+      "reference": "Muttefekun aleyh; Bukhari hadis no 6115 ve Muslim hadis no 2610 ile rivayet edilmiştir."
+    },
+    "kafaratul-majelis": {
+      "title": "Bir meclisten dağılırken dua",
+      "translation": "Seni tenzih ederim ya Allah, hamd da Sanadır. Senden başka ibadete layık hiçbir ilah olmadığına şahitlik ederim. Senden bağışlanma diler ve Sana tevbe ederim.",
+      "reference": "Sahih hadis; Ahmad hadis no 10420 ve Tirmizi hadis no 3433 tarafından rivayet edilmiştir."
+    },
+    "berterima-kasih": {
+      "title": "İyilik yapana söylenen söz",
+      "translation": "Allah iyiliğini sana karşılık versin.",
+      "reference": "Hasen hadis; Tirmizi hadis no:2035 tarafından rivayet edilmiştir."
+    },
+    "membalas-pinjaman": {
+      "title": "Borç öderken dua",
+      "translation": "Allah ailene ve malına bereket versin.",
+      "reference": "Hasen hadis; Nasa'i hadis no: 4683 ve Ibnu Majah hadis no: 2424 tarafından rivayet edilmiştir."
+    },
+    "dipuji": {
+      "title": "Övülen kişinin duası",
+      "translation": "Allah'ım, onların övgüsünden dolayı beni azablandırma ve bilmedikleri şeylerden beni bağışla.",
+      "reference": "Sahih hadis; Bukhari, Edebu'l-Mufrad adlı kitabında hadis no 782 ile rivayet etmiştir."
+    }
+  }
+}

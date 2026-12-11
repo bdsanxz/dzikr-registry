@@ -1,6 +1,6 @@
 {
   "name": "dzikr-registry",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Dzikir and du'a collections as local JSON assets in 13 languages, released per language",
   "license": "CC-BY-4.0",
